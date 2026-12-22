@@ -24,6 +24,7 @@ mod recorder;
 mod shortcuts;
 mod states;
 mod system_material;
+mod text_i18n;
 mod video;
 mod window;
 
@@ -143,6 +144,7 @@ pub use el::row;
 pub use el::rule;
 pub use el::spacer;
 pub use el::text;
+pub use text_i18n::{TextTranslator, set_text_translator};
 pub use el::text_input;
 pub use file_dialog::FileDialogError;
 pub use file_dialog::FileDialogKind;

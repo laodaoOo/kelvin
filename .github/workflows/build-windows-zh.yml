@@ -1,0 +1,39 @@
+name: Build Windows app (zh-CN preview)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [zh-cn-translation]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-windows-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    name: Windows x64 build
+    runs-on: windows-2025
+    timeout-minutes: 90
+    env:
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target
+      CARGO_INCREMENTAL: "0"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: rustup update stable --no-self-update
+      - name: Build kelvin-app
+        run: cargo +stable build --locked --release --bin kelvin-app
+      - name: Stage artifact
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          Copy-Item target/release/kelvin-app.exe dist/kelvin-app.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kelvin-app-windows-x64-zh-CN
+          path: dist/kelvin-app.exe
+          if-no-files-found: error

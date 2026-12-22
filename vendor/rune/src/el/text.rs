@@ -455,7 +455,7 @@ impl El {
     }
     pub fn placeholder(mut self, s: impl Into<String>, c: Color) -> Self {
         if let Some(i) = self.cold.get_mut_if_some().and_then(|c| c.input.as_deref_mut()) {
-            i.placeholder = s.into();
+            i.placeholder = crate::text_i18n::applied(s.into());
             i.placeholder_color = c;
             i.placeholder_inked = true;
         }

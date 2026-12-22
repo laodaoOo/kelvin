@@ -1,5 +1,7 @@
 // Port of KiCad 10.0.8 common/pgm_base.cpp (PGM_BASE::SetLanguage, SetLanguageIdentifier) and common/eda_base_frame.cpp (EDA_BASE_FRAME::AddMenuLanguageList).
 
+use std::sync::{Arc, Mutex};
+
 use kelvin_engine::i18n::{DEFAULT_LABEL, LANGUAGES_LIST, Translations, language_by_label, locale_data_path, system_locale};
 
 pub const PARTLY_TRANSLATED: &str = "Partly translated: untranslated text appears in English";
@@ -21,7 +23,24 @@ pub fn load() -> Translations {
         let roots: Vec<_> = locale_data_path().into_iter().collect();
         let _ = translations.set_language(&label, &roots, system_locale().as_deref());
     }
+    install_translator(&translations);
     translations
+}
+
+fn install_translator(translations: &Translations) {
+    static INSTALLED: Mutex<Option<String>> = Mutex::new(None);
+    let code = translations.language_code().to_owned();
+    let mut installed = INSTALLED.lock().unwrap_or_else(|error| error.into_inner());
+    if installed.as_deref() == Some(code.as_str()) {
+        return;
+    }
+    if translations.auto_translates() {
+        let snapshot = translations.clone();
+        rune::set_text_translator(Some(Arc::new(move |text| snapshot.translate_owned(text))));
+    } else {
+        rune::set_text_translator(None);
+    }
+    *installed = Some(code);
 }
 
 fn save_language(label: &str) {
@@ -46,6 +65,7 @@ impl State {
         let Some((_, label)) = languages().nth(index) else { return };
         let roots: Vec<_> = locale_data_path().into_iter().collect();
         let outcome = self.translations.set_language(label, &roots, system_locale().as_deref());
+        install_translator(&self.translations);
         if !session_only() {
             save_language(label);
         }

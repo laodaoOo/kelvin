@@ -3,6 +3,8 @@
 use std::path::PathBuf;
 
 use super::catalog::MsgCatalog;
+use super::kelvin_zh_cn;
+use super::kelvin_zh_cn_patterns;
 use super::languages::{DEFAULT_LABEL, LANGUAGES_LIST, catalog_folders, language_by_label};
 use crate::project::env_vars::stock_data_dir;
 
@@ -28,6 +30,7 @@ impl std::error::Error for SetLanguageError {}
 pub struct Translations {
     catalog: Option<MsgCatalog>,
     language_label: String,
+    canonical_name: String,
 }
 
 pub fn locale_data_path() -> Option<PathBuf> {
@@ -77,7 +80,7 @@ fn canonical_name_of_locale(locale: &str) -> Option<String> {
 
 impl Translations {
     pub fn english() -> Translations {
-        Translations { catalog: None, language_label: DEFAULT_LABEL.to_string() }
+        Translations { catalog: None, language_label: DEFAULT_LABEL.to_string(), canonical_name: String::new() }
     }
 
     pub fn language_label(&self) -> &str {
@@ -88,6 +91,18 @@ impl Translations {
         self.catalog.is_some()
     }
 
+    pub fn language_code(&self) -> &str {
+        &self.canonical_name
+    }
+
+    pub fn auto_translates(&self) -> bool {
+        self.canonical_name == "zh_CN"
+    }
+
+    fn kelvin<'a>(&self, message: &str) -> Option<&'a str> {
+        (self.canonical_name == "zh_CN").then(|| kelvin_zh_cn::lookup(message)).flatten()
+    }
+
     pub fn set_language(&mut self, label: &str, locale_roots: &[PathBuf], system_locale: Option<&str>) -> Result<(), SetLanguageError> {
         let description = language_by_label(label).filter(|description| !description.canonical_name.is_empty());
         let canonical_name = match description {
@@ -95,6 +110,7 @@ impl Translations {
             None => system_locale.and_then(canonical_name_of_locale),
         };
         self.language_label = description.map_or(DEFAULT_LABEL, |description| description.label).to_string();
+        self.canonical_name = canonical_name.clone().unwrap_or_default();
         self.catalog = canonical_name.as_deref().and_then(|name| load_catalog(locale_roots, name));
         if self.catalog.is_none() && canonical_name.as_deref().is_some_and(|name| name != ENGLISH_CANONICAL_NAME) {
             return Err(SetLanguageError::NotInstalled);
@@ -103,17 +119,33 @@ impl Translations {
     }
 
     pub fn gettext<'a>(&'a self, message: &'a str) -> &'a str {
-        self.catalog.as_ref().and_then(|catalog| catalog.get(message, None)).unwrap_or(message)
+        self.kelvin(message).or_else(|| self.catalog.as_ref().and_then(|catalog| catalog.get(message, None))).unwrap_or(message)
     }
 
     pub fn pgettext<'a>(&'a self, context: &str, message: &'a str) -> &'a str {
-        self.catalog.as_ref().and_then(|catalog| catalog.get(message, Some(context))).unwrap_or(message)
+        self.catalog.as_ref().and_then(|catalog| catalog.get(message, Some(context))).or_else(|| self.kelvin(message)).unwrap_or(message)
     }
 
     pub fn ngettext<'a>(&'a self, singular: &'a str, plural: &'a str, n: u64) -> &'a str {
         self.catalog
             .as_ref()
             .and_then(|catalog| catalog.get_plural(singular, n, None))
+            .or_else(|| self.kelvin(if n == 1 { singular } else { plural }))
             .unwrap_or(if n == 1 { singular } else { plural })
+    }
+
+    pub fn translate_owned(&self, message: &str) -> Option<String> {
+        if !self.auto_translates() {
+            return None;
+        }
+        if let Some(value) = self.kelvin(message) {
+            return Some(value.to_owned());
+        }
+        if let Some(value) = self.catalog.as_ref().and_then(|catalog| catalog.get(message, None))
+            && value != message
+        {
+            return Some(value.to_owned());
+        }
+        kelvin_zh_cn_patterns::translate(message)
     }
 }

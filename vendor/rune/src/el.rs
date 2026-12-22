@@ -89,11 +89,15 @@ pub fn effect(mark: u32) -> El {
     base(FlexDirection::Row).effect(mark)
 }
 
-pub fn text(content: impl Into<String>) -> El {
+fn text_element(content: String) -> El {
     let mut e = base(FlexDirection::Row);
     e.role = RoleTag::TEXT;
-    e.text = Some(crate::cold::SharedBox::new(TextSpec::new(content.into())));
+    e.text = Some(crate::cold::SharedBox::new(TextSpec::new(content)));
     e
+}
+
+pub fn text(content: impl Into<String>) -> El {
+    text_element(crate::text_i18n::applied(content.into()))
 }
 
 pub(crate) type EditFn = Rc<dyn for<'a> Fn(crate::states::States<'a>) -> &'a mut TextEdit>;
@@ -302,7 +306,7 @@ pub fn rule(width: f32, c: Color) -> El {
 
 /// Text with styled byte ranges; wraps at its width.
 pub fn rich(content: impl Into<String>, spans: Vec<Span>) -> El {
-    let mut e = text(content);
+    let mut e = if spans.is_empty() { text(content) } else { text_element(content.into()) };
     if let Some(t) = &mut e.text {
         t.spans = if spans.len() <= 1 || spans.windows(2).all(|w| w[0].start < w[0].end && w[0].end <= w[1].start) {
             spans

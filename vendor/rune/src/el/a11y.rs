@@ -280,13 +280,18 @@ impl El {
     /// nothing for its names.
     #[inline]
     pub fn label_static(mut self, label: &'static str) -> Self {
-        self.cold_mut().label = Some(Cow::Borrowed(label));
+        let label = match crate::text_i18n::translated(label) {
+            Some(value) => Cow::Owned(value),
+            None => Cow::Borrowed(label),
+        };
+        self.cold_mut().label = Some(label);
         self
     }
     /// [`El::label`] in place.
     #[inline]
     pub fn set_label(&mut self, label: impl Into<String>) -> &mut Self {
-        self.cold_mut().label = Some(Cow::Owned(label.into()));
+        let label = crate::text_i18n::applied(label.into());
+        self.cold_mut().label = Some(Cow::Owned(label));
         self
     }
     /// An outline row's depth for accessibility, 1 at the top (ARIA `aria-level`), as a

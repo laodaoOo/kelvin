@@ -2,6 +2,8 @@
 
 mod catalog;
 mod languages;
+mod kelvin_zh_cn;
+mod kelvin_zh_cn_patterns;
 mod plural;
 mod translations;
 

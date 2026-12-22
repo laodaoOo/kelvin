@@ -1,0 +1,4657 @@
+! checks	! 检查
+" (double quote)	"（双引号）
+"Grouped By Value"	"按值分组"
+%B: base filename of the output BOM file (without file extension)	%B：输出 BOM 文件的基本文件名（不含文件扩展名）
+%I is the input XML file. %O is the output path without its extension.	%I 是输入的 XML 文件。%O 是不含扩展名的输出路径。
+%O: absolute path and filename of the output BOM file (without file extension)	%O：输出 BOM 文件的绝对路径和文件名（不含文件扩展名）
+%P: absolute path of the project directory, without trailing slash	%P：项目目录的绝对路径，末尾不带斜杠
+' (single quote)	'（单引号）
+(no name)	（无名称）
+* Modified	* 已修改
+* changed from default	* 与默认不同
++ Cursor	+ 光标
+, (comma)	,（逗号）
+, changed	，已更改
+, checking	，正在检查
+, default stackup	，默认叠层
+, demo project	，演示项目
+, drill is not used by this pad type	，此焊盘类型不使用钻孔
+, duplicate pad number	，焊盘编号重复
+, estimated height	，高度为估算值
+, excluded from simulation	，已从仿真中排除
+, from an old cached reply	，来自旧缓存回复
+, has a rule area	，已有规则区域
+, none found	，未找到
+, placed	，已放置
+, plane assumed	，假设参考平面
+--level or KELVIN_LEVEL of the MCP server	MCP 服务器的 --level 或 KELVIN_LEVEL
+/ menus	/ 菜单
+0 for none.	0 表示无
+0 keeps the shape centered on the hole.	0 使形状保持居中于孔。
+0 to 1	0 到 1
+0 turns the check off. The check only fetches: it never changes your files.	0 表示关闭检查。检查只执行获取操作，绝不更改你的文件。
+0, 1, 2… (0-based)	0, 1, 2…（从 0 开始）
+0.1 in	0.1 英寸
+1 3D model not found	1 个 3D 模型未找到
+1 Gerber file restored	已恢复 1 个 Gerber 文件
+1 board update from the schematic	来自原理图的 1 项电路板更新
+1 bus alias	1 个总线别名
+1 change	1 处更改
+1 connection ends in a copper zone	1 条连接通向覆铜区
+1 difference	1 处差异
+1 file	1 个文件
+1 footprint without a symbol loses its link	1 个没有符号的封装将失去链接
+1 footprint without a symbol loses its link. Undo reverts it.	1 个没有符号的封装将失去链接。撤销可将其恢复。
+1 layer	1 层
+1 link	1 个链接
+1 mark from the agent	来自智能体的 1 个标记
+1 marker deleted.	已删除 1 个标记。
+1 matching net	1 个匹配的网络
+1 min	1 分钟
+1 pin	1 个引脚
+1 place	1 处
+1 points to a folder that is missing.	1 个指向了不存在的文件夹。
+1 synthesized 3D part	1 个合成 3D 零件
+1 violation. Click it to go to it.	1 个违规。点击可跳转到该处。
+1. Summary	1. 概述
+15 min	15 分钟
+1–9 digits · 0 uses 1	1–9 位数字 · 0 表示 1
+2. Usage	2. 用法
+3. Custom generators and command lines	3. 自定义生成器和命令行
+30 seconds without variants or manufacturing improvements	30 秒，不含设计变体或制造改进
+32 bit	32 位
+3D View	3D 视图
+3D bevel extent factor	3D 倒角范围系数
+3D bevel height (µm)	3D 倒角高度 (µm)
+3D cache file duration (0 turns the clearing off)	3D 缓存文件保留时间（0 表示不清理）
+3D footprint preview	3D 封装预览
+3D image	3D 图像
+3D image not saved	3D 图像未保存
+3D image saved	已保存 3D 图像
+3D import angular deflection	3D 导入角度偏差
+3D import linear deflection	3D 导入线性偏差
+3D look not saved	3D 外观未保存
+3D model	3D 模型
+3D model download stopped	3D 模型下载已停止
+3D model format	3D 模型格式
+3D models fetched	已获取 3D 模型
+3D models not fetched	未获取 3D 模型
+3D tools	3D 工具
+3D view	3D 视图
+3D viewer	3D 查看器
+3D viewer settings	3D 查看器设置
+3D viewports	3D 视口
+45° mitered	45° 斜接
+45° rounded	45° 圆角
+5 min	5 分钟
+64 bit	64 位
+90° mitered	90° 斜接
+90° rounded	90° 圆角
+A (11 x 8.5 in)	A (11 x 8.5 英寸)
+A .kicad_wks file of the project folder.	项目文件夹中的 .kicad_wks 文件。
+A GND symbol is on the minus pin of the first voltage source. Undo removes it.	已在第一个电压源的负极引脚上放置 GND 符号。撤销可将其移除。
+A PDF takes the name of the project.	PDF 将采用项目名称。
+A built-in preset cannot be deleted.	不能删除内置预设。
+A capture is running	正在捕获
+A capture is still running.	捕获仍在运行
+A check is running.	正在运行检查
+A check is running. Cancel it or wait for it.	检查正在运行。请取消它或等待完成。
+A check still runs in this tab. Try again when it ends.	此标签页中仍有检查在运行。请在其结束后重试。
+A command still runs in this tab. Try again when it ends.	此标签页中仍有命令在运行。请在其结束后重试。
+A derived symbol takes its units and body styles from its parent symbol.	派生符号的单元和体样式继承自其父符号。
+A device has no valid model	器件没有有效模型
+A dialog is open in this tab. Close it first.	此标签页中有对话框处于打开状态。请先将其关闭。
+A file with this name already exists.	已存在同名文件
+A filter limits the footprints that the chooser offers for this symbol. * and ? match.	筛选条件限制选择器为此符号提供的封装。* 和 ? 可用于匹配。
+A folder path needs no sign-in.	文件夹路径无需登录。
+A folder to search for STEP files in addition to the search paths.	除搜索路径外，还用于搜索 STEP 文件的文件夹。
+A footprint keeps its symbol through the unique ID. Use the reference designator to link footprints that have no symbol link.	封装通过唯一 ID 与符号保持关联。使用位号来关联没有符号链接的封装。
+A generated column has a fixed name.	生成的列具有固定名称。
+A generated column has no text to edit.	生成的列没有可编辑的文本。
+A headless run does not move files to the trash.	无界面运行不会将文件移到回收站。
+A job file with the board and the list of the Gerber files	包含电路板和 Gerber 文件列表的作业文件
+A job is using the design. Restore when it ends.	有作业正在使用此设计。请在作业结束后恢复。
+A key password stays in the system credential store. Kelvin never writes it to a file.	密钥密码保存在系统凭据存储中。Kelvin 从不将其写入文件。
+A length in nanometres.	以纳米为单位的长度。
+A library footprint, library:name.	库封装，格式为 library:name。
+A library is still loading in this tab. Try again when it ends.	此标签页中仍有库在加载。请在其结束后重试。
+A list of numbers is needed.	需要输入数字列表。
+A locked footprint cannot be moved or oriented on the canvas, and is selected only when the selection filter allows locked items.	锁定的封装无法在画布上移动或调整方向，且仅在选择筛选器允许锁定项时才会被选中。
+A mandatory field keeps its name.	必填字段保留其名称。
+A mandatory field, the keywords and the attributes keep their names.	必填字段、关键字和特性保留其名称。
+A measurement shows its value here after each run.	每次运行后，测量值会显示在这里。
+A measurement, such as RMS V(/out)	测量项，例如 RMS V(/out)
+A model refers to a submodel that no library defines.	模型引用了没有任何库定义的子模型。
+A name takes upper case letters, digits and underscores only.	名称只能包含大写字母、数字和下划线。
+A net is highlighted	已高亮一个网络
+A netlist in the KiCad or the legacy format.	KiCad 格式或旧格式的网表。
+A number is needed.	需要输入数字
+A pattern with * and ?. Empty: every field.	使用 * 和 ? 的模式。留空：所有字段。
+A pattern with * and ?. Empty: every footprint.	使用 * 和 ? 的模式。留空：所有封装。
+A pattern with * and ?. Empty: every item.	使用 * 和 ? 的模式。留空：所有条目。
+A pattern with * and ?. Empty: every symbol.	使用 * 和 ? 的模式。留空：所有符号。
+A percentage of the shorter side, from 0 to 50.	较短边的百分比，范围为 0 到 50。
+A percentage.	百分比
+A pin of the symbol that its library symbol gives alternate functions.	符号的某个引脚，其库符号为其提供替代功能。
+A plugin is changing the board. Wait for it to finish.	插件正在修改电路板。请等待其完成。
+A plugin is running.	插件正在运行
+A plugin is running: the board is locked until it ends.	有插件正在运行：电路板将被锁定，直到其结束。
+A plugin replaced the text variables	插件替换了文本变量
+A plugin reverted the project	插件还原了项目
+A plugin runs in this tab. Try again when it ends.	此标签页中有插件在运行。请在其结束后重试。
+A position is rounded to this grid before the sort. This helps with parts that are not aligned.	排序前会将位置舍入到此栅格。这有助于处理未对齐的元件。
+A power symbol is excluded from all of these.	以上所有项均不适用于电源符号。
+A review note is waiting. Pin it or cancel it before you close.	有一条审阅备注待处理。关闭前请将其固定或取消。
+A save writes the footprint under this name.	保存时会以此名称写入封装。
+A shape needs at least three corners.	形状至少需要三个角点。
+A sheet of the hierarchy sets this attribute for every symbol of the row. Change it on the sheet.	层次结构中的图纸会为该行的每个符号设置此特性。请在图纸上更改。
+A symbol has no simulation model	符号没有仿真模型
+A symbol in the netlist has no model, so ngspice cannot build the circuit.	网表中的某个符号没有模型，因此 ngspice 无法构建电路。
+A symbol of the same library to derive from. Type to narrow the list. No parent: a new symbol.	要从同一库中继承的符号。输入以缩小列表范围。无父项：新符号。
+A symbol points at a model library that is not on disk.	某个符号指向的模型库不在磁盘上。
+A user-defined signal is plotted with the other signals.	用户定义的信号会与其他信号一起绘制。
+A value of a model is not a number: the preview waits for it.	模型的某个值不是数字：预览正在等待有效值。
+A via costs as much as 30 mm of track	一个过孔相当于 30 mm 走线
+A via costs as much as 60 mm of track	一个过孔相当于 60 mm 走线
+A whole number from 0. The zone with the higher number is filled first.	从 0 开始的整数。编号较高的覆铜区先填充。
+A whole number is needed.	需要输入整数
+A zone fill still runs in this tab. Try again when it ends.	此标签页中仍有覆铜区填充在运行。请在其结束后重试。
+A0 (46.81 x 33.11 in)	A0 (46.81 x 33.11 英寸)
+A0, B1, C2… (0-based)	A0, B1, C2…（从 0 开始）
+A1 (33.11 x 23.39 in)	A1 (33.11 x 23.39 英寸)
+A2 (23.39 x 16.54 in)	A2 (23.39 x 16.54 英寸)
+A3 (16.54 x 11.69 in)	A3（16.54 × 11.69 英寸）
+A4 (11.69 x 8.27 in)	A4（11.69 × 8.27 英寸）
+A5 (8.27 x 5.83 in)	A5（8.27 × 5.83 英寸）
+AI agents	AI 智能体
+AI in Kelvin	Kelvin 中的 AI
+AI is off	AI 已关闭
+AI is off. Turn it on first.	AI 已关闭。请先开启。
+AI setting was not saved	AI 设置未保存
+API server is off	API 服务器已关闭
+About	关于
+About Kelvin	关于 Kelvin
+About sections	关于分区
+About this update	关于此次更新
+Absolute, or relative to the board file. Created when it does not exist.	绝对路径，或相对于电路板文件的路径。不存在时将创建。
+Absolute, or relative to the schematic file. Created when it does not exist.	绝对路径，或相对于原理图文件。不存在时创建。
+Accept a very large image	接受非常大的图像
+Accept applies everything this plugin changed as one step.	接受会将此插件更改的所有内容作为一步应用。
+Accept or reject each proposal before it applies.	在应用每个提案前接受或拒绝它。
+Accept or reject it, then run the plugin again.	请接受或拒绝它，然后再次运行插件。
+Accept the agent's proposal	接受智能体的提案
+Accept to check the full board. Reject keeps the original route.	接受以检查整块电路板。拒绝则保留原始布线。
+Accept to try Optimize tracks next, or reject to route from Checks. You can undo all three edits together.	接受后将接着尝试优化走线，拒绝则从检查面板布线。你可以一起撤销这三次编辑。
+Action Plugins	动作插件
+Activate extension snaps on hover	悬停时激活延伸吸附
+Active	启用
+Add	添加
+Add 3D model	添加 3D 模型
+Add Alias	添加别名
+Add Assignment	添加分配
+Add Condition	添加条件
+Add Dielectric Layer…	添加介质层…
+Add Existing Library	添加现有库
+Add Existing picks a library from disk. Add Row starts an empty entry.	“添加现有”会从磁盘选择库。“添加行”会创建空条目。
+Add Exporter	添加导出器...
+Add Field puts the first one in.	添加字段会将第一个字段加入。
+Add File…	添加文件…
+Add Footprint to Board	将封装添加到电路板
+Add Item…	添加项…
+Add Member	添加成员
+Add PWR_FLAG to this net	向此网络添加 PWR_FLAG
+Add Row	添加行
+Add Search Folder	添加搜索文件夹
+Add Symbol	添加符号
+Add Text Variable	添加文本变量
+Add Track Row	添加走线行
+Add Tuning Profile	添加等长调节配置
+Add User Defined Layer…	添加用户定义层...
+Add Via Override	添加过孔覆盖
+Add a title first	请先添加标题
+Add a variant and make it the current one.	添加变体并将其设为当前变体。
+Add alias	添加别名
+Add all imported items to a new group.	将所有导入的项目添加到新的分组中
+Add alternate	添加替代功能
+Add body style	添加体样式
+Add comment	添加注释
+Add condition	添加条件
+Add copper	添加铜层
+Add default repository	添加默认仓库
+Add destination	添加目标位置
+Add dielectric layer	添加介质层
+Add dogbones	添加狗骨
+Add field…	添加字段…
+Add file	添加文件
+Add filter	添加筛选
+Add generator	添加生成器
+Add grid	添加栅格
+Add ground	添加接地
+Add group	添加组
+Add job	添加作业
+Add libraries to	将库添加到
+Add member	添加成员
+Add pin	添加固定点
+Add pin puts the first row in the table.	添加引脚会将第一行放入表中。
+Add project to version control	为工程添加版本控制集成...
+Add provider	添加提供商
+Add rule	添加规则
+Add teardrops at T-junctions across the board	在整个电路板的 T 型连接处添加泪滴
+Add teardrops on the track connections of the pad	在焊盘的走线连接处添加泪滴
+Add teardrops with specified values	添加指定值的泪滴
+Add text item	添加文本项
+Add the items of the file to the end of this drawing sheet.	将文件中的项添加到此图纸的末尾。
+Add the library that defines it, or change the symbol's model, then run again.	添加定义它的库，或更改符号的模型，然后重新运行。
+Add the library that defines the submodel, then run again.	添加定义该子模型的库，然后重新运行。
+Add to presets	添加到预设
+Add tuning profile	添加等长调节配置
+Add user defined layer	添加用户定义层...
+Add variable	添加变量
+Added	已添加
+Adding the project to version control	正在将项目添加到版本控制
+Address	地址
+Adds	新增
+Adds the board file name, the item counts and the text of problems from this board.	添加电路板文件名、条目数量以及此电路板的问题文本。
+Adhesive	胶粘层
+Adjust dielectric thickness	调整电介质厚度
+After	更改后
+After · 12.70 mm	优化后 · 12.70 mm
+Agent	智能体
+Agent run (	智能体运行（
+Agent script	智能体脚本
+Agents can read your design, run the checks and propose edits. Kelvin works the same without them.	智能体可以读取你的设计、运行检查并提议修改。没有它们，Kelvin 也能正常工作。
+Agents outside Kelvin	Kelvin 之外的智能体
+All Files (*.*)	所有文件 (*.*)
+All alternate pin functions (excludes base name)	所有备用引脚功能（不含基本名称）
+All dielectric thickness layers are locked.	所有介质厚度层均已锁定。
+All footprints on board	电路板上的所有封装
+All layers cleared	已清除所有图层
+All layers in one file	所有图层放在一个文件中
+All layers in separate files	所有图层分别放在不同文件中
+All nets	所有网络
+All of this comes with you. Kelvin only reads your KiCad folder and never changes it.	这些内容都会一并导入。Kelvin 只读取你的 KiCad 文件夹，绝不会更改它。
+All pins	所有引脚
+All program settings reset to defaults.	所有程序设置已重置为默认值。
+All projects	所有项目
+All symbol tools and commands	所有符号工具和命令
+All templates	所有模板
+Allow	允许
+Allow field autoplace to change justification	允许放置字段时自动对齐
+Allow it in System Settings, Privacy and Security, Files and Folders.	请在系统设置 > 隐私与安全性 > 文件与文件夹中允许访问。
+Allow manual canvas scaling	允许手动缩放画布
+Allow moving existing tracks	允许移动现有走线
+Allow runs this operation once.	允许会运行一次此操作。
+Allow this file operation?	允许此文件操作？
+Allow unconstrained pin swaps is off in the schematic preferences.	原理图偏好设置中的“允许无约束引脚交换”已关闭。
+Already on.	已开启
+Also plot on each layer	在每个图层上也绘制
+Alternate pin functions	引脚替代功能
+Alternate pin name	引脚复用名称
+Alternate selected	已选中替代项
+Always align autoplaced fields to the 50 mil grid	放置字段时自动对齐到 50mil 栅格
+Ambient camera light	相机环境光
+Ambient occlusion and reflections	环境光遮蔽和反射
+Amend anyway	仍然修正
+Amend last commit	修正上次提交
+Amending the last commit	正在修改上次提交
+An angle in degrees.	角度，单位为度
+An autoroute is already running.	自动布线已在运行。
+An autoroute is running. Stop it or keep its routes first.	自动布线正在运行。请先停止或保留其布线。
+An autoroute is running: the board is locked until it ends. Esc stops it.	自动布线正在运行：电路板将被锁定，直到其结束。按 Esc 可停止。
+An import adds the symbol, footprint and 3D model to the project library kelvin-parts.	导入会将符号、封装和 3D 模型添加到项目库 kelvin-parts。
+An operating point has no trace to plot. Its values are in the plot area and on the schematic.	工作点没有可绘制的曲线，其数值显示在绘图区和原理图上。
+An optional prefix for the back, such as B_.	背面的可选前缀，例如 B_。
+An optional prefix for the front, such as F_.	正面的可选前缀，例如 F_。
+Analog	模拟
+Analysis	分析
+Anchor footprint	封装锚点
+Angle between items	项目之间的夹角
+Annotate or Clear Annotation reports here.	标注或清除标注会在此处报告。
+Annular rings	孔环
+Another Kelvin or KiCad holds its socket. Quit it, then switch the server off and on in Preferences.	另一个 Kelvin 或 KiCad 占用了其套接字。请退出它，然后在偏好设置中关闭并重新开启服务器。
+Another change waits for your review. Accept or reject it first.	另一项更改正等待你的审阅。请先接受或拒绝它。
+Another plugin is running. Run Stop Plugin from the command palette, then start this one.	另一个插件正在运行。请在命令面板中运行“停止插件”，然后启动此插件。
+Another program	其他程序
+Answer the question, then quit again	请先回答该问题，然后再次退出
+Answer the voltage question first.	请先回答电压问题。
+Antialiasing	抗锯齿
+Any layer	任意图层
+Any net	任意网络
+Any net class	任意网络类
+Any symbol	任意符号
+App theme	应用主题
+Appearance preset	外观预设
+Append	追加
+Append a drawing sheet	追加图纸
+Apply	应用
+Apply adjustment	应用调整
+Apply analysis	应用分析
+Apply and stay	应用并保持打开
+Apply anyway	仍要应用
+Apply changes	应用更改
+Apply edits and save inside the project without asking. Undo the run any time.	直接应用编辑并保存到项目中，无需询问。可随时撤销本次运行。
+Apply edits immediately. Keep or undo the whole run at the end.	立即应用编辑。结束时保留或撤销整个运行。
+Apply format	应用格式
+Apply order	应用顺序
+Apply pending changes	应用挂起的更改
+Apply settings	应用设置
+Apply to all	应用全部
+Apply zone changes	应用覆铜区更改
+Applying package changes	应用扩展内容包变更
+Arc drawing accuracy	圆弧绘制精度
+Arc editing mode	弧线编辑模式
+Arc radius	弧线, 半径
+Archive Project	打包工程...
+Area limit	面积限制
+Arrange	排列
+Arrange Items	排列项目
+Array	阵列
+Arrow length	箭头长度
+Ask	询问
+Ask about this design	就此设计提问
+Ask about this design…	就此设计提问…
+Ask an agent	询问智能体
+Ask an agent. An agent is working	询问智能体。智能体正在工作
+Ask it about your board. It sees the board through Kelvin and changes nothing until you accept.	向它询问你的电路板。它通过 Kelvin 查看电路板，在你接受前不会做任何更改。
+Ask the last request again	再次发送上次的请求
+Asking gh which GitHub account is active for github.com…	正在询问 gh 哪个 GitHub 账户已登录 github.com…
+Asks for no permissions.	不请求任何权限
+Assembly	装配
+Assembly review	装配审阅
+Assign	分配
+Assign Netclass	分配网络类...
+Assign a net in Zone Properties.	请在覆铜区属性中指定网络。
+Assign footprints…	分配封装…
+Associations	关联
+At the pointer, the origin of the file lands on the last point of the pointer on the sheet. At a position, it lands on the point below.	在指针处，文件的原点落在指针在图纸上的最后一个点。在位置处，原点落在下方所设的点。
+Attached	已连接
+Author e-mail	作者邮箱
+Author name	作者
+Auto Assign	自动分配
+Auto pan speed	自动平移速度
+Auto-apply	自动应用
+Auto-assign	自动分配
+Auto-save recovery	恢复自动保存的文件
+Automatic range	自动范围
+Automatically place symbol fields	自动放置符号字段
+Autoplacing R12	正在自动放置 R12
+Autoplacing footprints	正在自动放置封装
+Autoplacing was canceled. Nothing moved.	自动放置已取消。未移动任何内容。
+Autoroute	自动布线
+Autoroute works on the board.	自动布线仅适用于电路板。
+Autosave failed	自动保存失败
+Available	可用
+Available path substitutions	可用的替换路径
+Available paths	可用路径
+Azimuth around the board	绕电路板的方位角
+B (17 x 11 in)	B（17 × 11 英寸）
+B (unit letter for pin 3)	B（引脚 3 的单元字母）
+BOM preset	BOM 预设
+BOM revision	BOM 修订
+BPP	像素深度
+BREP (OCCT)	BREP（OCCT）
+Back Annotate	反向标注
+Back copper	背面铜层
+Back only	仅背面
+Back prefix	底层前缀
+Back reference start	底层位号起点
+Back side	底层
+Back to draft	返回草稿
+Back to projects	返回项目
+Back to the findings	返回检查结果
+Backdrill appears on a plated pad with a round hole.	背钻显示在带圆孔的金属化焊盘上。
+Background color	背景颜色
+Background style	背景样式
+Backup running	备份进行中
+Balanced	均衡
+Base pin name (ignoring alternates)	基本引脚名称（忽略备用功能）
+Base unit	基本单位
+Based on location of	基于...位置
+Before	更改前
+Before · 15.33 mm	优化前 · 15.33 mm
+Before, after and changes	修改前后与变化
+Best length (L)	最优长度 (L)
+Best width (W)	最优宽度 (W)
+Bezier curve	贝塞尔曲线
+Big endian	大端序
+Bill of materials	BOM (物料清单)
+Bill of materials formatting presets	物料清单格式预设
+Bill of materials presets	物料清单预设
+Black & White Picture	黑白 (二值化) 图片
+Black / white threshold	黑 / 白阈值
+Blind or buried via to layer	盲孔或埋孔至图层
+Board Footprint Properties	电路板封装属性
+Board check is off	电路板检查已关闭
+Board check is on	电路板检查已开启
+Board editor	电路板编辑器
+Board editor and Gerber viewer	电路板编辑器和 Gerber 查看器
+Board file	电路板文件
+Board file not found on disk. Save the board before exporting STEP.	磁盘上找不到电路板文件。导出 STEP 前请先保存电路板。
+Board items	电路板项目
+Board outline chaining tolerance	电路板外框容差
+Board reference point	电路板参考点
+Board selection visibility ratio	电路板选择可见度比例
+Board statistics report	电路板统计报告
+Board thickness	板厚
+Board thickness from stackup	电路板叠层厚度
+Board to import	要导入的电路板
+Board updated from the schematic	电路板已从原理图更新
+Board updates from the schematic	来自原理图的电路板更新
+Body style	图形样式
+Body style name	体样式名称
+Body styles	图形样式
+Both axes	双轴
+Bottom angle	底部角度
+Bottom backdrill must-cut	底层背钻必切
+Bottom backdrill size	底层背钻尺寸
+Bottom depth	底部深度
+Bottom light	底部光线
+Bottom post-machining	底部后加工
+Bottom reference	底层位号
+Bottom size	底部尺寸
+Bounding boxes	边界框
+Branch following timeout (ms)	分支跟随超时 (ms)
+Branch name	分支名称
+Branches	分支
+Break association	解除关联
+Bring in KiCad settings again	再次导入 KiCad 设置
+Bring in your KiCad settings again.	再次导入你的 KiCad 设置。
+Bring it over	导入
+Bring it over again	再次导入
+Bring them over	导入它们
+Bringing it over…	正在导入…
+Brown	棕色
+Browse Scripts…	浏览脚本...
+Browse for a file	浏览文件
+Browse keeps a copy of the chosen file in the file of the document.	浏览会将所选文件的副本保存在文档文件中。
+Browse requests a native picker	浏览会请求系统原生选择器
+Browse…	浏览…
+Building the 3D view	正在构建 3D 视图
+Building the board outline…	正在构建板框…
+Building the board…	正在构建电路板…
+Building the layers…	正在构建图层…
+Building the preview on a copy of the board…	正在电路板副本上构建预览…
+Built into Kelvin	Kelvin 内置
+Built-in	内置
+Built-in model	内置模型
+Buried microstrip over	埋入式微带线，参考层：
+Bus Definition	总线定义
+Bus Unfold	展开总线
+Bus definitions	总线定义
+Bus entry	总线入口
+Buses and bus labels	总线和总线标签
+Buses that need migration	需要迁移的总线
+Button	按钮
+By field name	按字段名称
+By layer	按层
+By net	按网络
+By net class	按网络类
+By parent footprint library link	按父封装的库链接
+By parent reference designator	按父位号
+By parent symbol library id	按父级符号库标识
+By parent symbol type	按父级符号类型
+Bypass	旁路
+C (22 x 17 in)	C（22 × 17 英寸）
+CADSTAR Schematic Archive	CADSTAR 原理图归档
+COMPANY	厂商
+CSA archive file	CSA 归档文件
+CSV files	CSV 文件
+CUSTOM	自定义
+Cache size	缓存大小
+Cache timeout	缓存超时
+Calculator	计算器
+Calculator settings not saved	计算器设置未保存
+Camera	相机
+Camera light	相机灯光
+Can edit files, use the network and open programs.	可编辑文件、使用网络和打开程序。
+Can edit the design and write project files.	可编辑设计并写入项目文件。
+Can read and edit the board and schematic.	可读取并编辑电路板和原理图。
+Cancel	取消
+Cancel import	取消导入
+Cancel opening	取消打开
+Cancel reload	取消重新加载
+Cancel route	取消布线
+Cancel saving	取消保存
+Cancel the running autoplacer	取消正在运行的自动布局器
+Cancel the running check or zone fill	取消正在运行的检查或覆铜区填充
+Canceled.	已取消
+Canceled. The zones keep their fills.	已取消。覆铜区保留其填充。
+Cancelled by you.	已由你取消
+Cannot export BOM: there are no footprints on the board.	无法导出 BOM：电路板上没有封装。
+Cannot open jobset	无法打开作业集
+Cannot open the board file for the footprint positions.	无法打开电路板文件以获取封装位置。
+Cannot use this folder	无法使用此文件夹
+Canvas	画布
+Canvas scale	画布缩放
+Can’t open the folder picker	无法打开文件夹选择器
+Can’t read the net	无法读取网络
+Capture a 4K studio picture	拍摄 4K 工作室图片
+Capture a studio turntable	拍摄工作室转台
+Capture failed. Try capturing the view again.	捕获失败。请重新捕获视图。
+Capture progress	捕获进度
+Cell contents	单元格内容
+Center on source items	以源项为中心
+Center pos X	圆心 X
+Center pos Y	圆心 Y
+Centre	居中
+Centre position	中心位置
+Centroid	质心
+Ceramic	陶瓷
+Chamfer bottom left	左下倒角
+Chamfer bottom right	右下倒角
+Chamfer distance or fillet radius	倒角距离或圆角半径
+Chamfer size	倒角大小
+Chamfer top left	左上倒角
+Chamfer top right	右上倒角
+Change Footprint…	替换封装…
+Change color	更改颜色
+Change in Preferences · PCB Editor · Origin & Axes	在偏好设置 · PCB 编辑器 · 原点和坐标轴中更改
+Change log	变更日志
+Change nets	修改网络
+Change replaces the matching footprints by the new footprint.	“更改”会用新封装替换匹配的封装。
+Change reports here.	更改会在此处报告。
+Change role	更改角色
+Change simulator pan and zoom gestures in Mouse and Touchpad.	在鼠标和触控板中更改模拟器的平移和缩放手势。
+Change symbols matching library identifier	替换使用此库标识的符号
+Change symbols matching reference designator	替换与给定位号相同的符号
+Change symbols matching value	替换值与给定值相同的符号
+Change symbol…	替换符号...
+Change the design	更改设计
+Change under Board Setup.	请在电路板设置中更改。
+Changed by a commit to pull	有可拉取的提交
+Changed by a commit to push	有可推送的提交
+Changes	更改
+Changes apply at once. Undo in the sheet undoes them.	更改立即生效。在图纸中撤销即可撤销这些更改。
+Changes since the last save	自上次保存以来的更改
+Changes to apply	要应用的更改
+Changes to apply:	要应用的更改：
+Changing file extension will change file type. Press Enter again to continue.	更改文件扩展名将更改文件类型。请再次按 Enter 继续。
+Changing this starts a fresh session. Earlier messages stay in History.	更改此项将开启新会话。之前的消息会保留在历史记录中。
+Chat	对话
+Chat sidebar	对话侧边栏
+Check	检查
+Check Footprint	检查封装
+Check Footprint lists the problems of the open footprint.	“检查封装”会列出当前打开封装的问题。
+Check again	重新检查
+Check all	全部勾选
+Check all rules (slower)	检查所有规则（较慢）
+Check all update options	选中所有更新选项
+Check creepage across slots	检查跨槽爬电距离
+Check did not run	检查未运行
+Check for Kelvin updates on startup	启动时检查 Kelvin 更新
+Check now	立即检查
+Check options	检查选项
+Check that the import record in the settings folder is readable and intact.	请检查设置文件夹中的导入记录是否可读且完整。
+Check the board after each edit	每次编辑后检查电路板
+Check the board against the schematic after each edit	每次编辑后对照原理图检查电路板
+Check the board first to find the missing connection.	先检查电路板以找出缺失的连接。
+Check the file and its permissions, then try again.	请检查文件及其权限，然后重试。
+Check the open net	检查未连接的网络
+Check the output folder and try again.	请检查输出文件夹并重试。
+Check the result against every design rule.	对照每条设计规则检查结果。
+Check the whole board	检查整块电路板
+Check value	检查数值
+Check zone fills before the export	导出前检查覆铜区填充
+Checked by hand on the bench	在实验台上手动检查
+Checker	检查器
+Checking board updates…	正在检查电路板更新…
+Checking netclass 'Default' clearance: 0.2000 mm.	正在检查网络类“Default”的间距：0.2000 mm。
+Checking the Python interpreter…	正在检查 Python 解释器…
+Checking the board against the schematic…	正在对照原理图检查电路板…
+Checking the proposed copper against the current board…	正在对照当前电路板检查建议的铜皮…
+Checking the remote	正在检查远程
+Checks	检查
+Checks flags the result as stale after edits. Rerun DRC to update it in place.	编辑后，检查面板会将结果标记为过期。重新运行 DRC 以就地更新。
+Checks now shows the new result. Undo the route to see how Kelvin marks an outdated check.	检查面板现在显示新结果。撤销布线可查看 Kelvin 如何标记过期的检查。
+Checks run as jobs here. Read their results in the log after the run.	检查会在此作为作业运行。运行后请在日志中查看其结果。
+Checks run on the board and the schematic	检查在电路板和原理图上运行
+Choose Apply anyway at If the net shorts other nets.	在“如果网络与其他网络短路”处选择“仍然应用”。
+Choose Change nets or Leave nets at Pads on the old net.	在“旧网络上的焊盘”处选择“更改网络”或“保留网络”。
+Choose Configure to add the address of a provider.	选择“配置”以添加提供商的地址。
+Choose Footprint	选择封装
+Choose New Theme to edit a copy of these colors.	请选择新建主题来编辑这些颜色的副本。
+Choose Run DRC in Checks to see what changed.	在检查面板中选择运行 DRC 以查看有哪些变化。
+Choose a 3D format for the board and its components.	为电路板及其元件选择 3D 格式。
+Choose a KiCad settings folder	选择 KiCad 设置文件夹
+Choose a Python 3 interpreter to run external plugins.	请选择用于运行外部插件的 Python 3 解释器。
+Choose a design block and select items first.	请先选择一个设计块并选中项目。
+Choose a design block first.	请先选择设计块
+Choose a design block that has a layout for this view.	请选择具有此视图布局的设计块。
+Choose a design block that has a schematic.	请选择包含原理图的设计块。
+Choose a file	选择文件
+Choose a file and a setting.	请选择文件和设置。
+Choose a folder for the downloaded libraries.	选择已下载库的文件夹。
+Choose a folder in this project	选择此项目中的文件夹
+Choose a folder.	请选择文件夹
+Choose a footprint to see it in 3D	选择封装以在 3D 中查看
+Choose a layer	选择图层
+Choose a library.	请选择库
+Choose a material	选择材料
+Choose a model that the library defines, or add the library that does, then run again.	选择该库中已定义的模型，或添加已定义该模型的库，然后重新运行。
+Choose a net class	选择网络类
+Choose a pin first, or the file defines no model for it.	请先选择引脚，否则该文件未为其定义模型。
+Choose a project folder with write access and enough free space.	请选择具有写入权限且空间充足的项目文件夹。
+Choose a shape file. Its X and Y scales set the polygon size.	选择形状文件。其 X 和 Y 比例决定多边形尺寸。
+Choose a symbol	选择符号
+Choose a symbol in the list first.	请先在列表中选择一个符号。
+Choose a template from the list.	请从列表中选择模板。
+Choose a template.	请选择模板
+Choose a text editor	选择文本编辑器
+Choose a unique rule name.	请使用不重复的规则名称。
+Choose a writable folder inside the project, outside its history and settings folders.	请在项目内选择可写入的文件夹，且不要位于其历史记录和设置文件夹中。
+Choose another folder to keep both copies.	请选择另一个文件夹以保留两份副本。
+Choose at least one net.	请至少选择一个网络。
+Choose columns	选择列
+Choose destination folder	选择目标文件夹
+Choose editor…	选择编辑器…
+Choose folder…	选择文件夹…
+Choose footprint	选择封装
+Choose from the available footprints or type the reference.	从可用封装中选择，或输入位号。
+Choose model	选择模型
+Choose model…	选择模型…
+Choose routing layers	选择布线层
+Choose the Footprint field, then choose a footprint for it.	先选择封装字段，再为其选择封装。
+Choose the SSH private key	选择 SSH 私钥
+Choose the folder to clone into	选择要克隆到的文件夹
+Choose the folder yourself…	自行选择文件夹…
+Choose the layers and output folder in Kelvin, then send the production files to your manufacturer.	在 Kelvin 中选择图层和输出文件夹，然后将生产文件发送给制造商。
+Choose the model in the list first. Empty: the first candidate. Choose a candidate, or the existing reference, to use it instead.	请先在列表中选择模型。留空：使用第一个候选项。选择候选项或现有引用即可改用它。
+Choose the newer version	选择较新的版本
+Choose the older version	选择较旧的版本
+Choose the private key file	选择私钥文件
+Choose the reference item.	选择参考项
+Choose what comes with you	选择要导入的内容
+Choose what the agent may change	选择智能体可更改的内容
+Choose where displayed coordinates start. Board items stay in place.	选择显示坐标的起点。电路板上的元素保持原位。
+Choose…	选择…
+Chosen default field	选定的默认字段
+Chosen nets	所选网络
+Circuit copied	电路已复制
+Circuit pasted	电路已粘贴
+Classic	经典
+Clear Fills	清除填充
+Clear Selection	清除选择
+Clear a filter to see the other pins.	清除筛选以查看其他引脚。
+Clear alternate	清除替代快捷键
+Clear filter	清除筛选
+Clear hotkey	清除快捷键
+Clear in Gerber files	在 Gerber 文件中清除
+Clear list	清空列表
+Clear search	清除搜索
+Clear selection	清除选择
+Clear the filter to see every symbol of the scope.	清除筛选以查看此范围内的所有符号。
+Clear the focus lens	清除聚焦透镜
+Clear the selection	清除选择
+Clearance resolution	间距解析
+Click a component to tune it	点击元件进行等长调节
+Click a corner of the rectangle	点击矩形的一个角
+Click a track to tune	点击走线进行等长调节
+Click away clears	点击别处清除
+Click over the sheet.	请在图纸上点击
+Click the end of the line, or press Esc to drop it	点击线的端点，或按 Esc 放弃
+Click the eye to hide the entire proposal. The board stays untouched until you accept.	点击眼睛图标隐藏整个提案。在接受之前，电路板保持不变。
+Click the opposite corner, or press Esc to drop the rectangle	点击对角，或按 Esc 放弃矩形
+Click the pads in the order of the numbers. Pad names hold 4 characters at most.	按数字顺序点击焊盘。焊盘名称最多 4 个字符。
+Click the sparkle in the bottom toolbar or use the shortcut to request a route.	点击底部工具栏中的星芒图标，或使用快捷键请求布线。
+Click the start of the line	点击线的起点
+Click to place the bitmap	点击放置位图
+Click to place the text	点击放置文本
+Click to place · Esc to cancel	点击放置 · Esc 取消
+Click to put the item down, or press Esc to put it back	点击放置该项，或按 Esc 将其放回
+Click to put the items down, or press Esc to put them back	点击放置这些项，或按 Esc 将它们放回
+Click to start measuring	点击开始测量
+Clicking the Generate button creates a BOM file with the selected generator.	单击“生成”按钮会使用所选生成器创建 BOM 文件。
+Clipboard and Pads	剪贴板和焊盘
+Clone	克隆
+Clone repository…	克隆仓库…
+Cloning repository	正在克隆仓库
+Close	关闭
+Close (Esc)	关闭 (Esc)
+Close Checks	关闭检查面板
+Close Split	关闭分屏
+Close What's new	关闭新功能
+Close and discard	关闭并放弃
+Close and remind me later	关闭并稍后提醒
+Close bar	关闭栏
+Close chat	关闭对话
+Close columns	关闭列
+Close columns (Esc)	关闭列（Esc）
+Close find	关闭查找
+Close options	关闭选项
+Close options without keeping them	关闭选项而不保留
+Close plugin	关闭插件
+Close simulator	关闭仿真器
+Close syntax help	关闭语法帮助
+Close syntax help (Esc)	关闭语法帮助（Esc）
+Close the agent bar	关闭智能体栏
+Close the assembly view	关闭装配视图
+Close the bill of materials	关闭 BOM（物料清单）
+Close the comparison (Escape)	关闭比较（Escape）
+Close the field.	关闭该字段
+Cmd+H hides the app on macOS.	在 macOS 上，Cmd+H 会隐藏应用。
+Cmd+M minimizes the window on macOS.	在 macOS 上，Cmd+M 会最小化窗口。
+Cmd+Space opens Spotlight.	Cmd+Space 会打开 Spotlight。
+Cmd+W closes the project on macOS.	在 macOS 上，Cmd+W 会关闭项目。
+Coaxial Cable	同轴电缆
+Code preview	代码预览
+Collapse	折叠
+Collapse group	折叠组
+Collapse library	折叠库
+Color from the board stackup	颜色取自电路板叠层
+Color highlight opacity	高亮颜色不透明度
+Color highlight thickness	高亮颜色线宽
+Color theme	配色主题
+Color themes	颜色主题
+Colors from the board stackup	颜色取自电路板叠层
+Column label	列标签
+Columns from bottom left	列：从左下开始
+Columns from bottom right	列：从右下开始
+Columns from top left	列：从左上开始
+Columns from top right	列：从右上开始
+Coming from KiCad	从 KiCad 转来
+Command line	命令行
+Command name	命令名称
+Command palette	命令面板
+Commands	命令
+Comment1	注释 1
+Comment2	注释 2
+Comment3	注释 3
+Comment4	注释 4
+Comment5	注释 5
+Comment6	注释 6
+Comment7	注释 7
+Comment8	注释 8
+Comment9	注释 9
+Commit	提交
+Commit 1 file	提交 1 个文件
+Commit message	提交消息
+Committing	正在提交
+Common to all body styles (De Morgan)	适用于所有体样式（德摩根）
+Common to all units in symbol	作用于符号的所有单元
+Company	厂商
+Compare against the last run	与上次运行比较
+Compare footprint	比较封装
+Compare route length	比较布线长度
+Compare symbol	比较符号
+Compare the copper	比较铜皮
+Compared design	比较的设计
+Comparing the two versions	正在比较两个版本
+Comparing with the saved design…	正在与已保存的设计比较…
+Compatibility mode	兼容模式
+Component	元件
+Component class	元件类
+Component type	元件类型
+Components matching filter	元件匹配过滤器
+Compress the output	压缩输出
+Condition	条件
+Conditional text display	条件文本显示
+Configure Paths…	配置路径…
+Configure…	配置…
+Confirm	确认
+Conflicted	冲突
+Connect	连接
+Connect a ground symbol to the circuit, then run again.	将接地符号连接到电路，然后重新运行。
+Connect agents outside Kelvin…	连接 Kelvin 外部的智能体…
+Connect an agent outside Kelvin	连接 Kelvin 外部的智能体
+Connect the track to D1, pad 2	将走线连接到 D1 的 2 号焊盘
+Connect to D1	连接到 D1
+Connected	已连接
+Connected items	已连接项
+Connected to the database.	已连接到数据库
+Connection method	连接方式
+Connection stopped. Look again to check the file.	连接已停止。请再次查找以检查文件。
+Connection string	连接字符串 (URL)
+Connection testing is offline.	连接测试处于离线状态。
+Connects	连接
+Console	控制台
+Console output	控制台输出
+Constraints resolution	约束解析
+Continue	继续
+Contrast Mode	对比度模式
+Conversation	对话
+Conversation history	对话历史
+Conversion	转换
+Conversion settings	转换设置
+Convert	转换
+Convert to greyscale	转换为灰度
+Convert zone	转换覆铜区
+Convex hull	凸包
+Coordinate format	坐标格式
+Coordinates use the PCB Editor’s display origin. These axes apply only to footprints.	坐标使用 PCB 编辑器的显示原点。这些坐标轴仅适用于封装。
+Copied to the clipboard.	已复制到剪贴板
+Coplanar Waveguide	共面波导
+Copper Pour	覆铜
+Copper finish	镀铜处理
+Copper layers of the board	电路板的铜层
+Copy	复制
+Copy CSV	复制 CSV
+Copy Version Info	复制版本信息
+Copy a circuit with Copy circuit first.	请先使用“复制电路”命令来复制电路。
+Copy error	复制错误
+Copy image	复制图像
+Copy label name to pin	将标签名称复制到引脚
+Copy link	复制链接
+Copy of a footprint on the board	电路板上封装的副本
+Copy pin name to label	将引脚名称复制到标签
+Copy placement	复制布局
+Copy report	复制报告
+Copy setup from	复制设置来源
+Copy the OpenGL buffer on swap	交换时复制 OpenGL 缓冲区
+Copy the cursor values	复制光标值
+Copy the plot image to the clipboard	将绘图图像复制到剪贴板
+Copy the plotted values as CSV	将绘制的数值复制为 CSV
+Copy the result	复制结果
+Copy the selected circuit with its board layout	复制所选电路及其电路板布局
+Copy the variant under a new name.	以新名称复制变体。
+Copy this finding as text	将此检查结果复制为文本
+Copy zones and graphics	复制覆铜区和图形
+Corner	拐角
+Corner size	圆角尺寸
+Corner smoothing	拐角平滑
+Corner style	角的样式
+Corners and Points	拐角与点
+Coroutine stack size	协程栈大小
+Could not calculate. Check the inputs and try again.	无法计算。请检查输入并重试。
+Could not calculate. Fill in every input and try again.	无法计算。请填写所有输入并重试。
+Could not compare the changes. Check the saved design before you decide.	无法比较更改。请在决定前检查已保存的设计。
+Could not connect with this connection string.	无法使用此连接字符串连接。
+Could not open the KiCad import report	无法打开 KiCad 导入报告
+Could not open the file picker	无法打开文件选择器
+Could not open the folder picker	无法打开文件夹选择器
+Could not open the project	无法打开项目
+Could not save a copy	无法保存副本
+Could not save placement marks beside the board	无法在电路板旁保存贴装标记
+Could not write the fabrication files	无法写入制板文件
+Could not write the panel files	无法写入拼板文件
+Coupled Microstrip	耦合微带线
+Create	创建
+Create (or open) a project to edit a footprint.	请创建（或打开）项目以编辑封装。
+Create (or open) a project to edit a symbol.	请创建（或打开）项目以编辑符号。
+Create New Folder	新建文件夹
+Create Zone from Selection	从选区创建填充区...
+Create a New Folder	创建新文件夹
+Create a design block library first.	请先创建设计块库。
+Create a design block library to save a block.	请先创建设计块库以保存设计块。
+Create a symbol to see its fields here.	创建符号即可在此处查看其字段。
+Create array	创建阵列
+Create folder	创建文件夹
+Create library…	创建库…
+Create project	创建项目
+Create project file	创建项目文件
+Create symbol	创建符号
+Create the color theme User from these layer colors, to edit them	根据这些图层颜色创建颜色主题 User，以便编辑它们
+Create this branch and switch to it	创建此分支并切换到它
+Cross out	划掉
+Cross-out DNP footprints on fabrication layers	在制造图层上划掉 DNP 封装
+Cross-probe	交叉探测
+Cross-probe the same net	交叉探测同一网络
+Crosshair style	十字光标样式
+Current (A)	电流（A）
+Current body style only	仅当前体样式
+Current density:	电流密度
+Current grid	当前栅格
+Current layer only	仅当前图层
+Current unit only	仅当前单元
+Currently matching nets	当前匹配的网络
+Cursor start X	光标起点 X
+Cursor start Y	光标起点 Y
+Cursors	光标
+Custom assignments	自定义分配
+Custom body styles	自定义图形样式
+Custom color	自定义颜色
+Custom format	自定义格式
+Custom paper size	自定义页面尺寸
+Custom scale	自定义比例
+Custom shape primitives	自定义形状图元
+Custom values	自定义值
+Custom values (in use)	自定义值（使用中）
+Custom view	自定义视图
+Cut	剪切
+Cycle layer colors	循环切换图层颜色
+D (34 x 22 in)	D（34 × 22 英寸）
+D again	再次按 D
+D code	D 码
+D code labels	D 码标签
+D codes	D 码
+D-code text	D 码文本
+DC sweep	直流扫描
+DDR4 data	DDR4 数据
+DNP footprints on fabrication layers	制造图层上的 DNP 封装
+DRC Dialog	DRC 对话框
+DRC copper sliver angle tolerance	DRC 铜细丝角度容差
+DRC copper sliver width tolerance	DRC 铜细丝宽度容差
+DRC found something other than the gap. Run DRC again.	DRC 发现了间隙以外的其他问题。请重新运行 DRC。
+DRC has not run on this board yet.	尚未对此电路板运行 DRC。
+DRC has not run on this board yet. Run DRC from the Inspect menu.	尚未对此电路板运行 DRC。请从“检查”菜单运行 DRC。
+DRC has not run since your last edit.	自上次编辑以来尚未运行 DRC。
+DRC has not run since your last edit. Run DRC from the Inspect menu.	自上次编辑后尚未运行 DRC。请从“检查”菜单运行 DRC。
+DRC incomplete: the custom rules file could not be read (line 12: expected a layer name). The other tests ran.	DRC 未完成：无法读取自定义规则文件（第 12 行：应为图层名称）。其他测试已运行。
+DRC markers	DRC 标记
+DRC minimum copper sliver length	DRC 最小铜细丝长度
+DRC near the change: checking	更改附近的 DRC：检查中
+DRC near the change: no new violations	更改附近的 DRC：无新增违规
+DRC near the change: not checked	更改附近的 DRC：未检查
+DRC tolerance	DRC 容差
+DRC was updated only near your last edit. Run a full DRC from the Inspect menu.	DRC 仅更新了上次编辑附近的部分。请从“检查”菜单运行完整 DRC。
+DRC was updated only near your last edit. Run a full DRC.	DRC 仅在上次编辑附近更新过。请运行完整的 DRC。
+DXF default line width	DXF 默认线宽
+DXF default units	DXF 默认单位
+DXF export units	DXF 导出单位
+Dark plot	深色绘图
+Dash	虚线
+Dash length	虚线长度
+Dash-dot	点划线
+Dash-dot-dot	双点划线
+Dashed lines	虚线
+Data sources	数据源
+Database	数据库
+Debug PDF output	调试 PDF 输出
+Debug zone fills	调试覆铜区填充
+Decide on the batch	决定是否应用这批更改
+Decimal	小数
+Decrease steps	减少步数
+Default	默认
+Default drawing sheet	默认图纸
+Default fields	默认字段
+Default font	默认字体
+Default line width	默认线宽
+Default pin length	默认引脚引线长度
+Default pin name size	默认引脚名称文本高度
+Default pin number size	默认引脚编号大小
+Default presets cannot be modified. Use a different name.	不能修改默认预设。请使用其他名称。
+Default properties for new dimension objects	新建测量标注对象的默认属性
+Default properties for new graphics and text	新建图形或文本对象的默认属性
+Default properties for new zones	新建填充区的默认属性
+Default reference designator	默认位号
+Default remote	默认远程
+Default text items for new footprints	新建封装的默认文本项目
+Default text size	默认文本大小
+Defined externally	在外部定义
+Delay before showing selection choices	显示选择选项前的延迟
+Delete	删除
+Delete 3 items	删除 3 项
+Delete Alias	删除别名
+Delete Assignment	删除分配
+Delete Field	删除字段
+Delete Net Class	删除网络类
+Delete Text Variable	删除文本变量
+Delete all markers	删除所有标记
+Delete alternate	删除替代功能
+Delete downloaded 3D models	删除已下载的 3D 模型
+Delete exclusions too	同时删除排除项
+Delete items	删除项目
+Delete items on removed layers	删除已移除图层上的条目
+Delete marker	删除标记
+Delete measurement	删除测量
+Delete pin	删除引脚
+Delete preset	删除预设
+Delete redundant vias	删除冗余过孔
+Delete selected items	删除所选项目
+Delete the selected 3 items?	删除所选的 3 个项目？
+Delete the variant and its values. Undo brings it back.	删除变体及其值。撤销可将其恢复。
+Delete tracks connecting different nets	删除连接到不同网络的走线
+Delimiters	分隔符
+Demo	演示
+Demo projects	演示项目
+Derive from existing symbol	从现有符号派生...
+Derive from symbol	派生自符号
+Derived symbol	派生符号
+Description of the variant	变体的描述
+Description saved.	描述已保存
+Design	设计
+Design tree	设计树
+Design variant	设计变体
+Design variants	设计变体
+Destination	目标
+Destination path	目标路径
+Details refreshed from the provider.	已从提供商刷新详情。
+Device	器件
+Device type	器件类型
+Diameters of the padstack	焊盘栈的直径
+Dielectric type	介质类型
+Diff pair gap	差分对间隙
+Difference	差值
+Differential pairs	差分对
+Differs from KiCad	与 KiCad 不同
+Digits after the decimal point	小数点后的位数
+Din:	Din：
+Diode	二极管
+Direct Printing	直接印刷
+Disable plugin	禁用插件
+Disallow Blind Via	禁止盲孔
+Disallow Buried Via	禁止埋孔
+Disallow Micro Via	禁止微孔
+Disallow Through Via	禁止通孔
+Discard Changes	放弃变更
+Discard changes	放弃变更
+Discard draft	丢弃草稿
+Discard pending changes	放弃挂起的更改
+Discard the preview (mod+backspace)	放弃预览（mod+backspace）
+Discard the previewed routes	放弃预览的走线
+Dismiss it, or ask the agent to propose it again.	请将其关闭，或让智能体重新提出提案。
+Dismiss pin details	关闭引脚详情
+Dismiss update notice	关闭更新通知
+Display	显示
+Distance	距离
+Distributor field	分销商字段
+Distributor part number field	分销商料号字段
+Do not populate (DNP)	不装配（DNP）
+Do not reannotate this type of reference (R means R*). A pattern with a star, such as U1*, matches the whole reference.	不对此类位号重新标注（R 表示 R*）。带星号的模式（如 U1*）匹配整个位号。
+Dock simulator	停靠仿真器
+Document	文档
+Document properties from the AUTHOR and SUBJECT text variables	来自 AUTHOR 和 SUBJECT 文本变量的文档属性
+Domain	域
+Don't allow	不允许
+Done	完成
+Done.	完成
+Dotted phase and current	虚线显示相位和电流
+Double click or middle click for color change	双击或中键单击以更改颜色
+Dout:	Dout：
+Download update	下载更新
+Downloaded 3D models	已下载的 3D 模型
+Downloaded 3D models deleted. The 3D view shows stand-ins for them again.	已删除下载的 3D 模型。3D 视图将再次为它们显示替代模型。
+Downloaded 3D models not deleted	未删除下载的 3D 模型
+Downloaded 3D models: none. The 3D view offers to get missing stock models from KiCad's library.	已下载的 3D 模型：无。3D 查看器会提供从 KiCad 库获取缺失标准模型的功能。
+Downloaded libraries	已下载的库
+Draft again	重新起草
+Drag a box around the routes to keep.	拖动框选要保留的走线。
+Drag a corner	拖动角点
+Drag pins along with edges of rectangle	拖动引脚时同时拖动矩形边缘
+Drag through the history	拖动以浏览历史记录
+Drag to orbit. Pinch to zoom.	拖动以环绕观察。双指捏合缩放。
+Drag to orbit. Scroll with two fingers to pan. Use the wheel to zoom.	拖动以环绕观察。双指滚动以平移。使用滚轮缩放。
+Drag to rotate or use the arrow keys	拖动以旋转，或使用方向键
+Draw	绘制
+Draw Microwave Lines · click the end of the line · Esc starts again	绘制微波线 · 点击线的终点 · 按 Esc 重新开始
+Draw Microwave Lines · click the start of the line · Esc ends	绘制微波线 · 点击线的起点 · 按 Esc 结束
+Draw bounding boxes	绘制边界框
+Draw sheet from design block	从设计图块绘制图纸
+Drawing sheet editor	图框编辑器
+Drawing sheet file	图框文件
+Drawing sheet file to append	要追加的图纸文件
+Drill	钻孔
+Drill NPTH	钻孔 NPTH
+Drill PTH	钻孔 PTH
+Drill file format	钻孔文件格式
+Drill files…	钻孔文件…
+Drill marks	钻孔标记
+Drill origin	钻孔原点
+Drill units	钻孔单位
+Drill values appear on through-hole and NPTH pads.	钻孔值显示在通孔和 NPTH 焊盘上。
+Drill, blind	钻孔，盲孔
+Drill, buried	钻孔，埋孔
+Drill/place	钻孔/放置
+Drill/place origin	钻孔/放置原点
+Driver Board	驱动板
+Drop Gerber, drill, job, or zip files here. Kelvin also opens them from its command line.	将 Gerber、钻孔、作业或 zip 文件拖放到此处。Kelvin 也可以从命令行打开它们。
+Drop copper	移除铜层
+Drop everything and return now (Esc)	立即放弃全部并返回（Esc）
+Dry Film	干膜
+Dump hotkey assignments	输出快捷键分配
+Duplicate pads	重复焊盘
+Duplicate pins	编号重复的引脚
+Dynamic cell reference	动态单元格引用
+Dynamic footprint reference	动态封装引用
+Dynamic net lookup in tables	表格中的动态网络查找
+E (44 x 34 in)	E（44 × 34 英寸）
+E series:	E 系列：
+E-series	E 系列
+ENABLE	启用
+ERC Dialog	ERC 对话框
+Each sheet's size	各图纸的尺寸
+Each view keeps its own position. Press to link them.	每个视图保持各自的位置。点击即可链接它们。
+Earlier changes are still in the design.	之前的更改仍在设计中。
+Edge card connectors	板边倒角处理
+Edit	编辑
+Edit Corners	编辑角点...
+Edit Items	编辑项目
+Edit Library Footprint	编辑库封装...
+Edit Options	编辑选项...
+Edit Simulation Model…	编辑仿真模型...
+Edit alternate…	编辑备选快捷键...
+Edit analysis	编辑分析
+Edit comment	编辑注释
+Edit connection grid spacing	编辑最小栅格间距...
+Edit exclusion comment	编辑排除注解...
+Edit fields…	编辑字段…
+Edit grid	编辑栅格
+Edit grids	编辑栅格...
+Edit grids in Preferences	在偏好设置中编辑栅格
+Edit history	编辑历史
+Edit hotkey…	编辑快捷键…
+Edit layer	编辑层
+Edit library footprints	编辑库封装
+Edit library symbols	编辑库符号
+Edit library symbol…	编辑库符号...
+Edit net classes in Board Setup	在电路板设置中编辑网络类
+Edit net classes in Schematic Setup	在原理图设置中编辑网络类
+Edit pin-to-pin conflict map	编辑引脚到引脚冲突图...
+Edit pins…	编辑引脚…
+Edit properties	编辑属性
+Edit properties…	编辑属性…
+Edit repository	编辑仓库
+Edit symbol…	编辑符号…
+Edit the description of the variant.	编辑变体的描述
+Edit the destination	编辑目标位置
+Edit the draft first	请先编辑草稿
+Edit the fields from the keyboard	从键盘编辑字段
+Edit violation severities	编辑违规严重级别......
+Edited	已编辑
+Editing in	正在编辑
+Editors that follow the PCB Editor use this theme.	跟随 PCB 编辑器的编辑器使用此主题。
+Effective εr (even):	有效 εr（偶模）：
+Effective εr (odd):	有效 εr（奇模）：
+Effective εr:	有效 εr：
+Electrical Spacing (IEC 60664)	电气间距（IEC 60664）
+Electrical Spacing (IPC 2221)	电气间距（IPC 2221）
+Electrical type	电气类型
+Elevation	仰角
+Elevation above the board plane	高于电路板平面的仰角
+Embed the file in the library symbol	将文件嵌入库符号
+Embed the file in the schematic	将文件嵌入原理图
+Embedded source	嵌入源文件
+Empty	空
+Empty: clears the value, unless the selected items differ in it.	留空：清除该值，除非所选条目在该值上不同。
+Empty: each teardrop keeps its value.	留空：每个泪滴保留其值。
+Empty: leave unchanged.	留空：保持不变
+Empty: the Edge.Cuts line width of the board setup.	留空：使用电路板设置中 Edge.Cuts 的线宽。
+Empty: the default line width.	留空：默认线宽
+Empty: the dialog refuses a net change that also changes the net of a pad and names the pad. Leave: every net stays as it is.	留空：如果网络更改同时改变焊盘的网络，对话框会拒绝并指出该焊盘。保留：所有网络保持不变。
+Empty: the dialog refuses a net change that shorts the touching tracks with another net and names the net.	留空：如果网络更改会使相接触的走线与另一网络短路，对话框会拒绝并指出该网络。
+Empty: the line width of the layer.	留空：使用图层的线宽。
+Empty: the value of the board setup.	留空：使用电路板设置中的值。
+Empty: the value of the netclass or the board.	留空：使用网络类或电路板的值。
+Enable board design blocks	启用电路板设计块
+Enable debug logging for Footprint*() functions in this PCB_IO.	为此 PCB_IO 中的 Footprint*() 函数启用调试日志记录。
+Enable generators	启用生成器
+Enable hyper zoom	启用超级缩放
+Enable libraries with text	启用带文本的库
+Enable library folders	启用库文件夹
+Enable the KiCad API to run external Python plugins.	启用 KiCad API 以运行外部 Python 插件。
+Enable the KiCad API to use Python plugins.	启用 KiCad API 以使用 Python 插件。
+Encoding the video…	正在编码视频…
+End layer	结束层
+Ends that are closer than this distance meet.	距离小于此值的端点会相接。
+Ends the agent's work. A change waiting for review is dropped.	结束智能体的工作。等待审阅的更改将被丢弃。
+Enjoying Kelvin?	喜欢 Kelvin 吗？
+Enter a command or use the schematic directive.	输入命令或使用原理图指令。
+Enter a constraint or copy an example.	请输入约束或复制一个示例。
+Enter a delay above 0.	请输入大于 0 的延迟。
+Enter a destination path.	输入目标路径
+Enter a filename.	请输入文件名
+Enter a length above 0.	请输入大于 0 的长度。
+Enter a length such as 2.54, 100mil or 1.5in.	输入长度，如 2.54、100mil 或 1.5in。
+Enter a length.	请输入长度
+Enter a library prefix.	输入库前缀
+Enter a name for the project folder	输入项目文件夹的名称
+Enter a name to enable Create symbol.	输入名称以启用“创建符号”。
+Enter a name. Until then the generator keeps its previous one.	请输入名称。在此之前生成器会保留之前的名称。
+Enter a nickname.	请输入昵称
+Enter a number.	请输入数字
+Enter a project name and choose a folder.	请输入项目名称并选择文件夹。
+Enter a project name.	请输入项目名称
+Enter a rule name.	请输入规则名称
+Enter a valid size.	请输入有效尺寸
+Enter a value above 0.	请输入大于 0 的值。
+Enter a whole number above 0.	请输入大于 0 的整数。
+Enter numbers.	请输入数字
+Enter places the pin on the edge that you clicked.	按 Enter 将引脚放置在你单击的边缘上。
+Enter the address of the provider.	输入提供商的地址。
+Enter the address of the remote repository	请输入远程仓库的地址
+Enter the address of the repository	输入仓库地址
+Enter the address of the repository.	请输入仓库地址
+Enter the address published by your provider.	输入提供商发布的地址。
+Enter the destination path instead.	请改为输入目标路径。
+Enter the fully qualified repository url.	请输入完整的仓库 URL。
+Enter the key password	输入密钥密码
+Enter the output file.	输入输出文件
+Enter the user name that the password belongs to	输入密码所属的用户名
+Enter ticks a line	按 Enter 勾选一行
+Epoxy	环氧树脂
+Epsilon R	介电常数
+Equivalence Files	等效文件
+Error Messages:	错误消息：
+Esc cancels	Esc 取消
+Esc clears	按 Esc 清除
+Esc ends	Esc 结束
+Esc exits	按 Esc 退出
+Escape Sequences	转义序列
+Estimated height	估计高度
+Evaluated value from cell A0	单元格 A0 的计算值
+Every connection in this scope is already routed.	此范围内的所有连接均已布线。
+Every connection is routed.	所有连接均已布线。
+Every model this board names is on this machine, or none of the missing ones is in KiCad's library.	此电路板引用的所有模型都已在本机，或缺失的模型均不在 KiCad 库中。
+Every setting of every program returns to its default. The Open Recent history stays.	每个程序的所有设置都会恢复为默认值。最近打开的历史记录会保留。
+Every symbol gets the field, and the column shows in the table.	每个符号都会获得该字段，且该列会显示在表格中。
+Every symbol loses this field when you apply.	应用后，每个符号都会丢失此字段。
+Every symbol loses this field. Undo brings it back.	每个符号都会失去该字段。撤销可将其恢复。
+Every symbol of the scope gets the field.	此范围内的每个符号都会获得该字段。
+Everywhere	所有位置
+Exactly this text	使用此文本原文
+Exactly this text, cut to fit the address	此文本原文，按地址长度截断
+Example command lines for Python scripts	Python 脚本的命令行示例
+Examples	示例
+Excellon Settings	Excellon 设置
+Excellon drill files (.drl)	Excellon 钻孔文件（.drl）
+Exclude	排除
+Exclude 'DNP' symbols	排除“DNP”符号
+Exclude DNP	排除 DNP
+Exclude DNP footprints	排除 DNP 封装
+Exclude from BOM	从物料清单中移除
+Exclude references	排除位号
+Exclude with comment	排除并添加注解...
+Excluded from the BOM	从 BOM 中排除
+Exclusion comment	排除注解
+Exists: same-named files are replaced.	已存在：同名文件将被替换。
+Exists: the archive is replaced.	已存在：压缩包将被替换。
+Exit	退出
+Expand	展开
+Expand group	展开组
+Expand library	展开库
+Expand simulator	展开仿真器
+Explain the open design-rule violations	解释未解决的设计规则违规
+Explicit jumper pad groups	显式跳线焊盘组
+Explicit jumper pin groups: the pin numbers of one group, separated by commas.	显式跳线引脚组：同一组的引脚编号，用逗号分隔。
+Export BOM	导出 BOM
+Export Footprint to Editor	导出封装到编辑器
+Export HTML…	导出 HTML…
+Export Hotkeys File:	导出快捷键文件：
+Export Symbol as SVG	导出符号为 SVG...
+Export hotkeys…	导出快捷键…
+Export log	导出日志
+Export the view as PNG	将视图导出为 PNG
+Export to File…	导出到文件...
+Export to PCB Editor	导出到 PCB 编辑器...
+Export units	导出单位
+Exported to PCB Editor	已导出到 PCB 编辑器
+Exporters	导出器
+Exporting netlist	正在导出网络表
+Extension line offset	尺寸界线偏移
+Extension snap timeout (ms)	延伸吸附超时 (ms)
+Extra high	超高
+Extra margin around zone fills	覆铜区填充的额外边距
+Extract File…	导出文件…
+Extract embedded file	提取嵌入的文件
+Extract file	导出文件
+FOOTPRINT	封装
+Fab layers	制造层
+Fab package	制板文件包
+Fabricate with	制板厂商
+Fabrication plugins	制板插件
+Fabrication property	制造属性
+Fail the job when violations are found	发现违规时使作业失败
+Failed	失败
+Fails	失败
+Fast	快速
+Fast diode	快速二极管
+Favour	优先
+Fewer spokes	减少连接辐条
+Fewer vias	更少过孔
+Field changes	字段更改
+Field changes in this proposal	此提案中的字段更改
+Field delimiter	字段分隔符
+Field name	字段名
+Field value	字段值
+Fields that the items do not share	这些条目不共有的字段
+File Explorer	文件资源管理器
+File explorer	文件资源管理器
+File filter	文件筛选器
+File history size	历史文件个数
+File manager	文件管理器
+File operation declined	文件操作已拒绝
+File units	文件单位
+Files	文件
+Files of the last commit and changes	上次提交的文件和更改
+Fill all zones	填充所有填充区
+Fill in missing models	填充缺失模型
+Fill in the arguments	填写参数
+Fill order · Higher priorities fill first. Other zones on the same layer fill around them.	填充顺序 · 优先级高的先填充。同一图层上的其他覆铜区会绕开它们填充。
+Fill the required fields.	请填写必填字段
+Fill type	填充类型
+Filled zones	填充的覆铜区
+Fills the zones again before the export	导出前重新填充覆铜区
+Filter by net name or net class	按网络名称或网络类筛选
+Filter by reference…	按位号筛选…
+Filter design blocks	筛选设计块
+Filter fonts	筛选字体
+Filter footprints	筛选封装
+Filter items by layer	按层筛选项目
+Filter items by net	按网络筛选项目
+Filter items by net class	按网络类筛选项目
+Filter labels, or type a new name	筛选标签，或输入新名称
+Filter libraries	筛选库
+Filter members	筛选成员
+Filter rules	筛选规则
+Filter symbols	筛选符号
+Filter tracks by width	根据线宽筛选走线
+Filter vias by diameter	按直径筛选过孔
+Filter, Down to edit	筛选，按 ↓ 编辑
+Filters	筛选
+Filters do not apply to T-junctions. KiCad 10 removes these teardrops when it refills zones.	筛选条件不适用于 T 型结点。KiCad 10 在重新填充覆铜区时会移除这些泪滴。
+Final time	终止时间
+Final value	终止数值
+Find	查找
+Find Design Rules Checker	查找设计规则检查器
+Find Optimize tracks	查找优化走线
+Find R1 in this project	在此项目中查找 R1
+Find R1 on this sheet	在此图纸上查找 R1
+Find a part across views	跨视图查找元件
+Find next	查找下一项
+Find previous	查找预览
+Find the open connection	查找未连接的连接
+Finder	访达
+Finding cleared	检查结果已消除
+Finding items in the design	正在设计中查找条目
+Findings	检查结果
+Finish at D1, pad 2.	在 D1 的 2 号焊盘结束。
+Finish or cancel the move first.	请先完成或取消移动。
+Finish reviewing the agent's edits first.	请先完成对智能体编辑的审阅。
+Finish signing in in your browser. The sign-in stops after 2 minutes.	请在浏览器中完成登录。登录将在 2 分钟后停止。
+Finish the current tool, then route again.	请先完成当前工具，然后重新布线。
+Finish the current tool, then route.	请先完成当前工具，然后再布线。
+Finish the edit in the open dialog before starting the tour.	开始导览前，请先在已打开的对话框中完成编辑。
+Finish the field you are editing before starting the tour.	开始导览前，请先完成正在编辑的字段。
+Finish the tool in use before starting the tour.	开始导览前，请先结束正在使用的工具。
+Finished.	已完成
+First candidate	第一个候选项
+First item angle	首个项目角度
+First pad number	第一个焊盘编号
+First run	首次运行
+Fit	适应
+Fix all segments when routing	布线时固定所有线段
+Fix path	修复路径
+Fix the cause above, then run again. The output panel keeps ngspice's log.	修复上述原因，然后重新运行。输出面板会保留 ngspice 的日志。
+Fixture note	夹具说明
+Flip board items	翻转电路板项目
+Flipped	已翻转
+Focus Lenses	聚焦镜头
+Focus high-speed pairs	聚焦高速差分对
+Focus missing 3D models	聚焦缺失的 3D 模型
+Focus power rails	聚焦电源轨
+Focus unrouted nets	聚焦未布线的网络
+Focused	已聚焦
+Folder does not exist.	文件夹不存在
+Folder is not writable.	文件夹不可写
+Folder name:	文件夹名称：
+Folder not found	未找到文件夹
+Follow PCB editor	遵循 PCB 编辑器
+Follow a net across views	跨视图跟踪网络
+Follow plot settings	跟随绘图设置
+Follow the selection to the board	将所选内容跟踪到电路板
+Follow the system	跟随系统
+Font error size	字体错误大小
+Font sample, R12 4.7 kΩ	字体示例，R12 4.7 kΩ
+Footprint 3D model path	封装 3D 模型路径
+Footprint Assignment	封装分配
+Footprint Cross-References	封装交叉引用
+Footprint Cross-References:	封装交叉引用：
+Footprint Fields	封装字段
+Footprint Position File	封装位置文件
+Footprint assignment has changes that are not saved.	封装分配中有尚未保存的更改。
+Footprint association file	封装分配文件
+Footprint association files	封装分配文件
+Footprint default set	已设置默认封装
+Footprint editor	封装编辑器
+Footprint filter	封装筛选
+Footprint libraries	封装库
+Footprint library	封装库
+Footprint name	封装名称
+Footprint not set	未设置封装
+Footprint order	封装顺序
+Footprint properties…	封装属性…
+Footprint type	封装类型
+Footprint wizard	封装向导
+Footprints and Clipboard	封装和剪贴板
+Footprints and pads	封装与焊盘
+Footprints without a symbol are deleted.	没有符号的封装将被删除。
+Footprints without a symbol are kept.	没有符号的封装将保留。
+For 3-terminal regulators only, the Adjust pin current.	仅适用于三端稳压器，表示调整引脚电流。
+Force push	强制推送
+Force pushing	正在强制推送
+Forced opacity	强制不透明度
+Format for inches, integer digits	英寸格式，整数位数
+Format for inches, mantissa digits	英寸格式，小数位数
+Format for mm, integer digits	毫米格式，整数位数
+Format for mm, mantissa digits	毫米格式，小数位数
+Format preset	格式预设
+Format presets	格式预设
+Format value…	格式值...
+Forward Annotate	正向标注
+Free pad exits	自由焊盘出线
+Frequency (Hz)	频率（Hz）
+From 0 to 1.	从 0 到 1
+From 0 to 3.	从 0 到 3
+From clipboard	从剪贴板
+From file…	从文件...
+From this track	从这条走线
+Front and back	正面和背面
+Front only	仅正面
+Front prefix	顶层前缀
+Front reference start	顶层位号起点
+Full	整页
+Full chat	完整对话
+Full reference with unit for pin	引脚的完整位号（含单元）
+Fully qualified repository url	请输入完整的仓库 URL
+GLB (Binary glTF)	GLB（二进制 glTF）
+GLB for Blender and web viewers	用于 Blender 和网页查看器的 GLB
+GND or NC	GND 或 NC
+Gain (dB)	增益（dB）
+Gap length	间隙长度
+Gap tolerance ±	间隙容差 ±
+Generate BOM	生成 BOM
+Generate IPC-D-356 Netlist File	创建 IPC-D-356 网络文件
+Generate Report File	生成报告文件...
+Generate map	生成映射
+Generate map file	生成映射文件
+Generate metadata from AUTHOR and SUBJECT variables	从 AUTHOR 和 SUBJECT 变量生成元数据
+Generate production files…	生成生产文件…
+Generate report file	生成报告文件...
+Generating BOM	正在生成 BOM
+Generating a BOM is described in more detail in the Schematic Editor manual.	生成 BOM 的详细说明请参阅原理图编辑器手册。
+Generator nickname	生成器名称
+Generator types	生成器类型
+Generators	生成器
+Gerber X2 drill files (.gbr)	Gerber X2 钻孔文件（.gbr）
+Gerber files could not be read	无法读取 Gerber 文件
+Gerber viewer	Gerber 查看器
+Gerbers	Gerber 文件
+Get and Move	获取并移动
+Get missing 3D models from KiCad's library	从 KiCad 库获取缺失的 3D 模型
+Get stored choice	获取存储选项
+Ghost negatives	负片虚影
+Git could not find the repository. Check the address and your access.	Git 找不到仓库。请检查地址和访问权限。
+Git could not finish the operation. Check the repository address and your connection.	Git 无法完成操作。请检查仓库地址和网络连接。
+Git could not reach the remote repository. Check the remote address and branch.	Git 无法访问远程仓库。请检查远程地址和分支。
+Git could not sign in. Check your credentials and repository access.	Git 无法登录。请检查凭据和仓库访问权限。
+Git did not answer	Git 未响应
+Git icon refresh interval	Git 图标刷新间隔
+Git is off for this project	此项目的 Git 已关闭
+Git is reading the status of the project files.	Git 正在读取项目文件的状态。
+Git preferences	Git 偏好设置
+Git reads the older files, then both versions are drawn.	Git 先读取较旧的文件，然后绘制两个版本。
+Git tracking	Git 跟踪
+Git tracking is off	Git 跟踪已关闭
+Git tracking, update interval and commit author	Git 跟踪、更新间隔和提交作者
+Give each simulated symbol a model in its simulation fields, then run again.	在仿真字段中为每个参与仿真的符号指定模型，然后重新运行。
+Give the focused side of the split the full width	让分屏的焦点侧占满宽度
+Give the symbol a model in its simulation fields, then run again.	在符号的仿真字段中为其指定模型，然后重新运行。
+Global X scale adjust for exact scale PostScript output	用于精确比例 PostScript 输出的全局 X 缩放调整
+Global Y scale adjust for exact scale PostScript output	用于精确比例 PostScript 输出的全局 Y 缩放调整
+Global label	全局标签
+Global power symbol	全局电源符号
+Global solder mask minimum width and/or margin are not set to 0.	全局阻焊最小宽度/边距未设置为 0。
+Global table	全局表
+Global unit delay	全局单位时延
+Go to the latest message	转到最新消息
+Graphic style	图形样式
+Graphics adapter	图形适配器
+Grey	灰色
+Grid	栅格
+Grid 1	栅格 1
+Grid 2	栅格 2
+Grid and zoom	栅格与缩放
+Grid size	栅格尺寸
+Grid thickness	栅格线宽
+Ground	接地
+Ground added	已添加接地
+Ground not added	未添加接地
+Grounded Coplanar Waveguide	接地共面波导
+Group Properties...	分组属性…
+Group by	分组
+Group items with their rule area	将项与其规则区域分组
+Group members	分组成员
+Group name	分组名称
+Group selected pins	从选中的引脚创建组
+Group the items of each area	将各区域的项分组
+Group the symbols again with the values that the table holds now.	使用表中当前的值重新分组符号。
+H again	再次按 H
+H align	水平对齐
+H(top):	H（顶部）：
+HICUM level 2	HICUM 2 级
+HICUM · High-current model, level 2	HICUM · 大电流模型，2 级
+Hands the written PDF file to the print command of the system	将生成的 PDF 文件交给系统的打印命令
+Hard	硬性
+Hatch gap	栅格间隙
+Hatch offsets	斜线偏移
+Hatch orientation	栅格定向角度
+Hatch smoothing amount	斜线平滑量
+Hatch smoothing effort	斜线平滑力度
+Hatch width	栅格宽度
+Hatched edge	斜线边缘
+Hatched zone not filled	网格覆铜区未填充
+Help	帮助
+Hex	十六进制
+Hidden Fields	隐藏字段
+Hidden fields	隐藏字段
+Hidden pin	隐藏引脚
+Hidden while the window is this narrow	窗口过窄时隐藏
+Hide Appearance Manager	隐藏外观管理器
+Hide D Codes	隐藏 D 码
+Hide DNP footprints on fabrication layers	在制造图层上隐藏 DNP 封装
+Hide Design Blocks	隐藏设计块
+Hide Inspector	隐藏检查器
+Hide Layers	隐藏图层
+Hide Net Navigator	隐藏网络导航器
+Hide Others	隐藏其他
+Hide Sheets	隐藏图纸
+Hide bottom panel	隐藏底部面板
+Hide change	隐藏更改
+Hide details	隐藏详情
+Hide file	隐藏文件
+Hide help	隐藏帮助
+Hide layer	隐藏图层
+Hide or cross out do-not-populate footprints on the fabrication layers	在制造图层上隐藏或划掉不装配封装
+Hide or show Checks	隐藏或显示检查面板
+Hide or show all panels	隐藏或显示所有面板
+Hide or show the bill of materials	隐藏或显示 BOM
+Hide or show the selection filter	隐藏或显示选择过滤器
+Hide synthesized parts	隐藏合成零件
+Hide the change on the design	在设计上隐藏更改
+Hide the design tree	隐藏设计树
+Hide the properties	隐藏属性
+Hide the ratsnest of every other net	隐藏其他所有网络的飞线
+Hide the version in the title bar	在标题栏中隐藏版本
+Hide units	隐藏单元
+Hide version control	隐藏版本控制
+Hierarchical label	层次标签
+Hierarchical path	层次路径
+High	高
+High contrast	高对比度
+High performance	高性能
+High speed	高速
+High voltage	高压
+High-contrast mode dimming factor	高对比度模式的调光系数
+High-speed pairs	高速差分对
+Highlight in the 3D view	在 3D 视图中高亮
+Highlight net	高亮网络
+Highlight on canvas	在画布上高亮
+Highlight on cross-probe	交叉探测高亮显示
+Highlight on the board	在电路板上高亮
+Highlight on the sheet	在图纸上高亮
+Highlight thickness	高亮线宽
+History	历史记录
+Hole shape	孔洞形状
+Hole size X	钻孔尺寸 X
+Hole size Y	钻孔尺寸 Y
+Hole wall drawing multiplier	孔壁绘制倍数
+Hole wall plating thickness	孔壁镀层厚度
+Hop-over size	跳线大小
+Horizontal alignment: left, centre or right	水平对齐：左、居中或右
+Horizontal count	水平(X)方向数量
+Horizontal offset	水平偏移
+Horizontal pitch	水平间距
+Horizontal spacing	水平间距
+Hotkeys saved	快捷键已保存
+Hover	悬停
+How a zone clears this custom pad.	覆铜区与该自定义焊盘的避让方式。
+How footprints match symbols.	封装与符号的匹配方式。
+How many digits below 1 mm are exported. Choose 4 if you are not sure	导出时 1 mm 以下保留的小数位数。不确定请选择 4
+Hue	色调
+IDFv3 pairs a mechanical board outline (.emn) with a component library (.emp).	IDFv3 将机械电路板轮廓（.emn）与元件库（.emp）配对。
+Iadj (typ/max):	Iadj（典型值/最大值）：
+Iadj max	Iadj 最大值
+Iadj typ	Iadj 典型值
+Iadj:	Iadj：
+Icon button	图标按钮
+Icon theme	图标主题
+Identical — 0 differences	完全相同 — 0 处差异
+Ids, separated by commas	ID，用逗号分隔
+If the net shorts other nets	如果网络与其他网络短路
+Ignored tests	已忽略的测试
+Image PPI	图像 PPI
+Image converter	图片转换器
+Image properties…	图像属性…
+Image size	图像尺寸
+Impedance	阻抗
+Import Non-KiCad Board File	导入非 KiCad 电路板文件...
+Import Non-KiCad Schematic	导入非 KiCad 原理图...
+Import Preferences from Another Board…	从其他电路板导入偏好设置…
+Import Preferences from Another Project…	从其他项目导入偏好设置…
+Import Sheet	导入图纸...
+Import anyway	仍然导入
+Import from	导入自
+Import hotkeys…	导入快捷键...
+Import presets…	导入预设…
+Import scale	导入比例
+Import the part to see its symbol, footprint and 3D model.	导入该元件以查看其符号、封装和 3D 模型。
+Import works in the schematic editor.	导入功能仅可在原理图编辑器中使用。
+Imports the board with these layers.	使用这些图层导入电路板。
+In the output folder	在输出文件夹中
+Inactive layers	非活动层
+Inch	英寸
+Include 'Do not populate' components	包含“不安装”元件
+Include 'Unspecified' components	包含“未指定”元件
+Include at least one job.	至少包含一个作业。
+Include board outline layer	包含电路板外框层
+Include drawings	包含图形
+Include footprints	包含封装
+Include in the report	包含在报告中
+Include in the table	包含在表格中
+Include jobs	包含作业
+Include layers	包含层
+Include locked footprints	包含锁定封装
+Include my board details	包含我的电路板详情
+Include symbols excluded from the BOM	包含从 BOM 中排除的符号
+Include symbols marked Do not populate	包含标记为不装配的符号
+Include text items	包含文本项目
+Include tracks	包含走线
+Include vias	包含过孔
+Include zones	包含填充区
+Incompatible	不兼容
+Incomplete	未完成
+Increase steps	增加步数
+Increment by	增量
+Increment step	增量步长
+Inner copper	内层铜
+Input ref	输入参考
+Input signals	输入信号
+Insert	插入
+Insert spacer	插入间隔符
+Inside an unnamed group · Esc leaves it	位于未命名组内 · Esc 离开该组
+Inspect	检查
+Inspect edits in place	就地检查编辑
+Inspect the remaining findings	检查剩余的发现项
+Install Claude Code or Codex on this computer, then look again.	在此计算机上安装 Claude Code 或 Codex，然后重试。
+Install Kelvin updates automatically	自动安装 Kelvin 更新
+Install from file…	从文件安装...
+Install ngspice, then enter the path of its library below. Kelvin remembers the path.	安装 ngspice，然后在下方输入其库路径。Kelvin 会记住该路径。
+Installed	已安装
+Installed data sources	已安装的数据源
+Integer	整数
+Intensity (dB)	强度（dB）
+Inter-sheet references	图纸间参考
+Internal ID field	内部 ID 字段
+Issue Date	发行日期
+Issue filed.	问题已提交
+It does	是
+It does not	否
+Item anchor	项锚点
+Item count	项目数量
+Items and Groups	项目和组
+Items to delete	要删除的项
+Its files changed since you trusted it.	自你信任它以来，其文件已发生变化。
+Its height follows the package standard or the footprint name.	其高度依据封装标准或封装名称确定。
+Its height is an estimate: nothing in the footprint gives it.	其高度为估计值：封装中未提供该信息。
+Its height is estimated. Check it before a mechanical fit.	其高度为估算值。进行机械装配前请先检查。
+Its link names no library.	其链接未指定库
+J1B (for multi-unit symbol)	J1B（多单元符号）
+JSON files	Json 文件
+Job settings…	作业设置…
+Jobset file	作业集文件
+Jobsets	作业集
+Jobsets and tools	作业集与工具
+Join open shapes.	连接开放形状
+Joins the end points of the board outline shapes that lie within the tolerance. The preview does not show this change.	连接电路板外框形状中位于容差范围内的端点。预览不会显示此更改。
+Joins the ends of a run of references.	连接连续位号的首尾。
+Jumper groups	跳线组
+Jumper pin group	跳线引脚组
+Junction color	结点颜色
+Junction dot size	结点大小
+Junction size	结点大小
+Just now	刚刚
+Keep Current Files	保留当前文件
+Keep Editing	继续编辑
+Keep KiCad layer names when importing	导入时保留 KiCad 图层名称
+Keep Working	继续工作
+Keep all	全部保留
+Keep and route the rest	保留并布线其余部分
+Keep area	保留区域
+Keep area…	保留区域…
+Keep both bindings	保留两个绑定
+Keep clear	保持净空
+Keep copper 0.3 mm apart	铜间距保持 0.3 mm
+Keep existing	保留现有引用
+Keep layer	保留图层
+Keep my settings	保留我的设置
+Keep no routes	不保留任何走线
+Keep open	保持打开
+Keep out copper pour	禁止覆铜区
+Keep routes in an area	将走线限制在区域内
+Keep the agent's run	保留智能体的运行结果
+Keep the finding in view	让发现项保持可见
+Keep the old binding	保留旧绑定
+Keep the previewed routes	保留预览的走线
+Keep them	保留
+Keep this copy	保留此副本
+Keep this layer choice for the next export	下次导出沿用此图层选择
+Keep through-hole pads and vias on the external layers	在外层保留通孔焊盘和过孔
+Keepout	禁止区域
+Keeps the models found in the installed libraries and leaves out the parts that Kelvin built.	保留已安装库中找到的模型，并排除 Kelvin 构建的零件。
+Kelvin Manual	Kelvin 手册
+Kelvin added to 1 agent	Kelvin 已添加到 1 个智能体
+Kelvin cannot do this yet.	Kelvin 尚无法执行此操作。
+Kelvin cannot do this yet. Use the board tools instead.	Kelvin 尚无法执行此操作。请改用电路板工具。
+Kelvin cannot read this folder.	Kelvin 无法读取此文件夹。
+Kelvin cannot read this property yet.	Kelvin 尚无法读取此属性。
+Kelvin cannot set this field by name yet.	Kelvin 尚不能按名称设置此字段。
+Kelvin cannot set this property yet.	Kelvin 尚不能设置此属性。
+Kelvin cannot use this file here.	Kelvin 无法在此处使用该文件。
+Kelvin clones the repository into a new folder and opens the first project that it finds.	Kelvin 会将仓库克隆到新文件夹，并打开它找到的第一个项目。
+Kelvin compares the board with the schematic after each edit.	Kelvin 会在每次编辑后将电路板与原理图进行对比。
+Kelvin could not compare the saved design.	Kelvin 无法比较已保存的设计。
+Kelvin could not preview the proposal	Kelvin 无法预览该提案
+Kelvin could not read this connection.	Kelvin 无法读取此连接。
+Kelvin could not start a thread for the 3D view. Close other programs and try again.	Kelvin 无法为 3D 视图启动线程。请关闭其他程序后重试。
+Kelvin could not start a thread for the download. Try again.	Kelvin 无法为下载启动线程。请重试。
+Kelvin could not store a recovery copy of the current design. Save it, then restore.	Kelvin 无法存储当前设计的恢复副本。请保存后再恢复。
+Kelvin could not store a recovery copy, so it changed nothing	Kelvin 无法存储恢复副本，因此未做任何更改
+Kelvin could not write its backup	Kelvin 无法写入备份
+Kelvin demos	Kelvin 演示项目
+Kelvin did not quit	Kelvin 未退出
+Kelvin did not update	Kelvin 未更新
+Kelvin does not have this command yet.	Kelvin 尚没有此命令。
+Kelvin found no recent board.	Kelvin 未找到最近的电路板。
+Kelvin goes on as soon as its backup of the project as it was is ready.	Kelvin 会在项目原状的备份就绪后立即继续。
+Kelvin has no folder for downloaded 3D models on this machine.	Kelvin 在此计算机上没有用于下载 3D 模型的文件夹。
+Kelvin has no list of fonts yet.	Kelvin 尚无字体列表。
+Kelvin hit an internal error	Kelvin 遇到内部错误
+Kelvin installs it when you restart.	重启 Kelvin 后将安装此更新。
+Kelvin is showing its practice board. Try again when the tour is over	Kelvin 正在显示练习电路板。请在导览结束后重试
+Kelvin keeps a copy of what it replaces, so you can undo this.	Kelvin 会保留被替换内容的副本，因此你可以撤销此操作。
+Kelvin keeps the net highlighted across views. Switch back to Board to continue.	Kelvin 会在各视图中保持该网络高亮。切换回电路板以继续。
+Kelvin kept an old folder	Kelvin 保留了旧文件夹
+Kelvin keys	Kelvin 键位
+Kelvin offers to recover a newer autosave when you open the project.	打开项目时，Kelvin 会提供恢复较新自动保存的选项。
+Kelvin opens KiCad projects as they are. No KiCad settings were found on this computer, so it starts with its own.	Kelvin 直接打开 KiCad 项目。此计算机上未找到 KiCad 设置，因此它将使用自己的设置。
+Kelvin opens projects, boards and schematics. Open a project with Open Project.	Kelvin 可打开项目、电路板和原理图。请使用“打开项目”打开项目。
+Kelvin quits when the export is done	导出完成后 Kelvin 将退出
+Kelvin quits when the install is done	安装完成后 Kelvin 将退出
+Kelvin quits when the simulation is done	仿真完成后 Kelvin 将退出
+Kelvin reads settings up to KiCad 10.0. It starts with its own.	Kelvin 可读取的最高 KiCad 版本为 10.0。它将使用自己的设置启动。
+Kelvin saves again as soon as the running save ends.	当前保存结束后，Kelvin 会立即再次保存。
+Kelvin saves as soon as its backup of the project as it was is ready.	Kelvin 会先备份项目原状，备份就绪后立即保存。
+Kelvin sends no usage data. This page and the report stay on this computer.	Kelvin 不发送任何使用数据。此页面和报告仅保存在本机。
+Kelvin setup report	Kelvin 设置报告
+Kelvin shows no Git status and runs no remote checks. No repository is changed.	Kelvin 不显示 Git 状态，也不运行远程检查。不会更改任何仓库。
+Kelvin uses KiCad's standard libraries.	Kelvin 使用 KiCad 的标准库。
+Kelvin's cache folder is unknown.	Kelvin 的缓存文件夹未知。
+Kelvin's command was not found, so nothing is added to them.	未找到 Kelvin 命令，因此不会向它们添加任何内容。
+Kelvin's documents folder is unknown.	Kelvin 的文档文件夹未知。
+Kelvin's settings folder is unknown.	Kelvin 的设置文件夹未知。
+Kelvin, back to the start	Kelvin，返回起始页
+Kelvin’s own agent bar	Kelvin 自带的智能体栏
+Kept the selected routes.	已保留所选走线
+Key password	密钥密码
+Keyboard Shortcuts	键盘快捷键
+Keymap	键位映射
+Keymap preset	键位映射预设
+Keymap, scroll and motion	键位映射、滚动与移动
+Keys	键位
+Keys, scroll and motion	按键、滚动与移动
+Keys, scroll and motion are Kelvin's again.	按键、滚动和移动已恢复为 Kelvin 的方式。
+Keys, scroll and motion now follow KiCad. Work like Kelvin undoes it.	按键、滚动和移动现在遵循 KiCad。使用 Kelvin 操作方式即可撤销。
+Keys: not chosen	键位：未选择
+KiCad 10 removes these teardrops when it refills zones.	KiCad 10 在重新填充覆铜区时会移除这些泪滴。
+KiCad API settings	KiCad API 设置
+KiCad Classic look	KiCad 经典外观
+KiCad Project Files	KiCad 工程文件
+KiCad board files	KiCad 电路板文件
+KiCad compatibility	KiCad 兼容性
+KiCad import	KiCad 导入
+KiCad keys	KiCad 键位
+KiCad project	KiCad 项目
+KiCad schematic files	KiCad 原理图文件
+KiCad symbol libraries	KiCad 符号库
+KiCad version	KiCad 版本
+KiCad's	KiCad 的
+KiCad's hotkeys, kept in KiCad's user.hotkeys. The KiCad keys preset uses them.	KiCad 的快捷键，保存在 KiCad 的 user.hotkeys 中。KiCad 键位预设使用这些快捷键。
+KiCad's hotkeys, kept in KiCad's user.hotkeys. They apply when the KiCad keys preset is on.	KiCad 的快捷键，保存在 KiCad 的 user.hotkeys 中。启用 KiCad 键位预设时它们生效。
+KiCad's keys. Kelvin will use them.	KiCad 的键位。Kelvin 将使用它们。
+KiCad's rule editor has no panel for this rule. Kelvin shows the rule as the file holds it and saves it unchanged.	KiCad 的规则编辑器没有针对此规则的面板。Kelvin 会按文件中的原样显示该规则，并在保存时保持不变。
+KiCad's standard libraries.	KiCad 的标准库。
+L again	再次按 L
+LCSC lists no part for these words. Try the manufacturer part number.	LCSC 未找到匹配这些词的元件。请尝试制造商型号。
+LCSC parts	LCSC 元件
+Label increment	标签增量
+Label not moved	标签未移动
+Label only	仅标签
+Label printer	标签打印机
+Label side	标签侧
+Language	语言
+Large boards take a while.	大型电路板需要一些时间。
+Later	稍后
+Layer Manager	图层管理器
+Layer Presets	图层预设
+Layer colors	图层颜色
+Layer name	层名称
+Layer pair	图层对
+Layer preset	图层预设
+Layer preset name	层预设名称
+Layer presets	图层预设
+Layer that the diameter shows	直径显示的图层
+Layer that the shape values show	形状值所显示的图层
+Layer too large to draw	图层过大，无法绘制
+Layer type	图层类型
+Layer view not saved	图层视图未保存
+Layer, x and y in the Units setting, one entry per layer, separated by semicolons.	按单位设置中的单位给出图层、x 和 y，每层一项，用分号分隔。
+Layers	图层
+Layers Display Parameters	图层显示参数
+Layers and objects	图层与对象
+Layers to include on all layers	在所有图层中包含的图层
+Layout tour	布局导览
+Leave and enter pads straight	直线进出焊盘
+Leave empty for simulation temperature (default 27 °C)	留空则使用仿真温度（默认 27 °C）
+Leave empty if the repository is public	如果仓库是公开的，请留空
+Leave empty to run the schematic directive	留空以运行原理图指令
+Leave nets	保留网络
+Leave the group	离开组
+Leave the tour and go back to your work	退出导览并返回你的工作
+Leave the tour to do that.	请退出导览以执行该操作。
+Leave this out of the report	不包含在报告中
+Leave this problem out	不包含此问题
+Leave tour	退出导览
+Left button drag	左键拖动
+Left out of the report.	已从报告中排除
+Left → right	从左到右
+Legacy	旧版
+Legacy symbol libraries	旧版符号库
+Legend	图例
+Length rules	长度规则
+Libraries appear when they are loaded.	库加载后会显示
+Libraries are named with the endings _symbols, _fp and _3d.	库名称以 _symbols、_fp 和 _3d 结尾。
+Library Tables	库表
+Library file	库文件
+Library id	库 ID
+Library identifier	库标识符
+Library link	库链接
+Library model	库模型
+Library nickname prefix	库名称前缀
+Library part	库元件
+Library prefix	库前缀
+Light 1	光线 1
+Light 1 azimuth	光源 1 方位角
+Light 1 elevation	光源 1 仰角
+Light 2	光线 2
+Light 2 azimuth	光源 2 方位角
+Light 2 elevation	光源 2 仰角
+Light 3	光线 3
+Light 3 azimuth	光源 3 方位角
+Light 3 elevation	光源 3 仰角
+Light 4	光线 4
+Light 4 azimuth	光源 4 方位角
+Light 4 elevation	光源 4 仰角
+Light 5	光线 5
+Light 5 azimuth	光源 5 方位角
+Light 5 elevation	光源 5 仰角
+Light 6	光线 6
+Light 6 azimuth	光源 6 方位角
+Light 6 elevation	光源 6 仰角
+Light 7	光线 7
+Light 7 azimuth	光源 7 方位角
+Light 7 elevation	光源 7 仰角
+Light 8	光线 8
+Light 8 azimuth	光源 8 方位角
+Light 8 elevation	光源 8 仰角
+Light intensity (0–1)	光照强度（0–1）
+Light position	光源位置
+Lighting	光照
+Limit each net to four vias	每个网络最多四个过孔
+Line color	线条颜色
+Line drawing mode	线条绘制模式
+Line style	线型
+Line thickness	线宽
+Line width for items excluded from simulation	从仿真中排除的图元的线宽
+Lines: 45°	走线：45°
+Lines: 90°	走线：90°
+Lines: any angle	走线：任意角度
+Link Selection	链接选择
+Link the two views	链接两个视图
+Liquid Ink	液态油墨
+Liquid Photo	液态感光
+List	列表
+List row	列表行
+List the D codes of the active layer.	列出活动图层的 D 码。
+Listed	已列出
+Listening for agents	正在监听智能体
+Lists the components of the sheet on view and of the sheets below it.	列出当前查看的图纸及其下方图纸中的元件。
+Lists the zones whose name or net contains this text.	列出名称或网络包含此文本的覆铜区。
+Little endian	小端序
+Load	加载
+Load Data File	加载数据文件
+Load a regulators file first	请先加载稳压器文件
+Load an image first.	请先加载图像
+Load and Test Netlist reports what the import would do. Update PCB makes the changes.	“加载并测试网表”会报告导入将执行的操作。更新 PCB 会实际应用这些更改。
+Load data file	加载数据文件
+Load or drop an image here to set its size and output format.	在此加载或拖放图像以设置其尺寸和输出格式。
+Loading 3D models…	正在加载 3D 模型...
+Loading Gerber files	正在加载 Gerber 文件
+Loading footprint libraries	正在加载封装库
+Loading footprints…	正在加载封装...
+Loading libraries	正在加载库
+Loading libraries…	正在加载库…
+Loading symbol libraries	加载符号库
+Loading the details of the provider.	正在加载提供商详情。
+Local coordinates origin	本地坐标原点
+Local history	本地历史记录
+Local label	局部标签
+Local origin	本地原点
+Local origin X	本地原点 X
+Local origin Y	本地原点 Y
+Local power symbol	局部电源符号
+Locate a finding on the board	在电路板上定位发现项
+Location	位置
+Lock aspect ratio	锁定宽高比
+Lock the thickness	锁定厚度
+Locked. Press to unlock.	已锁定。按下以解锁。
+Log	日志
+Log API calls	记录 API 调用
+Look again	再次查找
+Look again for 1 model the library lacked	再次查找库中缺失的 1 个模型
+Look at the list first	请先查看列表
+Look for KiCad in another folder…	在其他文件夹中查找 KiCad…
+Look for your report in the issue list, then come back.	在问题列表中查找你的报告，然后返回。
+Looking at the board	正在查看电路板
+Looking at the schematic	正在查看原理图
+Looking for a command	正在查找命令
+Loss tan	损耗角正切
+Loss tangent	损耗角正切
+Low	低
+MAX	最大
+MIN	最小
+Macro	宏
+Make soft	设为软性
+Make the window wider.	请加宽窗口
+Make this the active view	将此视图设为活动视图
+Make this the default remote for push and pull	将此设为推送和拉取的默认远程
+Making the change again	正在重新执行更改
+Manage data sources…	管理数据源...
+Manage footprint libraries	管理封装库
+Manage repositories	管理仓库
+Manage…	管理...
+Mandatory and generated columns cannot be removed. Untick Show to hide one.	必填列和生成的列无法移除。取消勾选“显示”可隐藏某一列。
+Mandatory and generated columns cannot be removed. Untick one to hide it.	必填列和生成列无法移除。取消勾选即可将其隐藏。
+Manufacturer	制造商
+Manufacturer field	制造商字段
+Manufacturer part number field	制造商料号字段
+Map file format	映射文件格式
+Margin	边距
+Marked DNP	标记为 DNP
+Marker deleted	标记已删除
+Marker restored	标记已恢复
+Markers deleted	多个标记已删除
+Markers restored	标记已恢复
+Markup	标记
+Match	匹配
+Match case	区分大小写
+Match footprints by	封装匹配依据
+Match the filter as a regular expression	将筛选条件作为正则表达式匹配
+Matched	已匹配
+Material properties	材料属性
+Math Expressions	数学表达式
+Max	最大
+Maximum	最大值
+Maximum amplitude (A)	最大幅度 (A)
+Maximum angle for center, start and end arcs	圆心、起点和终点圆弧的最大角度
+Maximum file system watchers	文件系统监视器上限
+Maximum length (L)	最大长度 (L)
+Maximum pad or via size to track width ratio that creates a teardrop. 100 always creates one. Empty: each teardrop keeps its value.	生成泪滴的最大焊盘或过孔尺寸与走线宽度之比。100 表示总是生成。留空：每个泪滴保留其值。
+Maximum pad size to track width ratio that creates a teardrop. 100 always creates one.	可生成泪滴的最大焊盘尺寸与走线宽度之比。100 始终会生成泪滴。
+Maximum pasted text length	粘贴文本长度上限
+Maximum skew	最大偏斜
+Maximum text substitution depth	最大文本替换深度
+Maximum total backup size	最大总备份大小
+Maximum track angle deviation from tangent	走线与切线夹角的最大偏差
+Maximum track length to keep	保留走线的最大长度
+Maximum track width	最大走线宽度
+Maximum uncoupled length	最大未耦合长度
+Maximum via diameter	最大过孔直径
+Maximum via hole	最大过孔孔径
+Maximum width (W)	最大宽度 (W)
+Maximum worker threads	最大工作线程数
+Measured	测量值
+Measured node	测量节点
+Measurements	测量
+Menu	菜单
+Menu row	菜单行
+Messages:	消息
+Meters	米
+Micro via to layer	微孔至图层
+Microstrip	微带线
+Microstrip over	微带线，参考层：
+Middle button drag	中键拖动
+Midpoint	中点
+Migrate 1 bus	迁移 1 条总线
+Min	最小
+Minimal spacing (IPC 2221)	最小间距（IPC 2221）
+Minimum	最小值
+Minimum amplitude (A)	最小幅度 (A)
+Minimum annular ring	最小孔环
+Minimum area for triangulation	三角剖分的最小面积
+Minimum board object size on import (nm)	导入时电路板对象的最小尺寸 (nm)
+Minimum copper to edge	最小铜到板边间距
+Minimum drill	最小钻孔
+Minimum grid spacing	最小栅格间距
+Minimum hole to hole	最小孔间距
+Minimum island area	最小死铜面积
+Minimum line width	最小线宽
+Minimum mask web	最小阻焊桥宽度
+Minimum parallel angle	最小平行角度
+Minimum plot pen width	绘图笔最小宽度
+Minimum text height	最小文本高度
+Minimum text thickness	最小文本线宽
+Minimum via diameter	最小过孔外径
+Minimum via hole	最小过孔孔径
+Minimum width	最小宽度
+Minor schematic graph size	原理图次要图形尺寸
+Missing	缺失
+Missing 3D models	缺失的 3D 模型
+Missing demo filename	缺少演示文件名
+Missing demo folder	缺少演示文件夹
+Missing demo name	缺少演示名称
+Missing models not forgotten	未忘记缺失的模型
+Model library not found	未找到模型库
+Models	模型
+Modify Items	修改项目
+More	更多
+More 3D tools	更多 3D 工具
+More options	更多选项
+More spokes	增加连接辐条
+More tools	更多工具
+Move (M) keeps wires attached	移动 (M) 时保持导线连接
+Move Items on Layer to Layer	将条目移到另一图层
+Move X	移动 X
+Move Y	移动 Y
+Move and Rotate	移动和旋转
+Move and Route	移动和布线
+Move chat to the floating bar	将对话移至浮动栏
+Move drawing sheet item point	移动图纸项的点
+Move focus to the left editor	将焦点移到左侧编辑器
+Move focus to the right editor	将焦点移到右侧编辑器
+Move label off the pad	将标签移离焊盘
+Move locked footprint	移动已锁定的封装
+Move the column left	向左移动列
+Move the column right	向右移动列
+Move the copy beside the board to restore these marks next time.	将副本移到电路板旁，以便下次恢复这些标记。
+Move the selection to:	将所选内容移动到：
+Move tuning pattern · click to place · Esc cancels	移动等长调节图形 · 点击放置 · Esc 取消
+Move · wires follow	移动 · 导线跟随
+Moved label	已移动标签
+Moves the text of each footprint to its center.	将每个封装的文本移动到其中心。
+Moves the tracks. Type to narrow the list.	移动走线。输入以缩小列表范围。
+Multi	多轮
+Multi Run is limited to 12 combinations of the tuner steps.	多轮运行最多支持调节步进的 12 种组合。
+Name (optional)	名称（可选）
+Name Size	名称尺寸
+Name and net	名称和网络
+Name of the copy	副本的名称
+Name shown in the list	列表中显示的名称
+Name text size	引脚名称文本高度
+Name the command.	请为命令命名
+Name this command	为此命令命名
+Name, for example my-board	名称，例如 my-board
+Names cannot contain path separators.	名称不能包含路径分隔符。
+Names for the user layers. Clear a field to remove its name.	用户图层的名称。清空字段即可移除其名称。
+Names the exporter in the list.	为列表中的导出器命名。
+Narrower than the net class	窄于网络类
+Navigate	导航
+Needed for a password or token	使用密码或令牌时需要
+Needed when the library holds the name.	当库中已有该名称时需要填写。
+Needed when the scale makes the longer side more than 6000 pixels (20 inches).	当缩放使较长边超过 6000 像素（20 英寸）时需要。
+Needs migration	需要迁移
+Needs the Fn key on a MacBook	在 MacBook 上需要使用 Fn 键
+Nested Variables	嵌套变量
+Nested Variables:	嵌套变量：
+Net Highlight	网络高亮
+Net Inspector bulk update threshold	网络检查器批量更新阈值
+Net class	网络类
+Net class assignments	网络类分配
+Net class color	网络类颜色
+Net class for pad	焊盘的网络类
+Net class for pin	引脚的网络类
+Net collision marker width	网络碰撞标记宽度
+Net color	网络颜色
+Net color mode	网络颜色模式
+Net colors	网络颜色
+Net filter (supports wildcards)	网络过滤器 (支持通配符)
+Net inspector	网络检查
+Net name	网络名称
+Net name connected to pad	连接到焊盘的网络名
+Net name connected to pin	连接到引脚的网络名
+Net navigator	网络导航
+Net or nested bus name	网络或嵌套总线名称
+Netclass flag	网络类标志
+Netlist	网表...
+Netlist command	网表命令
+Netlist file	网表文件
+Netlist format	网络表格式
+Netlist metadata and aperture attributes, to check connectivity in CAM tools	网表元数据和光圈属性，用于在 CAM 工具中检查连接性
+Netlist options	网表选项
+Nets	网络
+Nets of one pad that connects to nothing	仅包含一个未连接任何对象的焊盘的网络
+Never show again	不再显示
+New Analysis Tab	新建分析选项卡...
+New Folder…	新建文件夹…
+New Project	新建项目
+New Theme	新建主题...
+New Theme…	新建主题...
+New archive.	新压缩包
+New conversation	新建对话
+New field name	新建字段名称
+New folder.	新文件夹
+New footprint library id	新封装的库标识
+New footprints arrive beside the board, unrouted.	新封装会出现在电路板旁，且尚未布线。
+New label	新的标签
+New library	新建库...
+New library identifier	新的库标识
+New name of the variant	变体的新名称
+New net class…	新建网络类…
+New project	新建项目
+New review pin	新审阅固定点
+New tab	新建标签页
+New variant name	新变体名称
+Newer version	较新版本
+Next	下一步
+Next Footprint	下一个封装
+Next Unassigned	下一个未分配
+Next change	下一处更改
+Next change (J or down)	下一处更改（J 或向下键）
+Next edit	下一处编辑
+Nickname required	需要昵称
+No 3D model	无 3D 模型
+No 3D model file was found to embed.	未找到可嵌入的 3D 模型文件。
+No 3D models to fetch	没有可获取的 3D 模型
+No AI	不使用 AI
+No Gerber files are open	没有打开 Gerber 文件
+No Recent Projects	无最近项目
+No Rule Areas were found to repeat the layout to.	未找到可用于重复布局的规则区域。
+No action plugins are installed. Put them in the scripting folders and press Reload.	未安装动作插件。请将它们放入脚本文件夹并按重新加载。
+No agent bar, no agent commands, no MCP. You can turn it on later in Preferences.	无智能体栏、无智能体命令、无 MCP。你可以稍后在偏好设置中启用。
+No agent connected	未连接智能体
+No agent found	未找到智能体
+No agent found on this computer.	此计算机上未找到智能体。
+No agent is connected.	未连接智能体
+No agent is set up in the agent bar.	智能体栏中未设置智能体。
+No agent proposal waits.	没有等待处理的智能体提案。
+No agent run to settle.	没有待确认的智能体运行。
+No agent runs.	没有正在运行的智能体。
+No agent. Choose agent	无智能体。请选择智能体
+No agents found.	未找到智能体
+No alternate function: the pin has one name.	无替代功能：该引脚只有一个名称。
+No autoroute review is open.	未打开自动布线审阅。
+No autoroute run yet. Choose Autoroute to route the board.	尚未运行自动布线。选择“自动布线”来为电路板布线。
+No background jobs are running.	没有正在运行的后台作业。
+No bill of materials	没有 BOM（物料清单）
+No board	没有电路板
+No board in this project yet. Open the project to add one.	此项目中还没有电路板。打开项目以添加一个。
+No board updates to apply.	没有可应用的电路板更新。
+No boards yet. Open a project, or start a new one.	还没有电路板。请打开项目或新建一个。
+No bus is updated yet.	尚未更新任何总线。
+No bus needs migration.	没有需要迁移的总线。
+No change	无更改
+No changes to apply.	没有可应用的更改。
+No check or zone fill is running.	没有正在运行的检查或覆铜区填充。
+No circuit to paste	没有可粘贴的电路
+No column is shown	未显示列
+No comparison	未进行比较
+No comparison result available.	没有可用的比较结果。
+No connect	没有连接
+No console is open.	未打开控制台
+No copper layers	无铜层
+No data file is chosen to save the changes in.	未选择用于保存更改的数据文件。
+No data sources installed. Install one in the Plugin and Content Manager.	未安装数据源。请在插件和内容管理器中安装一个。
+No default remote	无默认远程
+No delay profile for this layer.	该图层没有延迟配置。
+No design block library	没有设计块库
+No design block library exists yet.	尚无设计块库
+No destination: the jobs run, and write where each job says.	无目标位置：作业将运行，并写入各作业指定的位置。
+No device types.	没有器件类型
+No differences from the saved design.	与已保存的设计没有差异。
+No document changed since the last save.	自上次保存以来没有文档发生更改。
+No download in progress	没有正在进行的下载
+No errors or warnings	没有错误或警告
+No errors or warnings.	没有错误或警告
+No exporter is saved yet.	尚未保存任何导出器。
+No file dialog	没有文件对话框
+No files are embedded. Add a file with Add File…	未嵌入任何文件。可通过“添加文件…”添加文件。
+No fill	无填充
+No font matches the filter.	没有符合筛选条件的字体。
+No footprint is assigned yet.	尚未分配封装
+No footprint is open	未打开封装
+No footprint is open.	未打开封装
+No footprint libraries	没有封装库
+No footprint matches the filter.	没有符合筛选条件的封装。
+No footprint offer	没有封装建议
+No group is entered.	未进入任何组
+No image loaded.	未加载图像
+No item selected	未选择项
+No key matches the filter.	没有符合筛选条件的键。
+No key: use the SSH agent	无密钥：使用 SSH 代理
+No layer	无图层
+No length target	无长度目标
+No library changed since the last save.	自上次保存以来没有库发生更改。
+No library matches the filter.	没有符合筛选条件的库。
+No local model list. Run Codex once and reopen this menu.	没有本地模型列表。请先运行一次 Codex，然后重新打开此菜单。
+No matches	无匹配项
+No matches.	没有匹配项
+No matching bus member.	没有匹配的总线成员。
+No matching devices. Try another name.	没有匹配的器件。请尝试其他名称。
+No matching hotkeys	没有匹配的快捷键
+No matching models. Try another name.	没有匹配的模型。请尝试其他名称。
+No matching net classes	没有匹配的网络类
+No matching settings	没有匹配的设置
+No messages.	没有消息
+No missing 3D models	没有缺失的 3D 模型
+No models in this library.	此库中没有模型
+No modifier	无修饰键
+No more available layers in GerbView to load files	GerbView 中没有更多可用图层来加载文件
+No more items	没有更多项目
+No net	无网络
+No net inspector is open.	未打开网络检查器。
+No net matches the filter.	没有符合筛选条件的网络。
+No net matches the pattern.	没有符合该模式的网络。
+No net matches.	没有匹配的网络
+No nets to list. Turn on No pads or Unconnected to include more.	没有可列出的网络。请开启“无焊盘”或“未连接”以包含更多网络。
+No nets with open connections.	没有存在未布线连接的网络。
+No new violation in any rule	任何规则均无新增违规
+No new violations	没有新增违规
+No other folder	无其他文件夹
+No outline: fab cannot cut the board.	无板框：制造商无法切割电路板。
+No output file specified.	未指定输出文件
+No overlapping zone has a higher priority.	没有重叠的覆铜区具有更高的优先级。
+No overlapping zone has a lower priority.	没有重叠的覆铜区具有更低的优先级。
+No packages.	没有软件包
+No pad is open for editing.	没有打开供编辑的焊盘。
+No parent	无父项
+No part is on this side.	此面没有元件
+No part number	无料号
+No pattern assigns a net class.	没有任何模式分配网络类。
+No pending changes to apply.	没有待应用的更改。
+No pending changes to discard.	没有可放弃的待处理更改。
+No pending changes.	没有待处理的更改。
+No picture	无预览图
+No pin matches the filters	没有符合筛选条件的引脚
+No pin of the selected symbol has alternate functions.	所选符号没有带替代功能的引脚。
+No plane under the head	光标下没有参考平面
+No plugin has discarded work in this project.	没有插件丢弃此项目中的工作。
+No plugin is running.	没有正在运行的插件。
+No preview	无预览
+No preview for this change. The list is what will be written.	此更改没有预览。列表就是将要写入的内容。
+No price	无价格
+No problems recorded.	未记录到问题
+No problems to clear	没有问题可清除
+No project is open	未打开项目
+No project is open.	未打开项目
+No providers yet	尚无提供商
+No recent projects	没有最近项目
+No reference labels need moving.	没有需要移动的位号标签。
+No reference layer for impedance	没有可用于阻抗的参考层
+No reference would change.	没有位号会更改
+No remote providers	没有远程提供商
+No report	没有报告
+No repositories. Add a repository to see its packages.	没有仓库。添加仓库以查看其包。
+No repository	无仓库
+No repository has a saved sign-in yet.	尚无仓库保存了登录信息。
+No repository is set. Choose Manage… to add one.	未设置仓库。选择“管理…”以添加。
+No review pins yet. A pin keeps a note at one place of the design, in a file beside the project that KiCad ignores.	尚无审阅固定点。固定点将备注保存在设计中的某一位置，存放在项目旁 KiCad 会忽略的文件中。
+No rules in this group yet. Choose a constraint in the tree, then press the plus button below the tree.	此组中还没有规则。请先在树中选择一个约束，然后按树下方的加号按钮。
+No schematic	没有原理图
+No schematic. Only the surest board clues set hard rules.	没有原理图。仅由电路板上最可靠的线索设定硬性规则。
+No setting matches the search.	没有与搜索匹配的设置。
+No shared properties	无共享属性
+No sheet here	此处没有图纸
+No sheet pins or hierarchical labels on this sheet.	此图纸上没有图纸引脚或层次标签。
+No signal is plotted	未绘制任何信号
+No snapshots yet. Kelvin takes one each time the project is saved.	尚无快照。每次保存项目时 Kelvin 都会创建一个。
+No split is open.	未打开分屏
+No stock or price is cached. Import a part by its LCSC number to fetch them.	未缓存库存或价格。请按 LCSC 编号导入器件以获取库存和价格。
+No symbol is open	未打开符号
+No symbol libraries	没有符号库
+No symbol matches the filter	没有符合筛选条件的符号
+No symbol matches the filter.	没有符合筛选条件的符号。
+No symbol to show	没有可显示的符号
+No symbols	没有符号
+No template comes from this source. Try All.	此来源下没有模板。请尝试“全部”。
+No templates were found. Choose a templates folder under Other folder.	未找到模板。请在“其他文件夹”下选择模板文件夹。
+No test is set to ignore.	没有设为忽略的测试。
+No text editor is selected. Choose one in Preferences.	未选择文本编辑器。请在偏好设置中选择一个。
+No text editor selected	未选择文本编辑器
+No thread was free. Try again.	没有空闲线程。请重试。
+No time limit	无时间限制
+No tuning pattern at this point.	此处没有等长调节图形。
+No tuning profiles.	没有等长调节配置。
+No two-pad part	没有双焊盘元件
+No user settings folder for KiCad's hotkeys.	找不到 KiCad 快捷键的用户设置文件夹。
+No value	无值
+No violations.	没有违规
+No voltage source was found to connect a ground to.	未找到可连接接地的电压源。
+No zones match this filter.	没有符合此筛选条件的覆铜区。
+No zoom to redo.	没有可重做的缩放。
+No zoom to undo.	没有可撤销的缩放。
+Noise	噪声
+Noise source	噪声源
+Non logic	非逻辑
+Non-logic	非逻辑
+None chosen exports the default variant.	未选择时导出默认变体。
+None chosen plots the default variant.	未选择时绘制默认变体。
+None chosen takes the current variant.	未选择时采用当前变体。
+None chosen: leave unchanged.	未选择：保持不变。
+None found yet. Kelvin is ready when you install one.	尚未找到。安装一个后 Kelvin 即可使用。
+Not a number	不是数字
+Not applied	未应用
+Not available for the current selection or tool	当前所选内容或工具不可用
+Not checked	未检查
+Not checked yet	尚未检查
+Not copied	未复制
+Not decided	未决定
+Not done	未完成
+Not exported	未导出
+Not fetched	未获取
+Not found	找不到
+Not in POS file	不在 POS 文件中
+Not included: the file name, item counts and the text of each problem stay out.	不包含：文件名、条目数量以及每个问题的文本都不会包含在内。
+Not loaded	未加载
+Not now	暂不
+Not pasted	未粘贴
+Not placed	未放置
+Not recommended. Only for board houses which ask for merged PTH and NPTH in a single file	不推荐。仅适用于要求将 PTH 和 NPTH 合并到单个文件的制板厂
+Not recommended. Only for board houses which do not accept fully featured headers	不推荐。仅适用于不接受完整功能文件头的制板厂
+Not recommended. Used mostly by users who make the boards themselves	不推荐。通常供自行制板的用户使用
+Not restored	未恢复
+Not routed	未布线
+Not sandboxed: it can do anything you can.	未在沙箱中运行：它可以做任何你能做的事。
+Not saved	未保存
+Not saved yet	尚未保存
+Not the Footprint field	不是封装字段
+Not under version control	未纳入版本控制
+Not valid	无效
+Note that markup has precedence over bus definitions.	注意：标记优先于总线定义。
+Note that markup has precedence over variable expansion.	注意：标记优先于变量展开。
+Nothing asked in this project yet.	此项目中尚未提问。
+Nothing changed	没有更改
+Nothing changed: the board already matches the schematic.	未做更改：电路板已与原理图一致。
+Nothing changed: the design was already up to date.	没有更改：设计已是最新。
+Nothing could be plotted	无法绘制
+Nothing is being searched.	当前没有正在搜索的内容。
+Nothing is included, so the report stays empty.	未包含任何内容，因此报告为空。
+Nothing is overwritten.	不会覆盖任何内容。
+Nothing moves until you keep the routes.	在你保留走线之前不会有任何移动。
+Nothing selected	未选择任何内容
+Nothing to clean up with these options.	使用这些选项没有可清理的内容。
+Nothing to compare	无可比较内容
+Nothing to copy	没有可复制的内容
+Nothing to export	没有可导出的内容
+Nothing to insert	没有可插入的内容
+Nothing to redo	没有可重做的操作
+Nothing to redo.	没有可重做的内容。
+Nothing to report.	无可报告内容
+Nothing to restore	没有可恢复的内容
+Nothing to revert	没有可还原的内容
+Nothing to route for the selection.	所选内容没有可布线的对象。
+Nothing to save	没有可保存的内容
+Nothing to show yet.	暂无可显示内容
+Nothing to undo	没有可撤销的操作
+Nothing to undo.	没有可撤销的内容。
+Nothing was brought over	未导入任何内容
+Nothing was brought over.	没有导入任何内容。
+Nothing was copied	未复制任何内容
+Nothing was routed.	未布线任何内容
+Nothing was written to the project.	未向项目写入任何内容。
+Nothing was written.	未写入任何内容
+Nothing was written: two sheets share a name. Open the dialog and generate again.	未写入任何内容：两个图纸名称相同。请打开对话框并重新生成。
+Nothing would change.	不会有任何更改
+Number Size	编号尺寸
+Number of points per decade	每十倍频程点数
+Number of sheets	图纸数量
+Number of units	单元数量
+Number of units per package	符号单元数量
+Number text size	引脚编号文本高度
+Numbering step	编号步长
+Numeric comparisons work too	也可以进行数值比较
+OK writes the changes as one step.	确定会将更改作为一个步骤写入。
+Object	对象
+Objects	对象
+Off	关闭
+Off. Items keep their own colors.	关闭。图元保留各自的颜色。
+Off: every track and via on the board stays exactly as it is.	关闭：电路板上的每条走线和每个过孔都保持原样。
+Off: no agent bar, no agent commands, and Kelvin accepts no connection from an agent.	关闭：不显示智能体栏，不提供智能体命令，Kelvin 也不接受智能体连接。
+Office laser	办公室激光打印机
+Offline. Try again	离线，请重试
+Offset shape from hole X	形状相对孔的 X 偏移
+Offset shape from hole Y	形状相对孔的 Y 偏移
+Offset, rotation and scale of the selected model	所选模型的偏移、旋转和缩放
+Ohm	欧姆
+Older version	较旧版本
+On Save, remove this plugin from the current session until plugins reload.	保存后，在当前会话中移除此插件，直到插件重新加载。
+On your own board, open the agent bar and choose Review to inspect changes before they land.	在你自己的电路板上，打开智能体栏并选择审阅，以在更改生效前进行检查。
+On, no sheet	开启（无图纸）
+On. The colors of the theme replace the colors of single items.	开启。主题颜色将替换单个图元的颜色。
+On/off	开/关
+One body style	一个体样式
+One file per layer	每层一个文件
+One line is enough	一行即可
+One page per layer in one file	单个文件中每层一页
+One person builds it. Your support keeps it going.	由一个人打造。你的支持让它得以持续。
+Only copy routing of the matched nets	仅复制匹配网络的布线
+Only shown pins	仅显示的引脚
+Only the Symbol Editor uses this choice.	只有符号编辑器使用此选项。
+Only the arc tool has a posture.	只有圆弧工具具有姿态。
+Only the polygon, zone and rule area tools have an outline to close.	只有多边形、覆铜区和规则区域工具具有可闭合的轮廓。
+Only vectors are imported. Bitmaps and fonts are ignored.	仅导入矢量图。位图和字体会被忽略。
+Open	打开…
+Open Another Project	打开其他项目
+Open Anyway	仍要打开
+Open Demo Project	打开演示工程...
+Open External File…	打开外部文件...
+Open Gerber Files…	打开 Gerber 文件…
+Open Plugin and Content Manager…	打开插件和内容管理器…
+Open Project	打开项目
+Open R1 → D1 in the review bar to inspect each segment and check for new DRC violations.	在审阅栏中展开 R1 → D1 以检查每个线段并查看新的 DRC 违规。
+Open Signals and choose a trace to plot.	打开“信号”并选择要绘制的曲线。
+Open Table	打开表
+Open Workbook	打开工作簿...
+Open a board	打开电路板
+Open a board or a schematic first.	请先打开电路板或原理图。
+Open a board or schematic to use this command.	打开电路板或原理图以使用此命令。
+Open a board to begin.	打开电路板以开始。
+Open a board to run DRC.	打开电路板以运行 DRC。
+Open a board to use this command.	打开电路板以使用此命令。
+Open a board with front silkscreen reference labels.	打开带有顶层丝印位号标签的电路板。
+Open a board.	打开电路板
+Open a document first.	请先打开文档
+Open a footprint first.	请先打开封装
+Open a footprint in the footprint editor first.	请先在封装编辑器中打开封装。
+Open a footprint of a library in the footprint editor first.	请先在封装编辑器中打开库中的封装。
+Open a project	打开项目
+Open a project before asking an agent.	请先打开项目，再询问智能体。
+Open a project first.	请先打开项目
+Open a project to ask an agent.	打开项目以询问智能体。
+Open a project to edit the libraries of the project.	打开项目以编辑该项目的库。
+Open a project to run checks.	打开项目以运行检查。
+Open a project with a board first.	请先打开一个包含电路板的项目。
+Open a project with a board.	请打开包含电路板的项目。
+Open a project with a schematic first.	请先打开包含原理图的项目。
+Open a project…	打开项目…
+Open a schematic to run ERC.	打开原理图以运行 ERC。
+Open a schematic to use this command.	打开原理图以使用此命令。
+Open a symbol first.	请先打开一个符号。
+Open a symbol…	打开符号…
+Open another project	打开其他项目
+Open another project…	打开其他项目…
+Open anyway	仍要打开
+Open board file	打开电路板文件
+Open chat sidebar	打开对话侧边栏
+Open folder	打开文件夹
+Open full chat in the sidebar	在侧边栏中打开完整对话
+Open issue	打开问题
+Open issue list	打开问题列表
+Open on GitHub	在 GitHub 上打开
+Open one from the menu.	请从菜单中打开项目。
+Open package folder	打开包文件夹
+Open plugin directory	打开插件目录
+Open project	打开工程...
+Open project…	打开工程...
+Open release page	打开发布页面
+Open tabs use much memory	打开的标签页占用大量内存
+Open the agent bar	打开智能体栏
+Open the folder of the color themes	打开颜色主题文件夹
+Open the netlist, find the device named in the log and give it a model, then run again.	打开网表，找到日志中指定的器件并为其指定模型，然后重新运行。
+Open the output file with its associated application after the plot.	绘图后用关联应用打开输出文件。
+Open the plugin	打开插件
+Open the schematic or the board to plot it.	请打开原理图或电路板以进行绘图。
+Open the simulator first.	请先打开仿真器
+Open workbook	打开工作簿...
+Open...	打开…
+Opened github.com in your browser. Nothing is posted until you submit the issue there.	已在浏览器中打开 github.com。在你于该处提交问题之前，不会发布任何内容。
+Opening	正在打开
+Opening project…	正在打开项目…
+Opening the design	正在打开设计
+Opening the practice board…	正在打开练习电路板…
+Opens the folder in the default file manager	在默认文件管理器中打开该文件夹
+Open…	打开…
+Operating point	工作点
+Operating-point overlay	工作点叠加
+Operator	运算符
+Optimize polygon splitting for the cache	针对缓存优化多边形拆分
+Optimize the route	优化布线
+Optimize tracks	优化走线
+Optimized route, 12.70 mm	优化后的布线，12.70 mm
+Optimum delay	最佳延迟
+Optimum gap	最佳间隙
+Optimum length	最佳长度
+Optimum width	最佳宽度
+Options, reports, rules and markers	选项、报告、规则和标记
+Or look at a demo	或查看演示
+Orange	橙色
+Orientation (labels only)	方向（仅标签）
+Origin & Axes	原点与坐标轴
+Origin X	原点 X
+Origin Y	原点 Y
+Original	原始
+Original route, 15.33 mm	原始布线，15.33 mm
+Other folder	其他文件夹
+Other layers: dimmed	其他图层：变暗
+Other layers: hidden	其他图层：隐藏
+Other layers: normal	其他图层：正常
+Other options	其他选项
+Other text	其他文本
+Out of date	已过期
+Outer	外层
+Outline	轮廓
+Outline display	外框显示
+Outline hatch pitch	外框阴影间距
+Output compression	输出压缩
+Output folder	输出文件夹
+Output format	输出格式
+Output height	输出高度
+Output mode	输出模式
+Output panel	输出面板
+Output path cannot be empty.	输出路径不能为空
+Output ref	输出参考
+Output units	输出单位
+Output width	输出宽度
+Outset	外扩
+Overall tolerance max	总容差最大值
+Overall tolerance min	总容差最小值
+Override the grid of connected items	覆盖已连接元素的栅格
+Override the grid of footprints and pads	覆盖封装和焊盘的栅格
+Override the grid of graphics	覆盖图形的栅格
+Override the grid of text	覆盖文本的栅格
+Override the grid of tracks	覆盖走线的栅格
+Override the grid of vias	覆盖过孔的栅格
+Override the grid of wires	覆盖导线的栅格
+Overview	概览
+Overwrite symbol	覆盖符号
+P and N matched	P 和 N 已匹配
+PADS	焊盘
+PADS board text height scale	PADS 电路板文本高度比例
+PADS board text width scale	PADS 电路板文本宽度比例
+PADS schematic text height scale	PADS 原理图文本高度比例
+PADS schematic text width scale	PADS 原理图文本宽度比例
+PADS text anchor offset (nm)	PADS 文本锚点偏移 (nm)
+PATH	路径
+PCB Save	PCB 保存
+PCB Variables	PCB 变量
+PCB Viewer	PCB 查看器
+PCB color	PCB 颜色
+PCB3D for pcb2blender	用于 pcb2blender 的 PCB3D
+PDF stroke font bold multiplier	PDF 笔画字体加粗倍数
+PDF stroke font horizontal offset	PDF 笔画字体水平偏移
+PDF stroke font kerning factor	PDF 笔画字体字距因子
+PDF stroke font vertical offset	PDF 笔画字体垂直偏移
+PDF stroke font width factor	PDF 笔画字体宽度因子
+PLY (ASCII)	PLY（ASCII）
+PNG file to place	要放置的 PNG 文件
+PNG files	PNG 文件
+POWER	电源
+PWR_FLAG added	已添加 PWR_FLAG
+PWR_FLAG not added	未添加 PWR_FLAG
+Package changes applied	软件包更改已应用
+Package changes cancelled	软件包更改已取消
+Package identifier	扩展内容包标识符
+Package updates cover installed content from the Plugin and Content Manager.	软件包更新涵盖从插件和内容管理器安装的内容。
+Pad 00  Net 0000000000  Net class 0000000000	焊盘 00  网络 0000000000  网络类 0000000000
+Pad Properties of a Library Footprint	库封装的焊盘属性
+Pad clearance	焊盘间距
+Pad connection	焊盘连接
+Pad connection to zones	连接到填充区的焊盘
+Pad connections	焊盘连接
+Pad count	焊盘数量
+Pad groups allowed to short different nets	允许短路到不同网络的焊盘组
+Pad name prefix	焊盘名称前缀
+Pad number	焊盘编号
+Pad numbers	焊盘编号
+Pad properties…	焊盘属性…
+Pad size X	焊盘尺寸 X
+Pad size Y	焊盘尺寸 Y
+Pad to die delay	焊盘到 Die 延迟
+Pad to die length	焊盘到 Die 长度
+Pad type	焊盘类型
+Pad width in nanometres.	焊盘宽度，单位为纳米。
+Pad/Pin Functions	焊盘/引脚功能
+Pads and Vias	焊盘与过孔
+Pads on the old net	旧网络上的焊盘
+Padstack mode	Padstack 模式
+Page Size: A	页面尺寸：A
+Page Size: A2	页面尺寸：A2
+Page Size: A3	页面尺寸：A3
+Page Size: A4	页面尺寸：A4
+Page Size: B	页面尺寸：B
+Page Size: C	页面尺寸：C
+Page Size: Full Size	页面尺寸：完整尺寸
+Page border	页面边框
+Page number…	图纸页码…
+Page size	页面大小
+Pair	差分对
+Pan X	平移 X
+Pan Y	平移 Y
+Pan Z	平移 Z
+Pan on mouse movement with key	鼠标移动时按住键盘按键进行平移
+Pan speed	平移速度
+Pan ↔	平移 ↔
+Pan ↕	平移 ↕
+Parent folder	上级文件夹
+Parent symbol	父符号
+Parity	一致性
+Parity not tested	未测试一致性
+Partly translated	部分翻译
+Partly translated: untranslated text appears in English	部分翻译：未翻译的文本仍显示为英文
+Parts	元件
+Password for login to some special library server.	登录某些特殊库服务器所用的密码。
+Password or token	密码或令牌
+Paste	粘贴
+Paste a circuit into a project that has a schematic and a board.	请将电路粘贴到具有原理图和电路板的项目中。
+Paste the copied circuit with its board layout	粘贴已复制的电路及其电路板布局
+Paste · click to place · Esc cancels the paste	粘贴 · 点击放置 · Esc 取消粘贴
+Pasted wires joined this sheet's wires	粘贴的导线已与此页的导线相连
+Path of a .kicad_pcb file	.kicad_pcb 文件的路径
+Path of a .kicad_pro file	.kicad_pro 文件的路径
+Path of a .kicad_wks file	.kicad_wks 文件的路径
+Path of a PNG file	PNG 文件的路径
+Path of the board file	电路板文件路径
+Path of the file or folder to write	要写入的文件或文件夹路径
+Path of the file to write	要写入的文件路径
+Path of the folder to write	要写入的文件夹路径
+Path of the ngspice library	ngspice 库路径
+Path of the output folder	输出文件夹路径
+Path of the schematic file	原理图文件路径
+Path to Python interpreter	Python 解释器路径
+Pending install	待安装
+Pending uninstall	待卸载
+Pending update	待更新
+Perform Fourier Analysis…	进行傅立叶分析...
+Perform dry run	执行试运行
+Perform dry run reports what Update PCB would do. Update PCB makes the changes.	执行试运行会报告更新 PCB 将执行的操作。更新 PCB 会进行更改。
+Perform dry run reports what Update Schematic would do. Update Schematic makes the changes.	执行试运行会报告更新原理图将执行的操作。更新原理图会进行更改。
+Persistent	持久
+Phase (°)	相位（°）
+Pick a footprint in the library tree to edit it.	在库树中选择一个封装进行编辑。
+Pick a track with a tuning profile to see the equivalent length.	选择带有等长调节配置的走线以查看等效长度。
+Pick and Place	贴片坐标文件
+Pick the corner posture from the mouse	根据鼠标位置选择拐角姿态
+Picoseconds.	皮秒
+Picture	图片
+Picture saved	已保存图片
+Pill	胶囊
+Pin Alternates	引脚替代功能
+Pin Functions:	引脚功能
+Pin alternates…	引脚备选项…
+Pin assignments	引脚分配
+Pin count	引脚数量
+Pin electrical types	引脚电气类型
+Pin function/name	引脚功能/名称
+Pin library	置顶库
+Pin model	引脚模型
+Pin name	引脚名称
+Pin name or selected alternate	引脚名称或所选备用功能
+Pin name position offset	引脚名称位置偏移
+Pin names and numbers	引脚名称和编号
+Pin note	固定备注
+Pin number	引脚编号
+Pin only	仅引脚
+Pin pitch	引脚间距
+Pin side	引脚侧
+Pin text options	引脚文本选项
+Pin this version	固定此版本
+Pinned	已固定
+Pitch	间距
+Pivot	旋转中心
+Pivot X	枢轴 X
+Pivot Y	枢轴 Y
+Pivot Z	枢轴 Z
+Place	放置
+Place Eagle fields automatically on import	导入时自动放置 Eagle 字段
+Place a pin first.	请先放置引脚
+Place a review note on the canvas (P)	在画布上放置审阅备注（P）
+Place a symbol to see its library reference here.	放置符号即可在此处查看其库引用。
+Place as sheet works on the schematic.	“作为图纸放置”仅适用于原理图。
+Place at position	在指定位置放置
+Place at the pointer	放在指针处
+Place design block	放置设计图块
+Place footprint	放置封装
+Place linked	放置链接
+Place pads in the footprint editor to list them here.	在封装编辑器中放置焊盘后将在此处列出。
+Place with the pointer	使用指针放置
+Placement and routing stay.	布局和布线保持不变。
+Placement area	放置区域
+Placement file already exists	贴装文件已存在
+Plot PDF: Front copper	绘图 PDF：顶层铜
+Plot a simulation first.	请先绘制仿真结果。
+Plot all pages	绘制所有页
+Plot footprint values	绘制封装值
+Plot format	绘制格式
+Plot origin	绘图原点
+Plot reference designators	绘制位号
+Plot setup	绘制配置
+Plugin Folder	插件文件夹
+Plugin exporter	插件导出器
+Plugin folder	插件文件夹
+Plugin request refused	插件请求被拒绝
+Plugin with an error	出错的插件
+Plugins	插件
+Plugins…	插件…
+Point at a track segment or select one first.	请先指向一条走线段或将其选中。
+Point editor	点编辑器
+Point editor · drag to the new place · Esc puts the point back	点编辑器 · 拖动到新位置 · Esc 将点放回
+Poly	多边形
+Polyline	折线
+Polyolefin	聚烯烃
+Position File	位置文件
+Position offset	位置偏移
+Post-machining appears on a plated pad with a round hole.	后加工显示在带圆孔的金属化焊盘上。
+Posting as	发布身份
+Potential replacements	可能的替代项
+Power (W)	功率（W）
+Power Symbols	电源符号
+Power diode	功率二极管
+Power rails	电源轨
+Power section	电源部分
+Practice board	练习电路板
+Predefined track & via dimensions	预设的走线和过孔尺寸
+Preferences	偏好设置
+Preferences is open	偏好设置已打开
+Preferences was just opened	偏好设置刚刚打开
+Preparing the capture…	正在准备捕获…
+Preset	预设
+Preset name	预设名称
+Press Return or click the arrow. This local example shows the edits before you accept them.	按回车键或点击箭头。此本地示例会在你接受之前显示编辑内容。
+Press a new hotkey, or press Esc to cancel…	按下新的快捷键, 或按 ESC 取消...
+Press again to tick it	再次按下以勾选
+Press any key to skip	按任意键跳过
+Press to highlight every synthesized part in the 3D view.	按下以在 3D 视图中高亮所有合成部件。
+Press to highlight the synthesized parts.	按下以高亮合成零件。
+Press to stop highlighting the synthesized parts.	按下以停止高亮合成零件。
+Press to stop. Models fetched so far are kept.	按下以停止。目前已获取的模型会保留。
+Pressed	按下
+Preview a route in Review mode	在审阅模式下预览布线
+Preview angle	预览角度
+Preview before keeping	保留前预览
+Preview changes	预览更改
+Preview changes lists what Update Footprint would do. Update Footprint makes the changes.	预览更改会列出“更新封装”将执行的操作。更新封装会实际应用这些更改。
+Preview changes lists what Update PCB would do. Update PCB makes the changes.	预览更改会列出“更新 PCB”将执行的操作。更新 PCB 会实际应用这些更改。
+Preview changes lists what Update PCB would do. Update PCB makes the changes. Locked items stay.	预览更改会列出“更新 PCB”将执行的操作。更新 PCB 会实际应用这些更改。锁定项保持不变。
+Preview of the board	电路板预览
+Preview of the export	导出预览
+Preview on this net	在此网络上预览
+Preview the local routing example	预览本地布线示例
+Preview the route	预览布线
+Preview the track to D1, pad 2	预览到 D1 的 2 号焊盘的走线
+Preview to D1	预览到 D1 的布线
+Previous Footprint	上一个封装
+Previous Unassigned	上一个未分配
+Previous change	上一处更改
+Previous change (K or up)	上一处更改（K 或向上键）
+Previous check	上一次检查
+Previous edit	上一处编辑
+Price cliff: small holes	价格临界点：小孔
+Print through PDF	通过 PDF 打印
+Print to file	打印到文件
+Printed	已打印
+Printer	打印机
+Private key	私钥
+Private key file	私钥文件
+Private layers	专有层
+Probe	探测
+Produce PCB with Kelvin	使用 Kelvin 生产 PCB
+Program	程序
+Project Save	项目保存
+Project archived	项目已归档
+Project backup failed	项目备份失败
+Project field name templates	工程字段名模板
+Project files	项目文件
+Project folder	项目文件夹
+Project folder name	项目文件夹名称
+Project is open elsewhere	项目已在其他位置打开
+Project made	项目已创建
+Project manager	工程管理器
+Project name	项目名称
+Project not found	未找到项目
+Project not reloaded	项目未重新加载
+Project plugin	项目插件
+Project settings or design rules changed.	项目设置或设计规则已更改。
+Project table	项目表
+Project unarchived	项目已取消归档
+Projects you open or create appear here.	你打开或创建的项目会显示在这里。
+Proposal accepted	提案已接受
+Proposal dropped	提案已丢弃
+Proposal failed	提案失败
+Proposal rejected	提案已拒绝
+Proposed changes and new violations	提案的更改与新增违规
+Proposed edit	提案的编辑
+Protect existing copper	保护现有铜
+Protection features	阻焊覆盖
+Provider	提供商
+Provider address	提供商地址
+Pulled.	已拉取
+Pulling	正在拉取
+Purchasing	采购
+Push Pad Properties works in the footprint editor.	推送焊盘属性在封装编辑器中可用。
+Pushing	正在推送
+Put the items in one group.	将项放入同一个组。
+Put the plot image in the schematic	将绘图图像放入原理图
+Python interpreter not changed	未更改 Python 解释器
+Python is not sandboxed. It can do anything you can.	Python 未在沙箱中运行。它可以做任何你能做的事。
+Python is the recommended tool for BOM generator scripts, but other tools can also be used.	推荐使用 Python 编写 BOM 生成器脚本，但也可以使用其他工具。
+Python plugin	Python 插件
+Python plugins need the pcbnew package of Kelvin, and this installation does not have it.	Python 插件需要 Kelvin 的 pcbnew 包，而此安装中没有。
+Python scripting is not included in this build	此版本不包含 Python 脚本功能
+Quality	质量
+Quit	退出
+R1 and D1 are already connected.	R1 和 D1 已连接。
+R1 max	R1 最大值
+R1 min	R1 最小值
+R1 typ	R1 典型值
+R1.2 → D1.2 · F.Cu · Checks retains the previous result until you rerun DRC.	R1.2 → D1.2 · F.Cu · 在重新运行 DRC 之前，检查面板保留之前的结果。
+R1.2 → D1.2 · F.Cu · Preview only	R1.2 → D1.2 · F.Cu · 仅预览
+R1.2 → D1.2 · F.Cu · Ready to commit	R1.2 → D1.2 · F.Cu · 可提交
+R2 max	R2 最大值
+R2 min	R2 最小值
+R2 typ	R2 典型值
+REF** marks an unassigned reference. After annotation, a resistor might be R12.	REF** 表示尚未分配的位号。标注后，电阻可能变为 R12。
+REFERENCE	位号
+REVISION	修订
+ROTATION	旋转
+Radio	单选按钮
+Radius (r)	半径 (r)
+Range	范围
+Range (currents)	范围 (电流)
+Range (voltages)	范围 (电压)
+Range delimiter	范围分隔符
+Ratsnest display	飞线显示
+Ratsnest line thickness	飞线线宽
+Ratsnest only	仅飞线
+Read only · 1 footprint	只读 · 1 个封装
+Read only · 1 symbol	只读 · 1 个符号
+Read only · no library	只读 · 无库
+Read the regulators from this data file	从此数据文件读取稳压器
+Read-only	只读
+Read-only color theme	只读颜色主题
+Reading Gerber files	正在读取 Gerber 文件
+Reading library 'Connector_PinHeader_2.54mm'.	正在读取库“Connector_PinHeader_2.54mm”。
+Reading the board	正在读取电路板
+Reading the board…	正在读取电路板…
+Reading the design	正在读取设计
+Reading the plot and drill files	正在读取绘图文件和钻孔文件
+Reading the repository	正在读取仓库
+Reading the repository…	正在读取仓库…
+Reading the schematic	正在读取原理图
+Reannotate even if references are empty or invalid	即使位号为空或无效也重新标注
+Reannotation scope	重新批注范围
+Reasoning effort	推理强度
+Rebuild all	重建全部
+Rebuild selected	重建已选
+Recent	最近
+Recent Images	最近的图像
+Recent boards	最近电路板
+Recent files	最近文件
+Recent problems	最近的问题
+Recent projects	最近项目
+Recover auto-saved files	恢复自动保存的文件
+Recover unsaved changes	恢复未保存的更改
+Recovery record not written	未写入恢复记录
+Recreate plugin environment	重新创建插件环境
+Red marks the tracks to remove. Click the eye in the review bar to compare the original route.	红色标记要移除的走线。点击审阅栏中的眼睛图标以比较原始布线。
+Redid	已重做
+Redo	重做
+Redo zoom	重做缩放
+Redone:	已重做：
+Redraw speed	重绘速度
+Reference X	参考 X
+Reference Y	参考 Y
+Reference area	参考区域
+Reference delimiter	位号分隔符
+Reference designator layer	位号图层
+Reference designator matches	位号匹配
+Reference item	参考项
+Reference list	位号列表
+Reference range delimiter	位号范围分隔符
+Reference without unit letter for pin	引脚不带单元字母的位号
+Reference, value or footprint	位号、值或封装
+Refill all zones	重新填充所有覆铜区
+Refill zones iteratively	迭代重新填充覆铜区
+Reflections	反射
+Reflections: number of samples	反射：采样数
+Reflections: recursion level	反射：递归层级
+Reflections: spread factor	反射：扩散系数
+Refractions	折射
+Refractions: number of samples	折射：采样数
+Refractions: recursion level	折射：递归层级
+Refractions: spread factor	折射：扩散系数
+Refresh	刷新
+Refresh details	刷新详情
+Refresh the findings	刷新发现项
+Refreshing details	正在刷新详情
+Regroups the shapes that overlap a pad into the pad. Pads of a net tie pad group are not merged.	将与焊盘重叠的形状重新归入该焊盘。网络连结点焊盘组中的焊盘不会合并。
+Regular expression	正则表达式
+Regular expression footprint name filter.	封装名称的正则表达式筛选。
+Regulator:	稳压器
+Regulators data file	稳压器数据文件
+Reject	拒绝
+Reject the agent's proposal	拒绝智能体的提案
+Relative path	相对路径
+Reload	重新加载
+Reload configuration	重新加载配置
+Reload failed	重新加载失败
+Reload from Disk	从磁盘重新加载
+Reload plugins	重新加载插件
+Reloaded	已重新加载
+Remap report	重映射报告
+Remind me later	稍后提醒我
+Remote	远程
+Remote address	远程地址
+Remote symbols	远程符号
+Remove	移除
+Remove Dielectric Layer…	移除介质层…
+Remove Item	移除项
+Remove Kelvin from your agents too?	也要从你的智能体中移除 Kelvin 吗？
+Remove Member	移除成员
+Remove Track Row	移除走线行
+Remove Tuning Profile	移除等长调节配置
+Remove Via Override	移除过孔覆盖
+Remove all unused	移除所有未使用的
+Remove dielectric layer	移除介质层
+Remove exclusion	移除排除项
+Remove file	移除文件
+Remove from recent	从最近项目中移除
+Remove islands	死铜移除
+Remove last	移除最后一个
+Remove pads	移除焊盘
+Remove provider	移除提供商
+Remove the destination	移除目标位置
+Remove the job	移除作业
+Remove tuner	移除调节器
+Remove unused layers	移除未使用的层
+Remove unused, keep start and end	移除未使用的，保留起点和终点
+Remove what was brought over	移除导入的内容
+Removed what was brought over. Kelvin's own settings are back.	已移除导入的内容。Kelvin 自己的设置已恢复。
+Removes	移除
+Rename the variant.	重命名变体
+Rename, relabel, reorder or remove this field.	重命名、重新标记、重新排序或移除该字段。
+Render Image	渲染图像
+Rendering 4K picture…	正在渲染 4K 图像…
+Rendering engine	渲染引擎
+Renumber	重新编号
+Reopen	重新打开
+Repair	修复
+Repair around it	在其周围修复
+Repair around the moved footprint	修补已移动封装周围
+Repeat Layout	复刻布局...
+Replace	替换
+Replace a footprint of that name	替换该名称的封装
+Replace a footprint of the same name	替换同名封装
+Replace all	全部替换
+Replace entry	替换条目
+Replace existing placement areas	替换现有放置区域
+Replace image?	替换图像？
+Replace in references	在位号中替换
+Replace with	替换
+Replacement of the chosen model	所选模型的替换项
+Replay the local proposal or route the same net from a finding in Checks.	重放本地提案，或从检查面板中的发现项布线同一网络。
+Report a problem	报告问题
+Report not saved	报告未保存
+Report saved	报告已保存
+Reports	报告
+Repositories	仓库
+Repository address	仓库地址
+Rescan for agents	重新扫描智能体
+Reset all settings	重置所有设置
+Reset columns	重置列
+Reset folder and prefix	重置文件夹和前缀
+Reset offset	重置偏移
+Reset selected command	重置所选命令
+Reset simulator for mouse	重置为鼠标模拟器设置
+Reset simulator for trackpad	重置为触控板模拟器设置
+Reset to defaults	重置为默认值
+Resize Checks	调整检查面板大小
+Resize bottom panel	调整底部面板大小
+Resize chat	调整聊天面板大小
+Resize inspector	调整检查器大小
+Resize sidebar	调整侧边栏大小
+Resolution units	分辨率单位
+Resolve	解决
+Resolved clearance: 0.2000 mm.	解析后的间距：0.2000 mm。
+Resolved when it runs.	运行时解析
+Rest	默认
+Restart now	立即重启
+Restart search	重新搜索
+Restart to finish the update. Unsaved changes get the usual save prompt first.	重启以完成更新。未保存的更改会先收到常规的保存提示。
+Restore Auto-save	恢复自动保存
+Restore again to return to the reverted version.	再次恢复以返回被还原的版本。
+Restore all layers	还原所有层
+Restore panel layout	恢复面板布局
+Restore project files from the selected snapshot	从所选快照恢复项目文件
+Restore the file at its original path and try Reload again.	将文件恢复到原路径，然后再次尝试重新加载。
+Restore the file or point the symbol's library field at one that exists, then run again.	恢复该文件，或将符号的库字段指向存在的库，然后重新运行。
+Restore the missing connection	恢复缺失的连接
+Restore what a plugin discarded	恢复插件丢弃的内容
+Restored	已恢复
+Restored the snapshot. A snapshot before the restore keeps the files it replaced.	已恢复快照。恢复前的快照会保留它替换的文件。
+Restoring the snapshot	正在恢复快照
+Result	结果
+Resultant Nets	生成的网络
+Return to Board to see the same net highlighted in the layout.	返回电路板以在布局中查看同一网络的高亮显示。
+Return to the board	返回电路板
+Reverse pan left/right	反转左右平移
+Reverse zoom	反转缩放
+Revert "pic_programmer.kicad_pcb" to the last saved state?	将“pic_programmer.kicad_pcb”还原到上次保存的状态？
+Revert changes	还原更改
+Reverted	已还原
+Review	审阅
+Review & optimize	审阅并优化
+Review a proposed route, optimize its tracks and check the board.	审阅建议的布线，优化其走线并检查电路板。
+Review a routing proposal	审阅布线提案
+Review again	再次审阅
+Review an agent’s routing proposal	审阅智能体的布线提案
+Review and file	检查并提交
+Review changes	审阅更改
+Review note	审阅备注
+Review the agent's proposal before starting the tour.	开始导览前，请先审阅智能体的提案。
+Review the current design before continuing.	请先审阅当前设计，再继续。
+Review the power and decoupling	审阅电源和去耦
+Review the proposal first	请先审阅提案
+Review the proposal first.	请先审阅提案
+Revision	修订
+Rework area	返修区
+Right button drag	右键拖动
+Right → left	从右到左
+Right-click pad 2 of R1 and choose Route.	右键点击 R1 的 2 号焊盘，选择布线。
+Right-click pad 2 on R1 and choose Route. Finish on pad 2 of D1.	右键单击 R1 的焊盘 2 并选择“布线”。在 D1 的焊盘 2 上结束。
+Right-click to change the severity of this test	右键单击可更改此测试的严重级别
+Rotate 1 item	旋转 1 项
+Rotate around	旋转中心
+Rotate by Angle	按角度旋转
+Rotate by angle	按角度旋转
+Rotate by angle, degrees counterclockwise	按角度旋转，逆时针度数
+Rotated	旋转
+Rotated to vertical	旋转为垂直
+Rotation X	旋转 X
+Rotation Y	旋转 Y
+Rotation Z	旋转 Z
+Rotation increment	旋转增量
+Rotation preview in degrees	以度为单位的旋转预览
+Rotation speed	旋转速度
+Rough	表面粗糙度
+Roughness:	粗糙度
+Round locations to	四舍五入到
+Route	布线
+Route (Enter)	布线（Enter）
+Route R1.2 to D1.2 on F.Cu.	在 F.Cu 上布线 R1.2 至 D1.2。
+Route again	重新布线
+Route between	在以下图层间布线
+Route differential pairs together	将差分对一起布线
+Route from Checks	从检查面板布线
+Route from R1	从 R1 布线
+Route from R1 picks up the net at the flagged pad. The finding stays open for comparison.	从 R1 布线会在被标记的焊盘处接入网络。检查结果保持打开以便对比。
+Route from R1, pad 2	从 R1 的 2 号焊盘布线
+Route from the finding	从检查结果布线
+Route manually	手动布线
+Router cluster processing timeout	布线器簇处理超时
+Router settings	布线器设置
+Routes are a preview. Nothing is on the board until you keep them.	走线只是预览。在你保留它们之前，电路板上不会有任何内容。
+Routes discarded.	已放弃走线
+Routes go straight onto the board. Undo removes them in one step.	走线会直接添加到电路板。撤销可一步将其移除。
+Routing effort	布线力度
+Routing finished. Finish or cancel your tool to keep the routes.	布线已完成。完成或取消当前工具以保留走线。
+Rows from bottom left	行：从左下开始
+Rows from bottom right	行：从右下开始
+Rows from top left	行：从左上开始
+Rows from top right	行：从右上开始
+Rows number one row after the other, columns one column after the other. The back side mirrors left and right.	行按行依次编号，列按列依次编号。背面左右镜像。
+Rule area	规则域
+Rule area properties…	规则域属性…
+Rule editor	规则编辑器
+Rule text	规则文本
+Ruler	标尺
+Rules file: adds the fab's spacing rules	规则文件：添加制造商的间距规则
+Rules file: fab spacing rules added	规则文件：已添加制造商间距规则
+Rules file: kept, it has your rules	规则文件：已保留，其中包含你的规则
+Run	运行
+Run 1 job	运行 1 个作业
+Run DRC…	运行 DRC…
+Run ERC again to confirm.	再次运行 ERC 以确认。
+Run again	重新运行
+Run checks	运行检查
+Run for an agent	为智能体运行
+Run mode	运行模式
+Run simulation	运行仿真
+Run the jobs of the jobset file	运行作业集文件中的作业
+Run the plugin	运行插件
+Run the schematic checks first.	请先运行原理图检查。
+Run the simulation	运行仿真
+Run the simulation once to list the signals.	运行一次仿真以列出信号。
+Run the simulation to list its signals.	运行仿真以列出其信号。
+Run to measure	运行以测量
+Running	正在运行
+Running jobs	运行中的作业
+Running the check	正在运行检查
+Running the simulation…	正在运行仿真…
+Running… Stop Plugin in the command palette ends it.	正在运行… 在命令面板中运行“停止插件”可结束。
+S-parameters	S 参数
+SCH Save	原理图保存
+SIDE	板面
+SMD aperture	SMD 开窗
+SPICE Model	SPICE 模型
+SPICE Options	SPICE 选项
+SPICE directives	SPICE 指令
+SPICE functions:	SPICE 函数：
+SPICE model	SPICE 模型
+STEPS	步数
+SVG or DXF	SVG 或 DXF
+SWITCH	切换
+Saturation	饱和度
+Save	保存
+Save As…	另存为...
+Save CSV	保存 CSV
+Save Drawing Sheet File As	图纸文件另存为
+Save PNG	保存 PNG
+Save Schematic File As	原理图文件另存为
+Save Workbook As	另存工作簿为...
+Save a Copy…	保存副本...
+Save alternate functions	保存替代功能
+Save and close	保存并关闭
+Save as command	另存为命令
+Save as preset…	另存为预设…
+Save as…	另存为...
+Save board	保存电路板
+Save changes to "pic_programmer.kicad_pcb" before closing?	关闭前保存对“pic_programmer.kicad_pcb”的更改？
+Save comment	保存注释
+Save configuration	保存配置
+Save design block changes	保存设计块更改
+Save destination	保存目标
+Save dimensions	保存尺寸
+Save field changes	保存字段更改
+Save files in compact format	以紧凑格式保存文件
+Save footprint changes	保存封装更改
+Save group changes	保存组更改
+Save group to its linked block	将组保存到其链接的设计块
+Save image changes	保存图像更改
+Save job settings	保存作业设置
+Save layer preset	保存层预设
+Save library tables	保存库表
+Save links	保存链接
+Save model	保存模型
+Save model choices	保存模型选择
+Save my setup report	保存我的设置报告
+Save my setup report…	保存我的设置报告…
+Save or undo the edits first: this rewrites the project files.	请先保存或撤销编辑：此操作会重写项目文件。
+Save pad changes	保存焊盘更改
+Save page settings	保存页面设置
+Save paths	保存路径
+Save pin changes	保存引脚更改
+Save preferences	保存偏好设置
+Save preset	保存预设...
+Save properties	保存属性
+Save regulator	保存稳压器
+Save render settings	保存渲染设置
+Save report	保存报告
+Save router debug data	保存布线器调试数据
+Save router settings	保存布线器设置
+Save rule area changes	保存规则区域更改
+Save selection	保存所选内容
+Save setup report	保存设置报告
+Save shape changes	保存形状更改
+Save sheet	保存图纸
+Save sign-in	保存登录
+Save table changes	保存表格更改
+Save teardrop changes	保存泪滴更改
+Save text changes	保存文本更改
+Save the board before exporting STEP.	导出 STEP 前请先保存电路板。
+Save the board first: a capture is written next to the board file.	请先保存电路板：捕获文件会写入电路板文件旁边。
+Save the board or the schematic of the project first.	请先保存项目的电路板或原理图。
+Save the board with refilled zones	保存电路板并重新填充覆铜区
+Save the command	保存命令
+Save the design	保存设计
+Save the plot as an image	将绘图保存为图像
+Save the plotted values as a CSV file	将绘制的数值保存为 CSV 文件
+Save the project first. A command is kept in its .kelvin/plugins folder.	请先保存项目。命令保存在其 .kelvin/plugins 文件夹中。
+Save the user name and password or key for this remote	保存此远程的用户名和密码或密钥
+Save this run as a command in the palette	将本次运行保存为命令面板中的命令
+Save to schematic	保存到原理图
+Save track and via changes	保存走线和过孔更改
+Save tuning changes	保存调节更改
+Save value	保存值
+Save variant name	保存变体名称
+Save viewport	保存视角
+Save without a project file?	不创建项目文件直接保存？
+Save without them	不保存它们，直接保存
+Save workbook	保存工作簿
+Save your changes or choose a different name for the new jobset.	请保存更改，或为新作业集选择其他名称。
+Save zone changes	保存覆铜区更改
+Saved	已保存
+Saved a copy	已保存副本
+Saved a copy of the placement marks	已保存贴装标记的副本
+Saved in the system credential store	已保存在系统凭据存储中
+Saved in the system credential store if the clone works	如果克隆成功，将保存到系统凭据存储中
+Saves the jobset, then runs every job and writes to each destination.	保存作业集，然后运行每个作业并写入各自的目标位置。
+Saving	正在保存
+Saving the design	正在保存设计
+Saving the remote	正在保存远程
+Schematic and layout	原理图与布局
+Schematic and symbol editor	原理图和符号编辑器
+Schematic editor only	仅原理图编辑器
+Schematic id	原理图 ID
+Schematic items turn in steps of 90 degrees. Press R.	原理图条目以 90 度为单位旋转。按 R。
+Schematic parity	原理图一致性检验
+Schematic sheet	原理图图纸
+Schematic text and graphics	原理图文本和图形
+Schematic to import	要导入的原理图
+Screen resolution (dpi)	屏幕分辨率 (dpi)
+Search commands and parts	搜索命令和元件
+Search commands, parts and nets	搜索命令、元件和网络
+Search design blocks	搜索设计块
+Search devices	搜索器件
+Search folder	搜索文件夹
+Search footprints	搜索封装
+Search footprints or paste an LCSC number	搜索封装或粘贴 LCSC 编号
+Search mode	搜索模式
+Search models	搜索模型
+Search net classes	搜索网络类
+Search or run a command	搜索或运行命令
+Search parts	搜索元件
+Search scope	搜索范围
+Search settings	搜索设置
+Search symbols	搜索符号
+Search symbols or paste an LCSC number	搜索符号或粘贴 LCSC 编号
+Search templates	搜索模板
+Search the current selection only	仅在当前选区中搜索
+Searching LCSC	正在搜索 LCSC
+Searching LCSC…	正在搜索 LCSC…
+See report	查看报告
+See what changed in the board or schematic since a commit, and pin review notes	查看自某次提交以来电路板或原理图的变化，并固定审阅备注
+See what differs	查看差异
+See what's new	查看新功能
+See which	查看是哪些
+Select Connection	选择连接
+Select Item · click an item to add it to the group · Esc returns to the dialog	选择项 · 点击一项将其添加到组 · Esc 返回对话框
+Select Item · click an item to use its position · Esc returns to the dialog	选择项 · 点击一项以使用其位置 · Esc 返回对话框
+Select Items	选择项
+Select Item…	选择项目...
+Select KiCad Library	选择 KiCad 库
+Select Library File	选择库文件
+Select Net Items	选择网络图元
+Select Point · click a point · Esc returns to the dialog	选择点 · 点击一个点 · Esc 返回对话框
+Select Point…	选择参考点...
+Select Via Size...	选择过孔尺寸…
+Select a bus, or point at one, then unfold.	选择一个总线，或指向一个总线，然后展开。
+Select a bus, or point at one.	请选择一条总线，或指向一条总线。
+Select a demo project.	请选择演示项目
+Select a file to see it in 3D	选择文件以在 3D 中查看
+Select a finding in Checks to locate it on the board.	在检查面板中选择一条检查结果，以在电路板上定位它。
+Select a footprint first.	请先选择封装
+Select a generator first.	请先选择生成器
+Select a group that is linked to a design block.	请选择链接到设计块的组。
+Select a hierarchical sheet first.	请先选择层次图纸。
+Select a library first.	请先选择一个库
+Select a marker of the checks panel that is not excluded yet.	请选择一个尚未排除的检查面板标记。
+Select a model file.	请选择模型文件
+Select a net first: press its name in the list.	请先选择网络：在列表中点击其名称。
+Select a package.	请选择包
+Select a pad, track, via or zone first.	请先选择一个焊盘、走线、过孔或覆铜区。
+Select a pin first	请先选择引脚
+Select a problem first	请先选择一个问题
+Select a reference Rule Area to copy from… · click a rule area · Esc cancels	选择要复制来源的参考规则区域… · 点击规则区域 · Esc 取消
+Select a single pad first.	请先选择单个焊盘。
+Select a symbol first.	请先选择一个符号。
+Select a symbol, sheet or label first.	请先选择一个符号、图纸或标签。
+Select a table first.	请先选择一个表格。
+Select a zone first.	请先选择一个覆铜区。
+Select a zone in the list first.	请先在列表中选择一个覆铜区。
+Select a zone or a polygon to edit its corners.	选择覆铜区或多边形以编辑其角点。
+Select an editable rule to show its matches.	请选择一个可编辑的规则以显示其匹配项。
+Select an existing file.	请选择现有文件
+Select an item first.	请先选择一项
+Select an item on the page or in the design tree to edit its properties.	在页面或设计树中选择一项以编辑其属性。
+Select an item to see its properties.	选择一个条目以查看其属性。
+Select an option to edit its value.	选择选项以编辑其值。
+Select at least one layer.	请至少选择一个图层。
+Select destination directory	选择目标目录
+Select first item for clearance resolution… · Esc cancels	选择用于间距解决的第一个项… · Esc 取消
+Select item for constraints resolution… · Esc cancels	选择用于约束解决的项… · Esc 取消
+Select items on the canvas first.	请先在画布上选择项目。
+Select items, or choose Whole board.	请选择条目，或选择“整个电路板”。
+Select on Board	在电路板上选择
+Select on canvas	在画布上选择
+Select on cross-probe	通过交叉探测选择
+Select one custom-shaped pad first.	请先选择一个自定义形状的焊盘。
+Select one group first.	请先选择一个组
+Select one group that is linked to a design block.	请选择一个链接到设计块的组。
+Select one item to edit its properties.	选择一项以编辑其属性。
+Select one shape first.	请先选择一个形状。
+Select one symbol first.	请先选择一个符号。
+Select one symbol, sheet or label first.	请先选择一个符号、图纸或标签。
+Select one zone first.	请先选择一个覆铜区。
+Select one zone or polygon first.	请先选择一个覆铜区或多边形。
+Select or enter a branch name	选择或输入分支名称
+Select output file	选择输出文件
+Select pads on this net	选择此网络上的焊盘
+Select parts, or type references such as R1,C*	选择元件，或输入位号，如 R1,C*
+Select pin row	选择引脚行
+Select reference point for move · click a point · Esc cancels	选择移动的参考点 · 点击一个点 · Esc 取消
+Select reference point for the copy · click a point · Esc cancels	选择复制的参考点 · 点击一个点 · Esc 取消
+Select row	选择行
+Select second item for clearance resolution… · Esc cancels	选择用于间距解决的第二个项… · Esc 取消
+Select something first.	请先选择内容
+Select the horizontal segment in the list. Kelvin highlights just that edit on the board.	在列表中选择水平线段。Kelvin 会在电路板上仅高亮该编辑。
+Select the items first.	请先选择条目
+Select the items of one group first.	请先选择一个组的项。
+Select the items to offset first.	请先选择要偏移的项。
+Select the missing connection in Checks to see both pads, or start routing from R1.	在检查面板中选择缺失的连接以查看两个焊盘，或从 R1 开始布线。
+Select the point to define the new offset from	选择要定义新偏移量的点。
+Select the reference point on the item to move	在要移动的项目上选择参考点。
+Select the symbols and wires of a circuit on the open sheet of the schematic.	请在原理图当前打开的图纸上选择电路的符号和导线。
+Select this item and bring it into view	选择此项目并将其移入视野
+Select this pin on the drawing	在绘图上选择此引脚
+Select two or more items first.	请先选择两个或更多条目。
+Selected	已选中
+Selected footprints	所选封装
+Selected item	所选项目
+Selected items	选中项
+Selected kinds	所选种类
+Selected pins only	仅所选引脚
+Selecting in one view moves the other. Press to keep each view where it is.	在一个视图中选择会使另一个视图移动。点击即可让每个视图保持原位。
+Selection & Highlighting	选择&高亮
+Selection center	选区中心
+Selection color	选区颜色
+Selection contains locked items.	所选内容包含锁定的项。
+Selection filter	选择筛选器
+Selection thickness	选区高亮线宽
+Send	发送
+Send the PDF to the system printer	将 PDF 发送到系统打印机
+Separated by commas	用逗号分隔
+Separates the fields of a line.	分隔一行中的各个字段。
+Separates the references of one group.	分隔同一组中的各个位号。
+Separators	分隔线
+Session access	会话访问权限
+Session expired	会话已过期
+Set Language	设置语言
+Set Net Color…	设置网络颜色…
+Set a minimum track width on outer layers	在外层设置最小走线宽度
+Set alternate hotkey	设置替代快捷键
+Set grid origin	设置栅格原点
+Set hotkey	设置快捷键
+Set minimum size	设为最小尺寸
+Set or change the default remote address and sign-in	设置或更改默认远程地址和登录信息
+Set remote	设置远程
+Set the environment variable KICAD_EDIT_ADVANCED_CFG to 1 to turn this command on.	将环境变量 KICAD_EDIT_ADVANCED_CFG 设为 1 以启用此命令。
+Set the language	设置语言
+Set the net class color	设置网络类颜色
+Set the net color	设置网络颜色
+Set the text size, the line width and the text thickness to KiCad's defaults.	将文本大小、线宽和文本粗细设为 KiCad 默认值。
+Set to Specified Values	设置为指定值
+Set to default	设置为默认
+Set to layer default values	设置为板层默认值
+Set to net class values	设为网络类值
+Set to specified values	设置为指定值
+Set up Kelvin	设置 Kelvin
+Sets the delimiters.	设置分隔符
+Sets the fields, their order, the grouping and the sort.	设置字段、顺序、分组和排序。
+Setting	设置
+Settings	设置
+Settings not read	未读取设置
+Settings...	设置...
+Setup report saved	设置报告已保存
+Setup report was not saved	设置报告未保存
+Shadows	阴影
+Shadows, Reflections, Refractions	阴影、反射、折射
+Shadows: number of samples	阴影：采样数
+Shadows: spread factor	阴影：扩散系数
+Shape of the new pin	新引脚的形状
+Shape values of each copper layer	各铜层的形状值
+Shared properties	共享属性
+Shared with another tab	与其他标签页共享
+Shared with the report	随报告共享
+Sheet background	图纸背景
+Sheet border	图纸边框
+Sheet borders and backgrounds	图纸边框和背景
+Sheet not loaded completely	图纸未完全加载
+Sheet not saved	图纸未保存
+Sheet number	图纸编号
+Sheetfile	图纸文件
+Short net name or NC	短网络名或 NC
+Short net name or NC if unconnected	短网络名，未连接时为 NC
+Shortcuts	快捷键
+Shorter	更短走线
+Shorter tracks. A via costs as much as 12 mm of track	更短走线。一个过孔相当于 12 mm 走线
+Shove pushes the tracks that are in the way. Walk around routes past them. Highlight collisions routes through them and marks the conflicts.	推挤会推开挡路的走线。绕行会绕过它们布线。高亮冲突会穿过它们布线并标记冲突。
+Show All	显示全部
+Show Bottom Panel	显示底部面板
+Show Field	显示字段
+Show Git status in the project tree and check the remote on a timer.	在项目树中显示 Git 状态并定时检查远程。
+Show Inspector	显示检查器
+Show More Choices…	显示更多选项…
+Show Page Limits	显示页面范围
+Show SMD models	显示 SMD 模型
+Show Sidebar	显示侧边栏
+Show Source	显示源码...
+Show additional zone display modes	显示更多覆铜区显示模式
+Show all layers	显示所有层
+Show all on the board	在电路板上全部显示
+Show another body style	显示其他体样式
+Show another unit	显示其他单元
+Show design rules	显示设计规则。
+Show details	显示详情
+Show each text as written in the file, with its keyword tokens, instead of the preview data.	按文件中书写的形式显示每个文本及其关键字标记，而不是预览数据。
+Show empty fields	显示空字段
+Show event counters	显示事件计数器
+Show every file	显示所有文件
+Show field name (fields only)	显示字段名（仅字段）
+Show file	显示文件
+Show files	显示文件
+Show hidden pins	显示隐藏引脚
+Show hints beside the pointer	在指针旁显示提示
+Show in File Manager	在文件管理器中显示
+Show in Finder	在访达中显示
+Show in the 3D view	在 3D 视图中显示
+Show it on the board	在电路板上显示
+Show item IDs in the message panel	在消息面板中显示图元 ID
+Show keywords	显示关键字
+Show layer	显示图层
+Show layers	显示图层
+Show models marked DNP	显示标记为 DNP 的模型
+Show models not in the POS file	显示不在 POS 文件中的模型
+Show name	显示名称
+Show netlist	显示网表
+Show netlist export in the PCB Editor	在 PCB 编辑器中显示网表导出
+Show on the board	在电路板上显示
+Show on the schematic	在原理图上显示
+Show one editor	显示一个编辑器
+Show only the footprints of the selected library	仅显示所选库的封装
+Show only the footprints that have as many pads as the symbol has pins	仅显示焊盘数量与符号引脚数量相同的封装
+Show only the footprints that the symbol's footprint filters allow	仅显示符号的封装筛选所允许的封装
+Show operating-point currents	显示工作点电流
+Show operating-point voltages	显示工作点电压
+Show or hide the list of fields.	显示或隐藏字段列表。
+Show page	显示页面
+Show page border	显示页面边框
+Show pin electrical type	显示引脚电气类型
+Show reference designator	显示位号
+Show replace	显示替换
+Show router debug graphics	显示布线器调试图形
+Show snap anchors (debug)	显示捕捉锚点（调试）
+Show snap anchors for debugging	显示用于调试的吸附锚点
+Show symbol	显示符号
+Show the 3D navigator	显示 3D 导航器
+Show the Gerber Viewer	显示 Gerber 查看器
+Show the back side from below: copper, solder mask and silkscreen, with the board outline and the drills	从下方显示背面：铜、阻焊层和丝印，以及板框和钻孔
+Show the background jobs	显示后台作业
+Show the board and the 3D view side by side	并排显示电路板和 3D 视图
+Show the board in 3D	以 3D 显示电路板
+Show the board in the PCB Editor	在 PCB 编辑器中显示电路板
+Show the change	显示更改
+Show the change on the design	在设计上显示更改
+Show the choices	显示选项
+Show the colors	显示颜色
+Show the first run screen	显示首次运行屏幕
+Show the front side: silkscreen, solder mask and copper, with the board outline and the drills	显示正面：丝印、阻焊层和铜，以及板框和钻孔
+Show the next project	显示下一个项目
+Show the page border first.	请先显示页面边框。
+Show the page border to see page limits.	显示页面边框以查看页面限制。
+Show the previous project	显示上一个项目
+Show the proposed routes before adding them to the board.	在将建议的走线添加到电路板前显示它们。
+Show the ratsnest of every net	显示所有网络的飞线
+Show the replace row	显示替换行
+Show the schematic and the 3D view side by side	并排显示原理图和 3D 视图
+Show the schematic in the Schematic Editor	在原理图编辑器中显示原理图
+Show the texts as written, with their keywords	按原始形式显示文本及其关键字
+Show through-hole models	显示通孔模型
+Show two editors side by side	并排显示两个编辑器
+Show units	显示单元
+Show value	显示值
+Show virtual models	显示虚拟模型
+Shows the messages of the loader when the import is done.	导入完成后显示加载器的消息。
+Side	板面
+Side light	侧光
+Side lights elevation	侧光仰角
+Sidebar	侧边栏
+Sign in	登录
+Sign out	登出
+Sign-in	登录
+Signal layer from	信号层起始
+Signal layer to	信号层终止
+Signals	信号
+Signed in	已登录
+Signed in.	已登录
+Significant digits	有效数字
+Significant digits (currents)	有效数字 (电流)
+Significant digits (voltages)	有效数字(电压)
+Signing in	正在登录
+Signing in…	正在登录…
+Simulation combination limit	仿真组合数上限
+Simulation command	仿真命令
+Simulation model	仿真模型...
+Simulation model…	仿真模型...
+Simulation needs the ngspice shared library. The schematic, its signals and your settings are unchanged.	仿真需要 ngspice 共享库。原理图、信号和设置均保持不变。
+Simulator · Horizontal scroll	模拟器 · 水平滚动
+Simulator · Vertical scroll	模拟器 · 垂直滚动
+Size unit	尺寸单位
+Size units	尺寸单位
+Sketch flashed	闪烁项草图
+Skew unavailable	偏斜不可用
+Skip component bodies on import	导入时跳过元件本体
+Skip layer mapping on import	导入时跳过图层映射
+Skip the 3D model file cache	跳过 3D 模型文件缓存
+Skip the 3D model memory cache	跳过 3D 模型内存缓存
+Skip the intro film	跳过开场影片
+Skip this net	跳过此网络
+Skipped by you	由你跳过
+Slower, and not every pair can be coupled. A pair that cannot is routed as two nets.	较慢，且并非所有差分对都能耦合。无法耦合的差分对将作为两个网络分别布线。
+Small drill mark size	小钻孔标记大小
+Smooth panning and zoom	平滑平移和缩放
+Smoothing amount	平滑量
+Smoothing effort	平滑效果
+Snap anchor margin	吸附锚点边距
+Snap hysteresis	吸附迟滞
+Snap to extensions	吸附到延伸线
+Snap to graphics	捕获到图形
+Snap to grid	栅格捕获
+Snap to pads	捕获到焊盘
+Snap to tracks and vias	捕获到走线和过孔
+Snap: active layer	吸附：当前图层
+Snap: all layers	吸附：所有图层
+Snapshot taken.	已创建快照
+Soft	软性
+Solder Paste	锡膏
+Solder mask expansion	阻焊扩展
+Solder mask opening	阻焊层开窗
+Solder mask settings	阻焊设置
+Solder paste	锡膏
+Solder paste clearance	锡膏间距
+Solder paste relative clearance	锡膏相对间距
+Solder paste settings	锡膏设置
+Solve for	求解目标
+Some files were not removed	部分文件未能移除
+Some files were not written	部分文件未能写入
+Some footprints have an empty reference or a reference without a number. Tick this to reannotate the board anyway.	有些封装的位号为空或没有数字。勾选此项可仍对电路板重新标注。
+Some of it did not come over.	部分内容未能导入。
+Some of the selected items are locked. Press to change them.	部分所选条目已锁定。按下以更改它们。
+Some package changes failed	部分软件包更改失败
+Sort ascending	升序排序
+Sort field	排序字段
+Sort symbols by X position	按 X 位置排列符号
+Sort symbols by Y position	按 Y 位置排列符号
+Source: The value must not be empty.	源：值不能为空
+Space	空格
+Spaces in field name	字段名称中的空格
+Spacing (s)	间距 (s)
+Specified Values	指定值
+Split View	分屏视图
+Split divider	拆分分隔条
+Split panes	拆分窗格
+Split view	分屏视图
+Split view menu	分屏视图菜单
+Split view needs two editors	拆分视图需要两个编辑器
+Split view with 3D needs a board	使用 3D 的拆分视图需要电路板
+Split with 3D Viewer	与 3D 查看器分屏
+Split with Board	与电路板分屏
+Split with Schematic	与原理图分屏
+Sponsor	赞助
+Square millimetres.	平方毫米
+Stackup	叠层
+Stackup order	叠层顺序
+Stagger	交错
+Stagger along	错开方向
+Standard and alternate	标准和备用
+Standard version	标准版本
+Star on GitHub	在 GitHub 上标星
+Start a drawing tool first.	请先启动绘图工具。
+Start a length tuning tool first.	请先启动等长调节工具。
+Start a new conversation	开始新对话
+Start a tool that draws several points first.	请先启动绘制多个点的工具。
+Start and end only	仅起点和终点
+Start at R1, pad 2.	从 R1 的 2 号焊盘开始。
+Start frequency	起始频率
+Start fresh	全新开始
+Start layer	起始层
+Start reference designator	起始位号
+Start the routing tool first.	请先启动布线工具。
+Start the wire tool first.	请先启动导线工具。
+Starting	正在开始
+Starting value	起始数值
+State	状态
+Stay	保持不变
+Step for rotate commands	旋转命令增量
+Stock	库存
+Stock and prices from the parts cache, fetched today.	库存和价格来自器件缓存，今日获取。
+Stock and prices from the parts cache, up to 1 day old.	库存和价格来自器件缓存，最多为 1 天前。
+Stop	停止
+Stop Plugin	停止插件
+Stop after 1 minute and keep what is routed	1 分钟后停止并保留已布线的部分
+Stop after 15 minutes and keep what is routed	15 分钟后停止并保留已布线的部分
+Stop after 5 minutes and keep what is routed	5 分钟后停止并保留已布线的部分
+Stop agent	停止智能体
+Stop and keep the checked routes (Esc)	停止并保留已检查的走线（Esc）
+Stop frequency	停止频率
+Stop simulation	停止仿真
+Stop the agent	停止智能体
+Stop the run	停止运行
+Stop the run to start a new conversation	请先停止运行以开始新对话
+Stop the run to switch agent	请先停止运行以切换智能体
+Stopped	已停止
+Stopped.	已停止
+Stopped. The design is as it was.	已停止。设计保持原样。
+Stopped. The design is as the accepted proposals left it.	已停止。设计保持为已接受提案的状态。
+Stopping	正在停止
+Stopping: checking what is routed (Esc again to drop it)	正在停止：检查已布线的部分（再按 Esc 放弃）
+Store choice	存储选项
+Straight pad exits	焊盘直线引出
+String Comparison & Conditional Text	字符串比较与条件文本
+String delimiter	字符串分隔符
+StripLine	带状线
+Stripline between	带状线，位于参考层之间：
+Studio capture	Studio 捕获
+Studio lighting: Dark lab	工作室灯光：暗色实验室
+Studio lighting: Porcelain studio	工作室灯光：瓷白影棚
+Studio lighting: Warm desk	工作室灯光：暖色桌面
+Studio look	工作室外观
+Studio picture	Studio 图片
+Suggested	建议
+Supplier CSV	供应商 CSV
+Supplier Link	供应商链接
+Supply	供应
+Swap Sides	交换两侧
+Swap layers	交换层
+Sweep	扫描
+Sweep type	扫描类型
+Swipe	滑动
+Swipe between before and after	在更改前后之间滑动
+Switch between Kelvin and KiCad keys	在 Kelvin 与 KiCad 键位之间切换
+Switch editors to use this command.	切换编辑器以使用此命令。
+Switch layer preset	切换图层预设
+Switch node	开关节点
+Switch project	切换项目
+Switch to Board at the top.	请在顶部切换到“电路板”。
+Switch to Board to locate the footprint. Checks opens beside the layout.	切换到电路板以定位封装。检查面板会在布局旁打开。
+Switch to Schematic at the top.	请在顶部切换到“原理图”。
+Switch to branch	切换到分支
+Switch to connection string	切换到连接字符串
+Switch to the first tab to reset the libraries.	切换到第一个标签页以重置库。
+Switch to this branch	切换到此分支
+Switch view	切换视图
+Switch viewport	切换视口
+Switching diode	开关二极管
+Symbol Library Manager	符号库管理器
+Symbol Library References is open	符号库引用已打开
+Symbol Pin Functions	符号引脚功能
+Symbol Properties is closed.	符号属性已关闭
+Symbol Properties is open	符号属性已打开
+Symbol editor	符号编辑器
+Symbol editor only	仅符号编辑器
+Symbol filters	符号筛选
+Symbol has several body styles	符号有多个体样式
+Symbol has several units	符号有多个单元
+Symbol libraries	符号库
+Symbol properties section	符号属性部分
+Symbol type	符号类型
+Symbol unique IDs	符号唯一 ID
+Symbol unit notation	符号单元标记
+Symbols to update	更新元件符号
+Sync Sheet Pins	同步图纸引脚
+Syntax help…	语法帮助…
+Synthesized 3D	合成 3D
+Synthesized 3D part	合成 3D 部件
+Synthesized parts are hidden. Press to show them in the 3D view.	合成部件已隐藏。按下以在 3D 视图中显示它们。
+System	系统
+System default printer	系统默认打印机
+T-junctions (entire board)	T 型结点（整个电路板）
+TITLE	标题
+TOP (on front layer) or BOTTOM	TOP（正面）或 BOTTOM
+Tab	制表符
+Tab-separated files	制表符分隔的文件
+Table Cell References	表格单元格引用
+Table Cell References:	表格单元格引用：
+Table Variables	表格变量
+Table origin X	表格原点 X
+Table origin Y	表格原点 Y
+Table properties…	表格属性…
+Tags	标签
+Take the tour	开始导览
+Takes effect the next time Kelvin starts.	下次启动 Kelvin 时生效。
+Taking the last change back	正在撤销上一次更改
+Target Rule Areas	目标规则区域
+Target delay (ps)	目标延迟（ps）
+Target impedance	目标阻抗
+Target length	目标长度
+Technical	技术层
+Teflon	特氟龙
+Temperature rise (ΔT):	温升（ΔT）：
+Template source	模板来源
+Templates	模板
+Temporary copy	临时副本
+Ten minutes with a full check	10 分钟，包含完整检查
+Tent vias	过孔盖油
+Tenths of an inch	十分之一英寸
+Test connection	测试连接
+Testing leaves the library file unchanged.	测试不会更改库文件。
+Text & graphics default properties	文本与图形默认属性
+Text & graphics formatting	文本与图形格式
+Text box	文本框
+Text color	文本颜色
+Text editor	文本编辑器
+Text item	文本项
+Text position	文字位置
+Text size	文本大小
+Text style	文本样式
+Text substitution	文本替换
+Text thickness from the text size	由文本大小确定文本粗细
+Text variables not restored	文本变量未恢复
+That folder holds no KiCad settings.	该文件夹中没有 KiCad 设置。
+That is not a pad.	那不是焊盘
+That path is a file, not a folder.	该路径是文件，不是文件夹。
+The 3D view offers those models again.	3D 视图会再次提供这些模型。
+The 3D view stopped before it finished.	3D 视图在完成之前已停止。
+The 3D view was not built	3D 视图未构建
+The 3D viewer has no selection.	3D 查看器中没有所选内容。
+The API server is off: turn it on in the preferences of the plugins.	API 服务器已关闭：请在插件的偏好设置中开启。
+The BOM job did not run.	BOM 作业未运行。
+The Bill of Materials tool creates a BOM which lists all of the components in the design.	BOM（物料清单）工具会创建一份 BOM，列出设计中的所有元件。
+The Classic look leaves it out. The Studio look and Studio exports include it. Press to show it in the Classic look.	经典外观不包含它。工作室外观和工作室导出包含它。按下以在经典外观中显示它。
+The GenCAD job is not run here.	此处不运行 GenCAD 作业。
+The Gerber viewer has no selection.	Gerber 查看器中没有所选内容。
+The IPC-2581 job is not run here.	此处不运行 IPC-2581 作业。
+The KiCad API lets plugins and other software on this computer connect to Kelvin.	KiCad API 允许插件和此计算机上的其他软件连接到 Kelvin。
+The ODB++ job is not run here.	此处不运行 ODB++ 作业。
+The Plugin and Content Manager has changes that are not applied.	插件与内容管理器中有尚未应用的更改。
+The Plugin and Content Manager is still installing.	插件和内容管理器仍在安装。
+The Python console did not start. Check Path to Python interpreter in Preferences › Plugins › KiCad API, then open the console again.	Python 控制台未启动。请在“偏好设置 › 插件 › KiCad API”中检查“Python 解释器路径”，然后再次打开控制台。
+The Python console of this tab is open. Close it first.	此标签页的 Python 控制台处于打开状态。请先将其关闭。
+The Python process ended.	Python 进程已结束。
+The SVG or DXF file.	SVG 或 DXF 文件。
+The X coordinate of the origin of the file on the board.	文件原点在电路板上的 X 坐标。
+The X coordinate of the origin of the file.	文件原点的 X 坐标。
+The Y coordinate of the origin of the file on the board.	文件原点在电路板上的 Y 坐标。
+The Y coordinate of the origin of the file.	文件原点的 Y 坐标。
+The address holds only the part below, which ends with a note. Copy report copies all of it.	该地址仅包含下方内容，末尾附有一条说明。复制报告会复制全部内容。
+The address if empty	留空时使用地址
+The agent	智能体
+The agent can inspect this design. Edits require write access.	智能体可以检查此设计。编辑需要写入权限。
+The agent left	智能体已离开
+The agent reads the open board and schematic.	智能体会读取当前打开的电路板和原理图。
+The agent reads the open board and schematic. Its edits wait for your review.	智能体会读取当前打开的电路板和原理图。其编辑需等待你的审阅。
+The agent withdrew its proposal.	智能体已撤回其提案。
+The agent's call failed	智能体的调用失败
+The agent's change failed	智能体的更改失败
+The appearance could not be saved to kelvin.json.	无法将外观保存到 kelvin.json。
+The assembly view reads the board of the project.	装配视图读取项目的电路板。
+The autoplacer is not running.	自动布局器未运行。
+The autoplacer is running.	自动布局器正在运行。
+The autoplacer still runs in this tab. Try again when it ends.	此标签页中自动布局器仍在运行。请在其结束后重试。
+The autoplacer stopped before it finished.	自动放置器在完成前停止了。
+The autoroute stopped before it finished.	自动布线在完成前已停止。
+The board	电路板
+The board already existed. Kelvin skipped the fab rules and setup copy.	电路板已存在。Kelvin 已跳过制板规则和设置的复制。
+The board and footprint editors do this.	此操作需在电路板编辑器和封装编辑器中进行。
+The board and footprint editors draw this.	电路板和封装编辑器绘制此项。
+The board and footprint editors import graphics.	电路板和封装编辑器导入图形。
+The board and footprint editors place this.	电路板和封装编辑器放置此项。
+The board and the schematic agree on parts, nets and fields.	电路板和原理图在元件、网络和字段上一致。
+The board as it was drawn when it was last opened	上次打开时绘制的电路板
+The board changed	电路板已更改
+The board changed during the 8.9 s of the fill, so the new fills were not kept. Fill again.	电路板在 8.9 秒的填充期间发生了更改，因此未保留新的填充。请重新填充。
+The board changed while it routed, so the routes were not kept. Run it again.	布线过程中电路板发生了更改，因此未保留走线。请重新运行。
+The board changed while the autoplacer ran, so nothing moved. Run it again.	自动放置器运行期间电路板发生了更改，因此没有移动任何内容。请重新运行。
+The board changed. Move the part again.	电路板已更改。请再次移动该元件。
+The board changed. Run DRC again first.	电路板已更改。请先重新运行 DRC。
+The board changed. Run again.	电路板已更改。请重新运行。
+The board directory no longer exists. Save the board to a valid location before exporting STEP.	电路板目录已不存在。导出 STEP 前请将电路板保存到有效位置。
+The board editor breaks tracks.	电路板编辑器可打断走线。
+The board editor does this.	此操作需在电路板编辑器中进行。
+The board editor draws this.	电路板编辑器绘制此项。
+The board editor fills zones.	电路板编辑器会填充覆铜区。
+The board editor places footprints.	电路板编辑器放置封装。
+The board editor routes.	电路板编辑器进行布线。
+The board editor sets up the router.	电路板编辑器设置布线器。
+The board editor tunes tracks.	电路板编辑器调节走线等长。
+The board file is open in another instance (user 'pcb' on 'workshop').	电路板文件已在另一个实例中打开（用户“pcb”，位于“workshop”）。
+The board has no generators.	电路板没有生成器。
+The board has no nets.	电路板没有网络
+The board has no parts to place.	电路板上没有可贴装的元件。
+The board has no such inner layer.	电路板没有该内层。
+The board is not compared with the schematic after edits.	编辑后不会将电路板与原理图进行对比。
+The bus whose vector bus labels conflict, with the sheet that holds it.	向量总线标签冲突的总线，以及包含它的图纸。
+The capture thread could not start.	无法启动捕获线程。
+The changes are in the library.	更改已保存在库中。
+The channel	通道
+The check stopped before it finished.	检查在完成前停止。
+The check was cancelled.	检查已取消
+The checks panel lists no marker. Run ERC or DRC first.	检查面板中没有标记。请先运行 ERC 或 DRC。
+The circuit has no ground	电路没有接地
+The clone thread stopped.	克隆线程已停止
+The color theme could not be written.	无法写入颜色主题。
+The color theme of the footprint editor is read-only. Create a new theme to enable color editing.	封装编辑器的颜色主题是只读的。创建新主题以启用颜色编辑。
+The command hit an internal error and was undone. Nothing changed. The details are in the log.	该命令遇到内部错误，已被撤销。未发生任何更改。详情见日志。
+The command line format for a Python script is of the form:	Python 脚本的命令行格式如下：
+The comparison did not run	比较未运行
+The comparison stopped before it finished.	比较在完成前已停止。
+The component has no pin.	该元件没有引脚
+The copper layer that the shape values below show and edit.	下方形状值所显示和编辑的铜层。
+The copper layer that the via diameter shows and edits.	过孔直径所显示和编辑的铜层。
+The copy stopped before it finished. Try again.	复制尚未完成便已停止。请重试。
+The database connection failed. Check the driver and connection settings, then reconnect.	数据库连接失败。请检查驱动和连接设置，然后重新连接。
+The default key if empty	留空时使用默认密钥
+The delay in picoseconds, 0 to 2,147.	以皮秒为单位的延迟，0 到 2,147。
+The delay that the pattern tunes to. It needs Override custom rules and the Delay choice.	图案调节到的延迟。需要启用覆盖自定义规则并选择延迟选项。
+The deleted markers are back.	已删除的标记已恢复。
+The demo link points outside the installation.	该演示链接指向安装目录之外。
+The demo needs its own project folder.	该演示项目需要独立的项目文件夹。
+The demo project points outside the installation.	该演示项目指向安装目录之外。
+The design block of the group, as Library:Name. Empty for none.	组的设计块，格式为 Library:Name。留空表示无。
+The design changed	设计已更改
+The design changed after the run. Run it again.	运行后设计已更改。请重新运行。
+The design changed while the file was opening. Reload again to discard those changes.	文件打开期间设计发生了更改。请再次重新加载以放弃这些更改。
+The design has no project file (.kicad_pro), so it has no project settings.	该设计没有项目文件 (.kicad_pro)，因此没有项目设置。
+The design is as it was.	设计保持原样
+The design rules check needs a board.	设计规则检查需要电路板。
+The destination changed. Choose Create again to review the files.	目标位置已更改。请再次选择“创建”以查看文件。
+The document changed while the check ran. Run it again.	检查运行期间文档发生了更改。请重新运行。
+The document has no items.	文档中没有项
+The document of this item is not open. Open the project again.	该条目的文档未打开。请重新打开项目。
+The draft was discarded.	草稿已丢弃
+The drawing is not editable	该绘图不可编辑
+The drawing of the sheet is on the clipboard.	图纸的图形已复制到剪贴板。
+The drawing sheet changed.	图纸已更改
+The drawing sheet did not change since the last save.	自上次保存以来图纸未更改。
+The drill job is not run here.	此处不运行钻孔作业。
+The electrical rules check needs a schematic.	电气规则检查需要原理图。
+The entry changed. Choose Look again to refresh the list.	条目已更改。请再次查找以刷新列表。
+The environment of the plugin cannot be made again.	无法重新创建该插件的环境。
+The environment of the plugin is made again.	已重新创建该插件的环境。
+The export job did not run.	导出作业未运行
+The export size could not be written to the settings file.	无法将导出尺寸写入设置文件。
+The field of the item to edit.	要编辑条目的字段。
+The fields to update. An empty selection updates nothing.	要更新的字段。空选择不更新任何内容。
+The file	文件
+The file has no items.	文件中没有项
+The file is multiplied by this number. An SVG file is read at 96 dpi, a DXF file in its own units.	文件按此数值缩放。SVG 文件按 96 dpi 读取，DXF 文件按其自身单位读取。
+The file is not there anymore	该文件已不存在
+The files that were imported last.	最近导入的文件
+The fill stopped before it finished.	填充在完成前已停止。
+The filter hides the findings of this page. Turn on a severity above to show them.	筛选器隐藏了此页的检查结果。请开启上方的严重级别以显示它们。
+The filter reads names, descriptions and keywords.	筛选器读取名称、描述和关键字。
+The filter reads the nickname, the path and the description.	筛选会读取昵称、路径和描述。
+The first number on the front. Zero continues from the numbers that exist.	正面的起始编号。零表示从已有编号继续。
+The first number.	起始编号
+The folder of the color themes is not known.	颜色主题文件夹未知。
+The footprint assignments are in the schematic.	封装分配位于原理图中。
+The footprint editor edits pads as shapes.	封装编辑器将焊盘作为形状编辑。
+The footprint editor makes new footprints.	封装编辑器用于新建封装。
+The footprint editor numbers duplicated pads.	封装编辑器会为重复的焊盘编号。
+The footprint editor places and numbers pads.	封装编辑器放置焊盘并为其编号。
+The footprint editor sets the anchor.	封装编辑器设置锚点。
+The footprint equals its library file.	封装与其库文件一致。
+The footprint has no pad.	该封装没有焊盘
+The footprint is in the board.	封装已在电路板中。
+The footprint is locked. Move it anyway?	封装已锁定。仍要移动吗？
+The footprint names no 3D model.	该封装未指定 3D 模型。
+The footprint of the board is updated.	电路板上的封装已更新。
+The function of the pin: the name of the library pin or one of its alternates.	引脚的功能：库引脚名称或其替代功能之一。
+The generator is done.	生成器已完成
+The global library table is not available.	全局库表不可用
+The global table holds the libraries of the stock list. OK saves it.	全局库表包含预置列表中的库。确定即可保存。
+The graphics adapter could not be saved to kelvin.json.	无法将图形适配器保存到 kelvin.json。
+The group has no members.	该组没有成员
+The height of the imported items. Type the height that you want and the scale follows.	导入项的高度。输入所需高度，缩放比例会随之调整。
+The history has no step in that direction.	历史记录中没有该方向的步骤。
+The image could not be copied to the clipboard.	无法将图像复制到剪贴板。
+The image is on the clipboard.	图像已复制到剪贴板。
+The import scale.	导入比例
+The increment.	增量
+The interpreter did not report Python 3.	该解释器未报告为 Python 3。
+The item is no longer in the design. Select it again.	该条目已不在设计中。请重新选择它。
+The item number follows the order of the rows.	项号按行的顺序排列。
+The job could not use the board. Open the board and check the job settings.	作业无法使用该电路板。请打开电路板并检查作业设置。
+The job failed. Check its settings and output folder, then run it again.	作业失败。请检查其设置和输出文件夹，然后重新运行。
+The job stopped.	作业已停止
+The jobset thread stopped.	作业集线程已停止。
+The kelvin command is missing beside Kelvin. Reinstall Kelvin so that agents can reach the design.	Kelvin 旁缺少 kelvin 命令。请重新安装 Kelvin，以便智能体能够访问设计。
+The kelvin command was not found beside this app.	在此应用旁未找到 kelvin 命令。
+The kelvin-parts library has unsaved edits. Save it in the symbol editor, then import again.	kelvin-parts 库有未保存的编辑。请在符号编辑器中保存，然后再次导入。
+The key file cannot be read	无法读取密钥文件
+The key is encrypted: enter its password	密钥已加密：请输入其密码
+The label is locked, hidden or already clear.	该标签已锁定、隐藏或已避开焊盘。
+The last check missed the gap. Run DRC again.	上次检查漏掉了该缺口。请再次运行 DRC。
+The layer of the graphics.	图形所在图层
+The layer preset could not be removed from the settings file.	无法从设置文件中移除该图层预设。
+The layer preset could not be written to the settings file.	无法将该图层预设写入设置文件。
+The length radio button or the delay radio button of KiCad. It needs Override custom rules.	KiCad 的长度单选按钮或延迟单选按钮。需要启用覆盖自定义规则。
+The length that the pattern tunes to. It needs Override custom rules.	图案调节到的长度。需要启用覆盖自定义规则。
+The libraries hold no design block. Save a sheet or a selection as one.	库中没有设计块。请将图纸或所选内容保存为设计块。
+The library equals its file.	库与其文件一致
+The library has no such symbol now. Pick another symbol in the tree.	库中现在没有该符号。请在树中选择另一个符号。
+The library has no symbol	库中没有符号
+The library holds no footprint.	库中没有封装
+The library holds no symbol.	库中没有符号
+The library holds the change. Save writes it.	库中保留了该更改。保存会将其写入。
+The library is not pinned.	该库未固定
+The library is pinned already.	该库已固定
+The library tables of the project and the user list none.	项目和用户的库表均未列出任何库。
+The line under the first row.	首行下方的线条
+The loader did not start.	加载器未启动
+The loader stopped before it finished.	加载器尚未完成便已停止。
+The local DRC comparison is unavailable. Run a full check after applying the change.	本地 DRC 比较不可用。应用更改后请运行完整检查。
+The marked reference is no longer on the board.	标记的位号已不在电路板上。
+The marked sheet is no longer open.	标记的图纸已不再打开。
+The model library does not define this model.	该模型库未定义此模型。
+The move setting could not be saved to kelvin.json.	无法将移动设置保存到 kelvin.json。
+The name of a symbol is changed in the symbol editor.	符号的名称在符号编辑器中修改。
+The name that every label of the bus takes.	总线中每个标签采用的名称。
+The navigation history has no earlier sheet.	导航历史中没有更早的图纸。
+The navigation history has no later sheet.	导航历史中没有更靠后的图纸。
+The net has no color.	该网络没有颜色
+The net is still open	该网络仍未连接
+The netlist is made from the schematic: open the schematic first.	网络表由原理图生成：请先打开原理图。
+The netlists that were imported last.	最近导入的网表
+The next tuning patterns take these settings.	接下来的等长调节图案将采用这些设置。
+The number of units is 1 to 64.	单元数量为 1 到 64。
+The open connection is resolved	该未连接已解决
+The open design has edits that no save wrote. The commit takes the files as saved.	打开的文档有尚未保存的编辑。提交将使用已保存的文件。
+The open footprint is a library footprint.	当前打开的封装是库封装。
+The open footprint is in the footprint editor.	当前打开的封装位于封装编辑器中。
+The open symbol has no change.	打开的符号没有更改。
+The open symbol has no parent symbol.	打开符号没有父符号。
+The open symbol has one unit.	当前打开的符号只有一个单元。
+The open symbol is a library symbol.	当前打开的符号是库符号。
+The operating point has no settings.	工作点没有设置
+The pad is no longer on the board.	该焊盘已不在电路板上。
+The padstack changed	焊盘栈已更改
+The page of the provider loads in this panel when you choose Show page. Nothing is sent before.	选择“显示页面”后，提供商的页面将在此面板中加载。在此之前不会发送任何内容。
+The pair keeps these dimensions for the next routes.	该差分对在后续布线中保留这些尺寸。
+The parity test did not run.	一致性测试未运行。
+The password stays in the system credential store. Kelvin never writes it to a file.	密码保存在系统凭据存储中。Kelvin 从不将其写入文件。
+The path of the netlist file.	网表文件的路径
+The pin name offset is not a length.	引脚名称偏移量不是长度值。
+The pixels turn grey when you press OK.	按确定后，像素会变灰。
+The plot and drill files load in the background.	绘图文件和钻孔文件在后台加载。
+The plot image is in the schematic.	绘图图像已在原理图中。
+The plot image is on the clipboard.	绘图图像已复制到剪贴板。
+The plugin cannot start: its environment is not ready or its entry point is missing.	插件无法启动：其环境未就绪或缺少入口点。
+The plugin chooses the output extension.	输出扩展名由插件决定。
+The plugin could not run. Check its settings and try again.	插件无法运行。请检查其设置并重试。
+The plugin folder is gone. Close this panel and refresh the plugin list.	插件文件夹已不存在。请关闭此面板并刷新插件列表。
+The position job is not run here.	此处不运行元件位置作业。
+The previous layers are still visible.	之前的图层仍然可见。
+The previous text variables are back.	已恢复之前的文本变量。
+The previous variables were kept.	保留了之前的变量。
+The project has no BOM presets or formatting presets.	该项目没有 BOM 预设或格式预设。
+The project has no board	项目没有电路板
+The project has no board.	项目没有电路板
+The project has no bus aliases.	该项目没有总线别名。
+The project has no field name templates.	该项目没有字段名模板。
+The project has no schematic.	项目没有原理图
+The project has no text variables.	该项目没有文本变量。
+The project has no unsaved changes.	项目没有未保存的更改。
+The project has none.	该项目中没有
+The project is already in a Git repository.	项目已在 Git 仓库中。
+The project is back to its last saved version.	项目已恢复到上次保存的版本。
+The project is busy	项目正忙
+The project is not open.	项目未打开
+The project is now in a Git repository.	项目现在位于 Git 仓库中。
+The project names no association file.	项目未指定关联文件。
+The project was left, so the running fill was stopped.	已离开项目，因此正在运行的填充已停止。
+The projects folder is inside the installed demos.	项目文件夹位于已安装的演示项目内。
+The projects folder is unavailable.	项目文件夹不可用。
+The proposal no longer applies.	该提案不再适用
+The proposal now shows what it does to the current design. Review it again.	提案目前显示它对当前设计的影响。请重新审阅。
+The quantity counts the symbols of the row.	数量统计该行中的符号数。
+The ray traced picture is not finished yet.	光线追踪图像尚未完成。
+The ray traced picture needs at least 148 by 148 pixels.	光线追踪图像至少需要 148 × 148 像素。
+The record of what was brought over cannot be read	无法读取导入记录
+The reference comes from the symbols. Change it in the inspector or with Annotate.	位号来自符号。可在检查器中或通过“标注”更改。
+The reference of a library symbol stays as it is.	库符号的位号保持不变。
+The release page lists what changed in this version.	发布页面列出了此版本的变更内容。
+The report is on your clipboard.	报告已在剪贴板中。
+The report was not written.	未写入报告
+The rest is in place. Your KiCad folder is unchanged.	其余内容已就绪。你的 KiCad 文件夹未发生更改。
+The result of the run	运行结果
+The revision of the bill of materials in the file	文件中 BOM 的修订版
+The root sheet has no parent sheet.	根图纸没有父图纸。
+The router takes these options at once. They stay for the next routes.	布线器会立即采用这些选项。后续布线会继续沿用。
+The rule area tool has points to delete and an outline to close.	规则区域工具有可删除的点和可闭合的轮廓。
+The rule editor has unsaved changes.	规则编辑器中有未保存的更改。
+The run finished with no changes.	运行结束，未做任何更改。
+The run stopped before ngspice printed anything.	运行在 ngspice 输出任何内容之前就已停止。
+The run was stopped, so nothing changed.	运行已停止，因此未发生任何更改。
+The save dialog could not open. Try saving the report again from Preferences.	无法打开保存对话框。请从偏好设置中再次保存报告。
+The save stopped before it finished.	保存在完成前停止了。
+The scale of a print that is not 1:1 and not fitted to the page	既非 1:1 也未适配页面的打印缩放
+The schematic and board editors place design blocks.	原理图和电路板编辑器可放置设计块。
+The schematic and board editors set the page.	原理图和电路板编辑器可设置页面。
+The schematic and board load in the background.	原理图和电路板会在后台加载。
+The schematic and symbol editors do this.	原理图和符号编辑器可执行此操作。
+The schematic and symbol editors draw this.	原理图和符号编辑器可绘制此项。
+The schematic and the board editors show this panel.	原理图和电路板编辑器可显示此面板。
+The schematic editor assigns footprints.	原理图编辑器可分配封装。
+The schematic editor draws this.	原理图编辑器可绘制此项。
+The schematic editor probes and tunes.	原理图编辑器可探测和调节。
+The schematic equals the symbol.	原理图与该符号一致。
+The schematic has no folder.	原理图没有文件夹。
+The schematic has no symbol	原理图中没有符号
+The schematic has no symbol in this scope.	该原理图在此范围内没有符号。
+The schematic has no symbol to assign a footprint to.	原理图中没有可分配封装的符号。
+The schematic has no symbols that go on the board.	原理图中没有要放到电路板上的符号。
+The schematic theme follows the PCB Editor.	原理图主题跟随 PCB 编辑器。
+The schematic, board and footprint editors draw this.	原理图、电路板和封装编辑器可绘制此项。
+The schematic, symbol, board and footprint editors draw this.	原理图、符号、电路板和封装编辑器可绘制此项。
+The selected folder is not empty. Choose an empty folder.	所选文件夹不为空。请选择空文件夹。
+The selected generator is missing.	所选生成器缺失
+The selected item has no fields.	所选条目没有字段。
+The selected item is not a shape.	所选条目不是形状。
+The selected items have different values.	所选条目的值不同。
+The selection has no unrouted connection.	所选内容没有未布线的连接。
+The settings folder is missing.	设置文件夹不存在。
+The sheet file can only be modified in the Sheet Properties.	图纸文件只能在图纸属性中修改。
+The sheet's schematic has no hierarchical label without a pin. Type a name to make a new pin.	该图纸的原理图中没有尚未添加引脚的层次标签。输入名称以创建新引脚。
+The sheets are on different drives.	这些图纸位于不同的驱动器上。
+The simulation did not run	仿真未运行
+The simulation model could not be opened.	无法打开仿真模型。
+The simulation model is written into the symbol.	仿真模型将写入符号。
+The simulation stopped before it finished.	仿真在完成之前已停止。
+The simulation was stopped.	仿真已停止
+The simulator is still running.	仿真器仍在运行
+The solder mask settings need a check.	阻焊层设置需要检查。
+The symbol and footprint editors have a library tree.	符号和封装编辑器有库树。
+The symbol and footprint editors have this library tree.	符号和封装编辑器有此库树。
+The symbol editor changes the unit.	符号编辑器可更改单元。
+The symbol editor changes this view.	符号编辑器可更改此视图。
+The symbol editor draws this.	符号编辑器可绘制此项。
+The symbol editor imports symbols.	符号编辑器可导入符号。
+The symbol editor updates the fields of a derived symbol.	符号编辑器可更新派生符号的字段。
+The symbol field that holds the distributor	保存分销商的符号字段
+The symbol field that holds the distributor part number	保存分销商料号的符号字段
+The symbol field that holds the manufacturer	保存制造商的符号字段
+The symbol field that holds the manufacturer part number	保存制造商料号的符号字段
+The symbol field that holds your internal part number	保存内部料号的符号字段
+The symbol is saved to the schematic.	符号已保存到原理图。
+The symbols of this row differ here. Type a value to set all of them.	该行的符号在此处有所不同。输入一个值以统一设置。
+The symbols stay usable while the libraries load. Footprints appear here when the list is ready.	库加载期间符号仍可使用。列表就绪后，封装会显示在此处。
+The table has no row. Change the view on the Edit tab.	表格中没有行。请在“编辑”选项卡中更改视图。
+The table holds no pins.	表中没有引脚
+The text before each number.	每个编号前的文本。
+The text is not a KiCad item, so nothing changed.	该文本不是 KiCad 条目，因此未发生任何更改。
+The text is not a length.	该文本不是长度值。
+The text is not a number.	文本不是数字
+The text is not an angle in degrees.	该文本不是以度为单位的角。
+The two versions hold the same items. Choose another version above.	两个版本包含相同的条目。请在上方选择另一个版本。
+The unit of a DXF file.	DXF 文件的单位。
+The unit of a multi-unit symbol that this symbol is on the sheet.	此符号在图纸上时，该多单元符号的单元。
+The unsaved board is exported through a temporary copy next to the board file.	未保存的电路板会通过电路板文件旁的临时副本导出。
+The update installs when Kelvin restarts.	Kelvin 重启后将安装此更新。
+The values are also on the schematic.	这些数值也显示在原理图上。
+The version control thread stopped.	版本控制线程已停止。
+The view has no size yet.	视图尚未确定尺寸。
+The width of the imported items. Type the width that you want and the scale follows.	导入项的宽度。输入所需宽度，缩放比例会随之调整。
+The window has no native handle.	该窗口没有原生句柄。
+The window is too narrow for two editors	窗口太窄，无法并排显示两个编辑器
+The workbook has no analysis tab.	工作簿没有分析标签页。
+The zones are being filled already.	覆铜区已在填充中。
+Then click to place it back.	然后点击将其放回。
+Then sends it to the default printer.	然后将其发送到默认打印机。
+There is no 3D view to capture.	没有可捕获的 3D 视图。
+There is no global field name template.	没有全局字段名称模板。
+Thermal relief gap	缓释热焊盘 (花焊盘) 间隙
+Thermal relief spoke angle	缓释热焊盘 (花焊盘) 引线角度
+Thermal relief spoke width	缓释热焊盘 (花焊盘) 引线宽度
+Thermal reliefs for through-hole pads	通孔焊盘的热焊盘
+Thermal spoke width	散热引线宽度
+These hierarchical labels of the sheet's schematic have no pin yet. Type to filter, or to name a new pin.	该图纸的原理图中这些层次标签尚未添加引脚。输入以筛选，或输入名称以创建新引脚。
+They follow the pointer until you click.	它们会跟随指针，直到你点击。
+They land at the last point of the pointer on the sheet.	它们会落在指针在图纸上的最后一个点。
+This alias has no members.	此别名没有成员
+This analysis offers no signal.	此分析没有可用信号。
+This board has no footprints yet.	此电路板尚无封装。
+This board has no nets.	此电路板没有网络。
+This board is empty.	此电路板为空
+This command takes no arguments.	此命令不接受参数。
+This computer	本机
+This dimension has no arrows to turn.	此尺寸没有可翻转的箭头。
+This editor follows the PCB Editor. Changing the shared theme updates both editors.	此编辑器跟随 PCB 编辑器。更改共享主题会同时更新两个编辑器。
+This editor uses its own theme.	此编辑器使用自己的主题。
+This field is empty.	该字段为空
+This file is missing or is not a private key.	此文件不存在或不是私钥。
+This folder cannot be read.	无法读取此文件夹。
+This folder has no .kicad_pro file. Open a project with Open Project.	此文件夹中没有 .kicad_pro 文件。请使用“打开项目”打开项目。
+This folder holds no 3D model file.	此文件夹中没有 3D 模型文件。
+This folder holds no file that KiCad lists.	此文件夹中没有 KiCad 列出的文件。
+This folder is not there.	此文件夹不存在
+This footprint has no 3D model.	此封装没有 3D 模型。
+This footprint has no fields	此封装没有字段
+This footprint has no pads	此封装没有焊盘
+This format is not plotted here.	此处不绘制此格式。
+This is the default remote	这是默认远程
+This jobset has no job.	此作业集没有作业。
+This jobset has no job. Press Add job to choose one.	此作业集没有作业。请按“添加作业”选择一个。
+This operation replaces the contents of the current board, which will be permanently lost.	此操作将替换当前电路板的内容，原内容将永久丢失。
+This operation replaces the contents of the current schematic, which will be permanently lost.	此操作将替换当前原理图的内容，原内容将永久丢失。
+This page cannot be reset to its defaults.	此页面无法重置为默认值。
+This project	此项目
+This project file contains multiple board and schematic combinations. Choose which one to import.	该项目文件包含多组电路板与原理图组合。请选择要导入的一组。
+This project has no board	此项目没有电路板
+This project has no board.	此项目没有电路板。
+This project has no schematic	此项目没有原理图
+This project has no schematic, so it has no bill of materials.	该项目没有原理图，因此没有 BOM（物料清单）。
+This project has no schematic.	此项目没有原理图。
+This project is not in a Git repository. Adding it creates one in the project folder.	此项目不在 Git 仓库中。添加后会在项目文件夹中创建一个。
+This proposal no longer applies	此提案已不再适用
+This provider does not need a sign-in.	此提供商无需登录。
+This shape has no line width.	此形状没有线宽
+This split needs a schematic and a board	此拆分需要原理图和电路板
+This symbol has no pins	此符号没有引脚
+This tab is saving. Try again when the save ends.	此标签页正在保存。请在保存结束后重试。
+This tab is still opening its project. Try again when it ends.	此标签页仍在打开其项目。请在其结束后重试。
+This table lists no library	此表未列出任何库
+This template has no description.	此模板没有描述
+This tool has no point to delete.	此工具没有可删除的点。
+This unit and body style have no draw items. Step to another unit or body style at the right.	此单元和体样式没有绘制项。请在右侧切换到其他单元或体样式。
+This unit and body style have no pins.	此单元和体样式没有引脚。
+This version does not match your Kelvin version or platform.	此版本与您的 Kelvin 版本或平台不匹配。
+This view has no bottom panel.	此视图没有底部面板。
+This view has no inspector.	此视图没有检查器。
+This view has no sidebar	此视图没有侧边栏
+This view has no sidebar.	此视图没有侧边栏。
+Thorough	彻底
+Through via to layer	通孔至图层
+Tick Show next to a field to see its column.	勾选字段旁的“显示”即可查看该列。
+Tick a field in the list to see its column.	勾选列表中的字段以查看其列。
+Tick at least one target Rule Area.	请至少勾选一个目标规则区域。
+Tick two rows to group them.	勾选两行以将它们分组。
+Tidy silkscreen	整理丝印
+Time (s)	时间（s）
+Time and action	时间和操作
+Time before a history lock expires	历史记录锁过期前的等待时间
+Time between interface updates	界面更新间隔时间
+Time domain (ps)	时域 (ps)
+Time limit	时间限制
+Time step	时间步长
+Time to fuse	熔短时间
+Title block	工程明细表
+To clipboard	到剪贴板
+To file…	到文件...
+To schematic	到原理图
+Toggle split view	切换分屏视图
+Toggle view	切换视图
+Tolerance ±	容差 ±
+Too narrow for two editors. Make the window wider.	窗口太窄，无法容纳两个编辑器。请加宽窗口。
+Toolbar icon size	工具栏图标大小
+Tools	工具
+Top and bottom layers are the same.	顶层和底层相同
+Top angle	顶部角度
+Top backdrill must-cut	顶层背钻必切
+Top backdrill size	顶层背钻尺寸
+Top depth	顶部深度
+Top light	顶部光线
+Top post-machining	顶部后加工
+Top reference	顶层位号
+Top size	顶部尺寸
+Touchpad: two-finger scroll pans	触控板：双指滚动平移
+Tour	导览
+Tour · Board layout	导览 · 电路板布局
+Tour · Local example	导览 · 本地示例
+Tour · Routing review	导览 · 布线审阅
+Trace	走线
+Trace masks	跟踪掩码
+Track & via properties…	走线与过孔属性…
+Track and Via Sizes...	走线与过孔尺寸...
+Track and via sizes	走线和过孔尺寸
+Track gap	走线间隙
+Track mouse-drag mode	鼠标拖动走线行为
+Track propagation	走线传播参数
+Track thickness	铜层厚度
+Track values appear when a track is selected.	选中走线时显示走线值。
+Track width correction	走线宽度修正
+Track width limit	走线宽度限制
+Track-to-track teardrops follow the default values of Board Setup, so they take no specified values.	走线到走线的泪滴遵循电路板设置的默认值，因此不接受指定值。
+Track-to-track teardrops take no specified values.	走线到走线的泪滴不接受指定值。
+Tracks and vias	走线和过孔
+Transfer function	传递函数
+Transform	变换
+Transient	瞬态
+Transmission lines	传输线
+Trapezoid axis	梯形轴线
+Trapezoid delta	梯形 delta
+Triangulate strokes	对笔画进行三角剖分
+Triangulation simplification level	三角剖分简化级别
+Trim or extend open shapes, or add segments, so that the ends of shapes meet.	修剪或延伸开放形状，或添加线段，使形状的端点相接。
+Trust and run	信任并运行
+Trusted	受信任
+Try again	重试
+Try choosing the folder again.	请尝试重新选择文件夹。
+Try opening the files again.	请尝试再次打开这些文件。
+Try reading the connection again or leave the tour.	请尝试重新读取连接，或退出导览。
+Try to load the library again	请尝试再次加载库
+Tuning profile	调整配置
+Turn AI off	关闭 AI
+Turn AI on	开启 AI
+Turn on Git for this project	为此项目开启 Git
+Turn on Git tracking	开启 Git 跟踪
+Turn on teardrops to edit these values.	启用泪滴后才能编辑这些值。
+Turned	翻转
+Turntable saved	转台已保存
+Twists:	扭曲
+Two items in the design share one ID. Run Repair Board, then try again.	设计中有两个条目共用一个 ID。请运行修复电路板，然后重试。
+Two minutes with a full check	2 分钟，包含完整检查
+Type a name, a package such as 0603, or a keyword.	输入名称、0603 之类的封装，或关键词。
+Type a name, a value such as 10k, or a keyword.	输入名称、10k 之类的值，或关键词。
+Type a number of degrees	输入度数
+Type a request to send	输入要发送的请求
+Type drc in Search and run Design Rules Checker. Results appear beside the layout.	在搜索中输入 drc 并运行设计规则检查 (DRC)。结果会显示在布局旁。
+Type the path of a PNG file, then press Enter	输入 PNG 文件的路径，然后按 Enter
+Type to filter the tree. Press Down, then Enter, to open a symbol.	输入以筛选树。按向下键，然后按 Enter 打开符号。
+Type to narrow the list.	输入以缩小列表范围。
+Type to narrow the list. No net leaves the pad unconnected.	输入以缩小列表范围。无网络会使焊盘保持未连接。
+Type to narrow the list. No net makes an isolated copper island.	输入以缩小列表范围。无网络会形成孤立的铜岛。
+U1 pin	U1 引脚
+USART1_TX (alternate) or PA9 (base)	USART1_TX（备用）或 PA9（基本）
+USERNAME	用户
+USLedger (17 x 11 in)	USLedger（17 × 11 英寸）
+USLegal (14 x 8.5 in)	USLegal（14 × 8.5 英寸）
+USLetter (11 x 8.5 in)	USLetter（11 × 8.5 英寸）
+Ultra	极致
+Unarchive	取消归档
+Unarchive Project	取消归档项目
+Unarchive…	取消归档…
+Unavailable	不可用
+Unchanged	未更改
+Uncheck all	全部取消勾选
+Uncheck all update options	取消选中所有更新选项
+Unchecked, graphic items plot as their center lines	未勾选时，图形项按其中心线绘制
+Unconnected Pads	未连接的焊盘
+Unconnected items	未连接项
+Underside	底面
+Undid	已撤销
+Undo	撤销
+Undo brings the preset back.	撤销可恢复预设
+Undo disable	撤销禁用
+Undo run	撤销运行
+Undo run cannot restore files on disk.	撤销运行无法恢复磁盘上的文件。
+Undo run stopped	撤销运行已停止
+Undo selected change	撤销所选更改
+Undo the agent's run	撤销智能体的运行结果
+Undo the route and run DRC before placing the track.	在放置走线之前，先撤销布线并运行 DRC。
+Undo zoom	撤销缩放
+Undone:	已撤销：
+Unfold from bus	从总线上展开
+Unit delay	单位时延
+Unit display names (optional)	单元显示名称 (可选)
+Unit letter only for pin	仅引脚的单元字母
+Units and body styles	单元和图形样式
+Units and styles	单元与体样式
+Units format	单位格式
+Units, grid, mouse and display options.	单位、栅格、鼠标与显示选项。
+Unlinked	未链接
+Unlocked. Press to lock.	已解锁。按下以锁定。
+Unmatched	未匹配
+Unnamed	未命名
+Unnamed group	未命名组
+Unnamed zone	未命名覆铜区
+Unrouted nets	未布线的网络
+Unsaved	未保存
+Unsaved changes	未保存的更改
+Unsaved changes are not in the BOM: save first.	未保存的更改不在 BOM 中：请先保存。
+Unsaved changes are not in the file the plugin reads. Save the board, then run the plugin again.	未保存的更改不在插件读取的文件中。请保存电路板，然后再次运行插件。
+Unsaved changes are not in the file: save first.	未保存的更改不在文件中：请先保存。
+Unsaved changes are not in the files: save first.	未保存的更改不会包含在文件中：请先保存。
+Unsaved changes are not in the netlist: save first.	未保存的更改不会包含在网络表中：请先保存。
+Unsaved changes are not in the plot: save first.	未保存的更改不在绘图中：请先保存。
+Unsaved edit. Enter to continue, Escape to discard.	编辑未保存。按 Enter 继续，按 Escape 放弃。
+Unsaved edits are not compared. Close the comparison, save, then compare again.	未保存的编辑不参与比较。请关闭比较并保存，然后重新比较。
+Untracked	未跟踪
+Up one folder	上一级文件夹
+Up ↕ down	上 ↕ 下
+Update Footprint from Library…	从库中更新封装...
+Update PCB from Schematic adds the parts of your schematic.	“从原理图更新 PCB”会添加原理图中的元件。
+Update available	有可用更新
+Update board…	更新电路板…
+Update connectivity incrementally	增量更新连接关系
+Update fields	更新字段
+Update from board	从电路板更新
+Update from current sheet	从当前图纸更新
+Update from library	从库更新
+Update from schematic…	从原理图更新…
+Update from selection	从所选内容更新
+Update grid	更新栅格
+Update interval	更新间隔
+Update interval in minutes	更新间隔（分钟）
+Update on board	更新到电路板
+Update replaces the matching footprints by their library footprints.	“更新”会用其库封装替换匹配的封装。
+Update reports here.	更新会在此处报告。
+Update symbols matching library identifier	更新使用此库标识的符号
+Update symbols matching reference designator	更新与给定位号相同的符号
+Update symbols matching value	更新值与给定值相同的符号
+Update the board first	请先更新电路板
+Updating the 3D view	正在更新 3D 视图
+Updating the preview…	正在更新预览…
+Use	使用
+Use .png, .jpg or .jpeg.	请使用 .png、.jpg 或 .jpeg。
+Use AI agents	使用 AI 智能体
+Use AI in Kelvin?	在 Kelvin 中使用 AI？
+Use Kelvin layer colors	使用 Kelvin 图层颜色
+Use a .png, .jpg or .jpeg filename.	请使用 .png、.jpg 或 .jpeg 文件名。
+Use a Kelvin build that includes pcbnew, or set KELVIN_PCBNEW_PATH to the folder containing the pcbnew package and restart Kelvin.	请使用包含 pcbnew 的 Kelvin 版本，或将 KELVIN_PCBNEW_PATH 设置为包含 pcbnew 包的文件夹并重启 Kelvin。
+Use a different color theme for printing	使用指定配色主题进行打印
+Use a path relative to the project folder?	是否使用相对于项目文件夹的路径？
+Use a white background for plots	绘图使用白色背景
+Use absolute path	使用绝对路径
+Use another folder…	使用其他文件夹…
+Use color	使用颜色
+Use custom values	使用自定义值...
+Use dark appearance	使用深色外观
+Use fab rules	使用制造商规则
+Use first free number after	使用该数字之后的可用编号
+Use footprint default	使用封装默认值
+Use global settings	使用全局设置
+Use it	使用它
+Use it for new parts?	用于新元件？
+Use legacy colors for through vias	通孔过孔使用旧版颜色
+Use light appearance	使用浅色外观
+Use only for broken Gerber viewers	仅在 Gerber 查看器有问题时使用
+Use relative path	使用相对路径
+Use relative paths to model files in the VRML file	在 VRML 文件中使用模型文件的相对路径
+Use selection	使用所选内容
+Use starting track width	使用起始走线宽度
+Use the 3Dconnexion driver	使用 3Dconnexion 驱动
+Use the arrows to change the plotting order.	使用箭头更改绘图顺序。
+Use the author from Git's configuration	使用 Git 配置中的作者
+Use the drill and place file origin as the origin of the plotted files	将钻孔和贴装文件原点用作所绘制文件的原点
+Use the layer choice that was stored	使用已存储的图层选择
+Use the schematic directive or enter a command, such as .tran 1u 10m	使用原理图指令或输入命令，例如 .tran 1u 10m
+Use theme	使用主题
+Use these settings	使用这些设置
+Use this choice	使用此选项
+Use this model	使用此模型
+Use this path	使用此路径
+Use this text	使用此文本
+Use vias	使用过孔
+Used today	今天使用过
+Used when the DXF file has no unit set.	当 DXF 文件未设置单位时使用
+Used when the items of the DXF file have no line thickness set.	当 DXF 文件中的项未设置线宽时使用。
+Used with the default template	与默认模板配合使用
+Used yesterday	昨天使用过
+User	用户
+User data folder	用户数据文件夹
+User fields	用户字段
+User layers	用户层
+User name	用户名
+User name for login to some special library server.	登录某些特殊库服务器所用的用户名。
+User signals	用户信号
+User-defined signal	用户定义信号
+User. Double click a layer's swatch to change its color.	用户。双击图层的色块可更改其颜色。
+Using Git	正在使用 Git
+V align	垂直对齐
+VBIC · Vertical bipolar intercompany model	VBIC · 纵向双极型公司间模型
+VRML includes the board, unsaved edits and 3D models.	VRML 包含电路板、未保存的编辑和 3D 模型。
+Value -1, 0 or 1 disables this option.	值为 -1、0 或 1 时禁用此选项。
+Value from row 0, column 1	第 0 行第 1 列的值
+Value layer	值图层
+Value matches	值匹配
+Variable name	变量名
+Variables that the system defines take precedence over this table.	系统定义的变量优先于此表。
+Variant	变体
+Version control	版本控制
+Vertical alignment: top, centre or bottom	垂直对齐：上、居中或下
+Vertical count	垂直(Y)方向数量
+Vertical offset	垂直偏移
+Vertical pitch	垂直间距
+Vertical spacing	垂直间距
+Via annular rings	过孔孔环
+Via delay overrides	过孔时延重写
+Via drill	过孔钻孔
+Via gap	过孔间隙
+Via hole	过孔内孔
+Via layer from	过孔层起始
+Via layer to	过孔层终止
+Via propagation	过孔传播
+Via protection features	过孔保护特性
+Via size	过孔外径
+Via type	过孔类型
+Via values appear when a via is selected.	选中过孔时显示过孔值。
+View	视图
+View presets	预设视图
+Viewport name	视角名称
+Views	视图
+Violations	违规
+Violations of this test show after the next run.	此测试的违规将在下次运行后显示。
+Violet	紫色
+Virtual	虚拟
+Visible (fields only)	可见（仅字段）
+Voltage (V)	电压（V）
+Vout max	Vout 最大值
+Vout min	Vout 最小值
+Vout typ	Vout 典型值
+Vout:	Vout：
+Vref max	Vref 最大值
+Vref min	Vref 最小值
+Vref typ	Vref 典型值
+Vref:	Vref：
+Wait for LCSC, or press Esc to cancel.	等待 LCSC，或按 Esc 取消。
+Wait for the agent to finish its run.	请等待智能体完成运行。
+Wait for the current operation to finish, then open the project again.	请等待当前操作完成，然后再次打开项目。
+Waiting for your review	等待你的审阅
+Warning: this file has no D-Code definition. Therefore the size of some items is undefined	警告：此文件没有 D 码定义。因此部分项的尺寸未定义
+Waveform	波形
+We found your KiCad, but cannot read it.	找到了你的 KiCad，但无法读取它。
+We found your KiCad.	找到了你的 KiCad。
+Welcome	欢迎
+What changed is listed on the release page.	变更内容列在发布页面上。
+What changed, and why	更改了什么，为什么
+What counts	统计范围
+What should change here?	此处应如何更改？
+What the offset counts from: the grid origin, the local coordinates origin (Space on the board), an item or a point.	偏移的基准：栅格原点、本地坐标原点（电路板上的 Space）、项或点。
+What the router found	布线器发现的内容
+What went wrong, in a few words	简要说明出了什么问题
+What went wrong?	出了什么问题？
+What you did, what you expected, what happened	你做了什么、预期是什么、实际发生了什么
+What's new	新功能
+What’s new	新功能
+When adding footprints to board	在电路板上添加封装时
+When off, Kelvin compares the board with the schematic only when you ask.	关闭时，Kelvin 仅在您要求时才将电路板与原理图进行对比。
+When the check runs	检查运行时机
+Where	位置
+Where a model does not load, look in the installed KiCad libraries, then build a synthesized part. The Studio look always does this.	当模型无法加载时，在已安装的 KiCad 库中查找，然后构建合成零件。Studio 外观始终采用此方式。
+Where the graphics go.	图形的放置位置
+Where this applies:	适用范围：
+Which library table gets the library?	将库放入哪个库表？
+Which parts have no part number?	哪些元件没有物料编号？
+While Drawing	绘制时
+While Drawing Shapes	绘制形状时
+While Drawing Wires	绘制导线时
+While Placing	放置时
+While Routing	布线时
+While a Tool Runs	工具运行时
+Whole board	整个电路板
+Whole word	全字匹配
+Width and height scale differently from the 3D view.	宽度和高度与 3D 视图的缩放比例不同。
+Width tolerance ±	宽度容差 ±
+Widths	线宽
+Wildcards	使用通配符
+Wire Pins · click to place the wire ends · Esc removes the wires	导线引脚 · 点击放置导线端点 · Esc 移除导线
+Wire end would detach	导线端点将脱离
+Wire for voltage · Pin for current	导线测电压 · 引脚测电流
+Wires and labels only, no parts on this sheet.	仅导线和标签，此图纸上没有元件。
+Wires and wire labels	导线和导线标签
+With the pointer, the items follow it until you click. At a position, they land at once with the origin of the file at that position.	使用指针时，项会跟随指针直到单击。在指定位置放置时，它们会立即落下，文件原点位于该位置。
+Without a choice the graphics go on the layer that is active in the board editor.	未选择时，图形会放置在电路板编辑器的当前活动图层上。
+Wizard	向导
+Work like Kelvin	按 Kelvin 方式操作
+Work like KiCad	按 KiCad 方式操作
+Work like KiCad / Work like Kelvin	按 KiCad 方式操作 / 按 Kelvin 方式操作
+Workbook files	工作簿文件
+Working	处理中
+Working copy	工作副本
+Working on the project	正在处理项目
+Worksheet	图纸
+Would join another net	将接入另一网络
+Wrap	循环
+Wraps each field.	为每个字段加引号。
+Write it myself	我自己编写
+Write one PDF page for each checked layer	为每个勾选的图层写入一页 PDF
+Write one line first	请先写一行
+Write the text below to the output file.	将以下文本写入输出文件。
+Writes a report of all footprints of the board: the position, size and pads of each one.	写入电路板所有封装的报告：每个封装的位置、大小和焊盘。
+Writes a zip archive that holds the XML file	写入包含该 XML 文件的 zip 压缩包
+Writes every sheet of the schematic as the pages of one PDF file that you print.	将原理图的每张图纸写为一份要打印的 PDF 文件的各页。
+Writes the bill of materials as a delimited text file, one line for each group of symbols.	将物料清单写为分隔文本文件，每组符号一行。
+Writes the board as a GenCAD file for a tester or an assembly program that reads GenCAD.	将电路板写为 GenCAD 文件，供读取 GenCAD 的测试仪或装配程序使用。
+Writes the board as an ODB++ data package for a fab that takes ODB++.	将电路板写入 ODB++ 数据包，供接受 ODB++ 的制板厂使用。
+Writes the board as one IPC-2581 file for a fab that takes a single data package.	将电路板写入单个 IPC-2581 文件，供接受单一数据包的制板厂使用。
+Writes the changed documents to the project files.	将更改的文档写入项目文件。
+Writes the drill files that your fab needs: the holes of the board, and a map of them to check.	写入制板所需的钻孔文件：电路板上的孔，以及用于检查的孔位映射。
+Writes the layers that you tick as the files that your fab or your printer takes.	将你勾选的图层写为制板厂或打印机可用的文件。
+Writes the layers that you tick as the pages of one PDF file that you print.	将你勾选的图层写为一份要打印的 PDF 文件的各页。
+Writes the netlist of the board in the IPC-D-356 format, for the bare board test of your fab.	以 IPC-D-356 格式写入电路板网表，用于制板厂的光板测试。
+Writes the position of each footprint, as the pick and place machine of your assembler takes it.	写入每个封装的位置，格式与装配厂贴片机所读取的一致。
+Wrote 1 file	已写入 1 个文件
+Wrote 3 drill files.	已写入 3 个钻孔文件。
+X axis increases left	X 轴向左递增
+X offset	X 偏移
+X position	X 坐标
+X position of the user defined origin, in nanometres.	用户自定义原点的 X 位置，单位为纳米。
+X resolution	X 分辨率
+X scale factor	X 比例因子
+Y axis increases up	Y 轴向上递增
+Y offset	Y 偏移
+Y position	Y 坐标
+Y position of the user defined origin, in nanometres.	用户自定义原点的 Y 位置，单位为纳米。
+Y resolution	Y 分辨率
+Y scale factor	Y 比例因子
+Yesterday	昨天
+You	你
+You allowed existing tracks to move. Keep or discard the whole run.	你允许了现有走线移动。请保留或放弃整个运行结果。
+You can undo this edit.	你可以撤销此编辑。
+You changed the design during this run. Undo run stops at your change.	你在本次运行期间更改了设计。撤销运行会在你的更改处停止。
+You have entered invalid value. Press ESC to cancel editing.	您输入了无效值。按 ESC 取消编辑。
+You use KiCad's keys. These are the ones Kelvin had to change.	你使用的是 KiCad 的键位。这些是 Kelvin 必须更改的键位。
+Your description	你的描述
+Your design and its undo history were kept.	已保留你的设计及其撤销历史。
+Your design from before the plugin's revert is back.	已恢复插件还原之前的设计。
+Your earlier draft is back.	之前的草稿已恢复。
+Your key	你的键位
+Your last boards from KiCad. Pick one.	你在 KiCad 中最近使用的电路板。请选择一个。
+You’re looking at the original copper. Click the eye again to bring back the proposal.	你正在查看原始铜皮。再次点击眼睛图标以恢复提案。
+ZIP file	Zip 文件
+ZIP files	Zip 文件
+Zero continues from the front. Else use a number greater than the highest on the front.	零表示从正面继续。否则使用大于正面最大编号的数字。
+Zero format	数字「零」的格式
+Zeros format	零格式
+Zeven:	Zeven (偶模阻抗)
+Zodd:	Zodd (奇模阻抗)
+Zone Manager closed	覆铜区管理器已关闭
+Zone Name	填充区名称
+Zone Properties	覆铜区属性
+Zone drawn without a net	绘制了没有网络的覆铜区
+Zone fractures	覆铜区碎片
+Zone knockout	填充区挖空
+Zone knockout appears for a custom pad shape.	覆铜区挖空会针对自定义焊盘形状显示。
+Zone mesh	覆铜区网格
+Zone name	填充区名称
+Zone outlines	覆铜区轮廓
+Zone properties…	覆铜区属性…
+Zones filled before routing	布线前已填充覆铜区
+Zoom	缩放
+Zoom in along the horizontal axis of the plot	沿绘图水平轴放大
+Zoom in along the vertical axis of the plot	沿绘图垂直轴放大
+Zoom out along the horizontal axis of the plot	沿绘图水平轴缩小
+Zoom out along the vertical axis of the plot	沿绘图垂直轴缩小
+Zoom speed	缩放速度
+Zoom to Page	缩放到页面
+Zoom to issue	缩放至问题
+Zoom to the issue. Shift+Enter in the list does the same.	缩放至问题。在列表中按 Shift+Enter 效果相同。
+Zoom, choose level	缩放，选择级别
+a plugin	一个插件
+a running tool reads it to follow the active layer, and Kelvin tools read the layer at each use	运行中的工具会读取它以跟随活动图层，而 Kelvin 工具在每次使用时读取图层
+a running tool reads it to redraw its preview, and Kelvin redraws at each pointer move	运行中的工具会读取它以重绘预览，而 Kelvin 在每次指针移动时重绘
+a running tool reads it to redraw its prompts, and Kelvin takes the units at each redraw	运行中的工具会读取它以重绘提示，而 Kelvin 在每次重绘时获取单位
+a running tool reads it to reload settings, and Kelvin reads them at each use	运行中的工具会读取它以重新加载设置，而 Kelvin 在每次使用时读取设置
+a script	脚本
+ask the user what to change, or propose something else	询问用户要更改什么，或提出其他建议
+change the board	更改电路板
+change the project settings	更改项目设置
+change the schematic	更改原理图
+click a pin to place a no-connect flag	点击引脚以放置未连接标记
+click a point on the arc	点击圆弧上的一个点
+click a point on the circle	点击圆上的一个点
+click for another · Esc to finish	点击以继续添加 · 按 Esc 完成
+click on the edge of a sheet	点击图纸边缘
+click the center	单击中心
+click the center of the circle	单击圆心
+click the end	点击端点
+click the end of an arm	点击臂的端点
+click the end of the line · a form takes the text	点击线的端点 · 由表单接收文本
+click the end · / flips	点击端点 · 按 / 翻转
+click the first control point	点击第一个控制点
+click the first corner	单击第一个角
+click the first corner of the text box	点击文本框的第一个角
+click the first point	单击第一个点
+click the first point to measure	单击第一个点以测量
+click the next corner · double-click closes	点击下一个拐角 · 双击闭合
+click the next point of the arc	点击圆弧的下一个点
+click the next point · Esc ends	点击下一个点 · Esc 结束
+click the opposite corner	点击对角
+click the second control point	点击第二个控制点
+click the second control point · double-click ends	点击第二个控制点 · 双击结束
+click the second point to measure	点击第二个点进行测量
+click the start	单击起点
+click the start of the curve	点击曲线的起点
+click the tip of the arrow	单击箭头尖端
+click the two control points, then the end	依次点击两个控制点，然后点击终点
+click to place a junction	点击放置连接点
+click to place a point	单击放置点
+click to place a via	单击放置过孔
+click to place the dimension line	点击放置尺寸线
+click where it starts	点击起点位置
+click where the barcode goes	单击条形码的放置位置
+click where the center of the image goes	单击图像中心的放置位置
+click where the graphics go	单击图形的放置位置
+click where the label goes	点击标签放置位置
+click where the symbol anchor goes	点击符号锚点的放置位置
+click where the table goes	单击表格的放置位置
+click where the text goes	单击文本的放置位置
+double quote	双引号
+format preset	格式预设
+gh did not answer when Kelvin asked which account is signed in, and it is still running	Kelvin 询问当前登录的账户时 gh 未响应，且它仍在运行
+gh stopped before it named an account. You can still open GitHub in your browser.	gh 在指定账户前停止。你仍可在浏览器中打开 GitHub。
+it rebuilds the hatch of the view cache, and Kelvin draws the hatch from the items	它会重建视图缓存的填充图案，而 Kelvin 根据图元绘制填充图案
+just now	刚刚
+keep-out hatch	禁布区斜线
+keeps its own entry	保留自己的条目
+kelvin: gh closed its input before the report was written	kelvin：报告写入前 gh 已关闭其输入
+kelvin: gh finished after Kelvin stopped waiting for it	kelvin：Kelvin 停止等待后 gh 才结束
+kelvin: gh output arrived after Kelvin stopped waiting for it	kelvin：Kelvin 停止等待后才收到 gh 的输出
+kept, below the fab's limit	已保留，低于制造商限值
+needs none of this.	无需这些
+ngspice could not match a device in the netlist to a model.	ngspice 无法将网表中的器件与模型匹配。
+ngspice found no .model line with this name in the netlist or its libraries.	ngspice 在网表及其库中找不到使用此名称的 .model 行。
+ngspice found no .subckt with this name in the netlist or its libraries.	ngspice 在网表及其库中找不到使用此名称的 .subckt。
+ngspice measures every voltage against node 0, and no part of the netlist is connected to it.	所有电压均以节点 0 为参考进行测量，而网表中没有任何部分连接到该节点。
+ngspice was not found	未找到 ngspice
+no route found	未找到布线路径
+not found in any library	未在任何库中找到
+one Excellon drill file (.drl)	单个 Excellon 钻孔文件（.drl）
+other parts of the project	项目的其他部分
+poly takes a width, filled or outline, and at least three points	poly 需要宽度、填充或轮廓，以及至少三个点
+re-read the design with summary or check and retry	使用 summary 或 check 重新读取设计并重试
+read files on this computer	读取此计算机上的文件
+read the board	读取电路板
+read the schematic	读取原理图
+single quote	单引号
+spnav_open failed: spacenavd does not run	spnav_open 失败：spacenavd 未运行
+start other programs	启动其他程序
+start the MCP server without the lower --level or KELVIN_LEVEL	启动 MCP 服务器时去掉较低的 --level 或 KELVIN_LEVEL
+tan δ:	tan δ：
+the app has no project open	应用未打开项目
+the app's Session access	应用的会话访问权限
+the file or its folder is read-only, or another program holds the file	文件或其文件夹为只读，或有其他程序正在占用该文件
+the handler needs a commit and a generator, and RunAction passes none	处理程序需要提交和生成器，而 RunAction 不会传递任何内容
+the handler needs the receiver of the picked item, and RunAction passes none	处理程序需要所选项的接收者，而 RunAction 不会传递任何内容
+the handler needs the receiver of the picked point, and RunAction passes none	处理程序需要所拾取点的接收者，而 RunAction 不会传递任何内容
+the handler reads the dropped file name, and RunAction passes none	处理程序读取拖放的文件名，而 RunAction 不会传递任何内容
+the handler reads the item to highlight, and RunAction passes none	处理程序读取要高亮的项，而 RunAction 不会传递任何内容
+the handler reads the items of the schematic editor, and RunAction passes none	处理程序读取原理图编辑器的项，而 RunAction 不会传递任何内容
+the handler reads the menu to update, and RunAction passes none	处理程序读取要更新的菜单，而 RunAction 不会传递任何内容
+the handler reads the move offset, and RunAction passes none	处理程序读取移动偏移量，而 RunAction 不会传递任何内容
+the handler reads the sheet path, and RunAction passes none	处理程序读取图纸路径，而 RunAction 不会传递任何内容
+the item	该条目
+the last command	上一条命令
+the other tab's change	另一标签页的更改
+the picked item goes to the open Group Properties dialog, and the action runs without one	所选项会发送到打开的组属性对话框，但操作运行时没有该对话框
+the project has no .kelvin/agent-level file	项目没有 .kelvin/agent-level 文件
+the project's .kelvin/agent-level	项目的 .kelvin/agent-level
+the router takes the sizes while it routes, and Kelvin reads them at each segment	布线器在布线时获取尺寸，而 Kelvin 在每段走线上读取尺寸
+the user opened another project, so the proposal was dropped	用户打开了另一个项目，因此提案已被丢弃
+use the network	使用网络
+write files in the project folder	在项目文件夹中写入文件
+x, y or REF:PIN	x, y 或 REF:PIN
+you stopped waiting. gh is still running and may still file the issue	你已停止等待。gh 仍在运行，可能仍会提交该问题。
+μr (conductor):	μr（导体）：
+μr (substrate):	μr（基板）：
+— mixed —	— 混合 —
+↑ Up one folder	↑ 上一级文件夹
+↓ to edit first row	按 ↓ 编辑第一行
+✓ Copied	✓ 已复制

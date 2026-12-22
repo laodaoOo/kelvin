@@ -25,7 +25,7 @@ impl El {
     }
     /// [`El::help`] in place.
     pub fn set_help(&mut self, text: impl Into<String>) -> &mut Self {
-        let text = text.into();
+        let text = crate::text_i18n::applied(text.into());
         if !text.is_empty() || !self.cold.is_empty() {
             let cold = self.cold_mut();
             cold.help = (!text.is_empty()).then_some(text);
@@ -48,7 +48,7 @@ impl El {
     /// The element tree and assistive technology read the rows a line apart. Without `help`
     /// first, it sets the first row.
     pub fn help_row(mut self, text: impl Into<String>) -> Self {
-        let text = text.into();
+        let text = crate::text_i18n::applied(text.into());
         match self.cold.get_mut_if_some().and_then(|c| c.help.as_mut()) {
             Some(h) => {
                 h.push(HELP_ROW);

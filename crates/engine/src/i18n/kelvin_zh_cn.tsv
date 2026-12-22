@@ -1,6 +1,12 @@
+ Filter actions	筛选操作
+ Filter nets	筛选网络
+ Replace with	替换为
+ Search settings	搜索设置
 ! checks	! 检查
 " (double quote)	"（双引号）
 "Grouped By Value"	"按值分组"
+#rrggbb or #rrggbbaa, or the word default for the default color.	#rrggbb 或 #rrggbbaa，或单词 default 表示默认颜色。
+${KIPRJMOD} is the project folder.	${KIPRJMOD} 是项目文件夹。
 %B: base filename of the output BOM file (without file extension)	%B：输出 BOM 文件的基本文件名（不含文件扩展名）
 %I is the input XML file. %O is the output path without its extension.	%I 是输入的 XML 文件。%O 是不含扩展名的输出路径。
 %I: absolute path and filename of the intermediate netlist file, which is the input to the BOM generator	%I：中间网表文件的绝对路径和文件名，该文件是 BOM 生成器的输入
@@ -150,6 +156,7 @@ A symbol has no simulation model	符号没有仿真模型
 A symbol in the netlist has no model, so ngspice cannot build the circuit.	网表中的某个符号没有模型，因此 ngspice 无法构建电路。
 A symbol of the same library to derive from. Type to narrow the list. No parent: a new symbol.	要从同一库中继承的符号。输入以缩小列表范围。无父项：新符号。
 A symbol points at a model library that is not on disk.	某个符号指向的模型库不在磁盘上。
+A tab is typed as \t.	Tab 输入为 \t。
 A track leaves a pad along one of the pad's axes and runs a track width past its edge before it bends. The same holds for the pad it ends on. An exit that would collide is not taken.	走线沿焊盘的一条轴线离开焊盘，并在弯曲前延伸一个走线宽度越过焊盘边缘。其终点焊盘也遵循同样规则。会发生碰撞的出口不会被采用。
 A user-defined signal is plotted with the other signals.	用户定义的信号会与其他信号一起绘制。
 A value of a model is not a number: the preview waits for it.	模型的某个值不是数字：预览正在等待有效值。
@@ -1081,6 +1088,8 @@ Draft again	重新起草
 Drag a box around the routes to keep.	拖动框选要保留的走线。
 Drag a corner	拖动角点
 Drag or Option-scroll to orbit. Pan with two fingers. Pinch to zoom. Double-tap with two fingers to fit.	拖动或按住 Option 滚动以环绕观察。双指平移。双指捏合缩放。双指双击以适合视图。
+Drag or use the arrow keys to resize; double-click or press Enter to reset	拖动或用方向键调整大小；双击或按 Enter 重置
+Drag or use the arrow keys to resize; double-click or press Enter to share evenly	拖动或用方向键调整大小；双击或按 Enter 平均分配
 Drag pins along with edges of rectangle	拖动引脚时同时拖动矩形边缘
 Drag through the history	拖动以浏览历史记录
 Drag to orbit. Pinch to zoom.	拖动以环绕观察。双指捏合缩放。
@@ -1231,6 +1240,7 @@ Enter the address published by your provider.	输入提供商发布的地址。
 Enter the destination path instead.	请改为输入目标路径。
 Enter the fully qualified repository url.	请输入完整的仓库 URL。
 Enter the key password	输入密钥密码
+Enter the layer name, X and Y in the unit shown. For example, F.Cu 0.5 0.25; B.Cu 0 1. Other layers have no offset.	按当前单位输入图层名称以及 X 和 Y，例如 F.Cu 0.5 0.25；B.Cu 0 1。其他图层没有偏移。
 Enter the output file.	输入输出文件
 Enter the user name that the password belongs to	输入密码所属的用户名
 Enter ticks a line	按 Enter 勾选一行
@@ -1325,9 +1335,11 @@ File explorer	文件资源管理器
 File filter	文件筛选器
 File history size	历史文件个数
 File manager	文件管理器
+File name, for example ${KIPRJMOD}/my.equ	文件名，例如 ${KIPRJMOD}/my.equ
 File operation declined	文件操作已拒绝
 File units	文件单位
 Files	文件
+Files are read in this order. ${KIPRJMOD} is the project folder.	按此顺序读取文件。${KIPRJMOD} 是项目文件夹。
 Files of the last commit and changes	上次提交的文件和更改
 Fill all zones	填充所有填充区
 Fill in missing models	填充缺失模型
@@ -1383,6 +1395,7 @@ Finish the edit in the open dialog before starting the tour.	开始导览前，�
 Finish the field you are editing before starting the tour.	开始导览前，请先完成正在编辑的字段。
 Finish the tool in use before starting the tour.	开始导览前，请先结束正在使用的工具。
 Finished.	已完成
+Finished. The board is loaded again; the file before the run is kept as .before-plugin.	已完成。电路板已重新加载；运行前的文件已保留为 .before-plugin。
 First candidate	第一个候选项
 First item angle	首个项目角度
 First pad number	第一个焊盘编号
@@ -1799,6 +1812,7 @@ Kelvin quits when the simulation is done	仿真完成后 Kelvin 将退出
 Kelvin reads settings up to KiCad 10.0. It starts with its own.	Kelvin 可读取的最高 KiCad 版本为 10.0。它将使用自己的设置启动。
 Kelvin saves again as soon as the running save ends.	当前保存结束后，Kelvin 会立即再次保存。
 Kelvin saves as soon as its backup of the project as it was is ready.	Kelvin 会先备份项目原状，备份就绪后立即保存。
+Kelvin sends no usage data. It checks GitHub once a day for a new version; turn that off in Preferences.	Kelvin 不发送任何使用数据。它每天检查一次 GitHub 以获取新版本；可在偏好设置中关闭。
 Kelvin sends no usage data. This page and the report stay on this computer.	Kelvin 不发送任何使用数据。此页面和报告仅保存在本机。
 Kelvin setup report	Kelvin 设置报告
 Kelvin shows no Git status and runs no remote checks. No repository is changed.	Kelvin 不显示 Git 状态，也不运行远程检查。不会更改任何仓库。
@@ -2109,6 +2123,7 @@ Move the copy beside the board to restore these marks next time.	将副本移到
 Move the selection to:	将所选内容移动到：
 Move tuning pattern · click to place · Esc cancels	移动等长调节图形 · 点击放置 · Esc 取消
 Move · wires follow	移动 · 导线跟随
+Moved by script	由脚本移动
 Moved label	已移动标签
 Moves the text of each footprint to its center.	将每个封装的文本移动到其中心。
 Moves the tracks. Type to narrow the list.	移动走线。输入以缩小列表范围。
@@ -2864,6 +2879,7 @@ Protect existing copper	保护现有铜
 Protection features	阻焊覆盖
 Provider	提供商
 Provider address	提供商地址
+Provider address, for example https://parts.example.com	提供方地址，例如 https://parts.example.com
 Pulled.	已拉取
 Pulling	正在拉取
 Purchasing	采购
@@ -3119,6 +3135,7 @@ Rotation speed	旋转速度
 Rough	表面粗糙度
 Roughness:	粗糙度
 Round locations to	四舍五入到
+Rounds corners	圆角拐角
 Route	布线
 Route (Enter)	布线（Enter）
 Route R1.2 to D1.2 on F.Cu.	在 F.Cu 上布线 R1.2 至 D1.2。
@@ -3421,6 +3438,7 @@ Set minimum size	设为最小尺寸
 Set or change the default remote address and sign-in	设置或更改默认远程地址和登录信息
 Set remote	设置远程
 Set the environment variable KICAD_EDIT_ADVANCED_CFG to 1 to turn this command on.	将环境变量 KICAD_EDIT_ADVANCED_CFG 设为 1 以启用此命令。
+Set the issue date to today (<<<)	将发布日期设为今天 (<<<)
 Set the language	设置语言
 Set the net class color	设置网络类颜色
 Set the net color	设置网络颜色
@@ -4529,6 +4547,7 @@ Width and height scale differently from the 3D view.	宽度和高度与 3D 视�
 Width tolerance ±	宽度容差 ±
 Widths	线宽
 Wildcards	使用通配符
+Wildcards * and ?; not case sensitive.	通配符 * 和 ?；不区分大小写。
 Wire Pins · click to place the wire ends · Esc removes the wires	导线引脚 · 点击放置导线端点 · Esc 移除导线
 Wire end would detach	导线端点将脱离
 Wire for voltage · Pin for current	导线测电压 · 引脚测电流
@@ -4710,6 +4729,7 @@ gh listed more than one account	gh 列出了多个账户
 gh stopped before it named an account. You can still open GitHub in your browser.	gh 在指定账户前停止。你仍可在浏览器中打开 GitHub。
 gh stopped before it said whether the issue was filed	gh 在说明议题是否已提交前停止
 gh stopped without a result	gh 已停止，但没有结果
+https://, ssh:// or a folder path	https://、ssh:// 或文件夹路径
 ignored tests	已忽略的测试
 in the Output panel	在输出面板中
 is open here	已在此处打开

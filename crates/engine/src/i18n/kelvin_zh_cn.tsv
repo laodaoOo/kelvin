@@ -3,6 +3,7 @@
 "Grouped By Value"	"按值分组"
 %B: base filename of the output BOM file (without file extension)	%B：输出 BOM 文件的基本文件名（不含文件扩展名）
 %I is the input XML file. %O is the output path without its extension.	%I 是输入的 XML 文件。%O 是不含扩展名的输出路径。
+%I: absolute path and filename of the intermediate netlist file, which is the input to the BOM generator	%I：中间网表文件的绝对路径和文件名，该文件是 BOM 生成器的输入
 %O: absolute path and filename of the output BOM file (without file extension)	%O：输出 BOM 文件的绝对路径和文件名（不含文件扩展名）
 %P: absolute path of the project directory, without trailing slash	%P：项目目录的绝对路径，末尾不带斜杠
 ' (single quote)	'（单引号）
@@ -149,6 +150,7 @@ A symbol has no simulation model	符号没有仿真模型
 A symbol in the netlist has no model, so ngspice cannot build the circuit.	网表中的某个符号没有模型，因此 ngspice 无法构建电路。
 A symbol of the same library to derive from. Type to narrow the list. No parent: a new symbol.	要从同一库中继承的符号。输入以缩小列表范围。无父项：新符号。
 A symbol points at a model library that is not on disk.	某个符号指向的模型库不在磁盘上。
+A track leaves a pad along one of the pad's axes and runs a track width past its edge before it bends. The same holds for the pad it ends on. An exit that would collide is not taken.	走线沿焊盘的一条轴线离开焊盘，并在弯曲前延伸一个走线宽度越过焊盘边缘。其终点焊盘也遵循同样规则。会发生碰撞的出口不会被采用。
 A user-defined signal is plotted with the other signals.	用户定义的信号会与其他信号一起绘制。
 A value of a model is not a number: the preview waits for it.	模型的某个值不是数字：预览正在等待有效值。
 A via costs as much as 30 mm of track	一个过孔相当于 30 mm 走线
@@ -174,6 +176,7 @@ About Kelvin	关于 Kelvin
 About sections	关于分区
 About this update	关于此次更新
 Absolute, or relative to the board file. Created when it does not exist.	绝对路径，或相对于电路板文件的路径。不存在时将创建。
+Absolute, or relative to the board file. Created when it does not exist. Files with the same names are replaced.	可以是绝对路径，也可以是相对于电路板文件的路径。目录不存在时会创建。同名文件会被替换。
 Absolute, or relative to the schematic file. Created when it does not exist.	绝对路径，或相对于原理图文件。不存在时创建。
 Accept a very large image	接受非常大的图像
 Accept applies everything this plugin changed as one step.	接受会将此插件更改的所有内容作为一步应用。
@@ -273,6 +276,7 @@ All of this comes with you. Kelvin only reads your KiCad folder and never change
 All pins	所有引脚
 All program settings reset to defaults.	所有程序设置已重置为默认值。
 All projects	所有项目
+All required layers (marked with '*') must be matched. Click Auto-Match Layers to match the remaining layers.	所有必需图层（以 '*' 标记）都必须匹配。点击自动匹配图层以匹配其余图层。
 All symbol tools and commands	所有符号工具和命令
 All templates	所有模板
 Allow	允许
@@ -298,6 +302,7 @@ An angle in degrees.	角度，单位为度
 An autoroute is already running.	自动布线已在运行。
 An autoroute is running. Stop it or keep its routes first.	自动布线正在运行。请先停止或保留其布线。
 An autoroute is running: the board is locked until it ends. Esc stops it.	自动布线正在运行：电路板将被锁定，直到其结束。按 Esc 可停止。
+An expression, such as V(/out) / V(/in)	表达式，例如 V(/out) / V(/in)
 An import adds the symbol, footprint and 3D model to the project library kelvin-parts.	导入会将符号、封装和 3D 模型添加到项目库 kelvin-parts。
 An operating point has no trace to plot. Its values are in the plot area and on the schematic.	工作点没有可绘制的曲线，其数值显示在绘图区和原理图上。
 An optional prefix for the back, such as B_.	背面的可选前缀，例如 B_。
@@ -307,6 +312,7 @@ Analysis	分析
 Anchor footprint	封装锚点
 Angle between items	项目之间的夹角
 Annotate or Clear Annotation reports here.	标注或清除标注会在此处报告。
+Annotate…	批注
 Annular rings	孔环
 Another Kelvin or KiCad holds its socket. Quit it, then switch the server off and on in Preferences.	另一个 Kelvin 或 KiCad 占用了其套接字。请退出它，然后在偏好设置中关闭并重新开启服务器。
 Another change waits for your review. Accept or reject it first.	另一项更改正等待你的审阅。请先接受或拒绝它。
@@ -338,10 +344,12 @@ Apply settings	应用设置
 Apply to all	应用全部
 Apply zone changes	应用覆铜区更改
 Applying package changes	应用扩展内容包变更
+Applying…	正在应用…
 Arc drawing accuracy	圆弧绘制精度
 Arc editing mode	弧线编辑模式
 Arc radius	弧线, 半径
 Archive Project	打包工程...
+Archive…	归档
 Area limit	面积限制
 Arrange	排列
 Arrange Items	排列项目
@@ -360,6 +368,7 @@ Assembly	装配
 Assembly review	装配审阅
 Assign	分配
 Assign Netclass	分配网络类...
+Assign a footprint to a placed part first. Kelvin then offers to start new parts of that kind with it.	请先为已放置的元件分配封装。此后 Kelvin 会提供用该封装新建同类元件的选项。
 Assign a net in Zone Properties.	请在覆铜区属性中指定网络。
 Assign footprints…	分配封装…
 Associations	关联
@@ -373,6 +382,7 @@ Auto-apply	自动应用
 Auto-assign	自动分配
 Auto-save recovery	恢复自动保存的文件
 Automatic range	自动范围
+Automatically find the correct unit placement. For multi-unit symbols, functions like NET_NAME(pin) work even if the pin is in a different unit than the one on the current sheet.	自动找到正确的单元放置。对于多单元符号，即使引脚所在的单元与当前图纸上的单元不同，NET_NAME(pin) 等函数也能正常工作。
 Automatically place symbol fields	自动放置符号字段
 Autoplacing R12	正在自动放置 R12
 Autoplacing footprints	正在自动放置封装
@@ -516,7 +526,9 @@ Cancel the running autoplacer	取消正在运行的自动布局器
 Cancel the running check or zone fill	取消正在运行的检查或覆铜区填充
 Canceled.	已取消
 Canceled. The zones keep their fills.	已取消。覆铜区保留其填充。
+Canceling…	正在取消…
 Cancelled by you.	已由你取消
+Cancelling…	正在取消…
 Cannot export BOM: there are no footprints on the board.	无法导出 BOM：电路板上没有封装。
 Cannot open jobset	无法打开作业集
 Cannot open the board file for the footprint positions.	无法打开电路板文件以获取封装位置。
@@ -582,6 +594,7 @@ Check for Kelvin updates on startup	启动时检查 Kelvin 更新
 Check now	立即检查
 Check options	检查选项
 Check that the import record in the settings folder is readable and intact.	请检查设置文件夹中的导入记录是否可读且完整。
+Check that you can read the project. For a demo, choose a writable projects folder outside the installation.	请检查您能否读取该项目。对于演示项目，请在安装目录之外选择一个可写的项目文件夹。
 Check the board after each edit	每次编辑后检查电路板
 Check the board against the schematic after each edit	每次编辑后对照原理图检查电路板
 Check the board first to find the missing connection.	先检查电路板以找出缺失的连接。
@@ -590,6 +603,7 @@ Check the open net	检查未连接的网络
 Check the output folder and try again.	请检查输出文件夹并重试。
 Check the result against every design rule.	对照每条设计规则检查结果。
 Check the whole board	检查整块电路板
+Check to use KiCad stroke font. Uncheck to plot single-line ASCII texts as editable text (using DXF font)	勾选后使用 KiCad 笔画字体。取消勾选后，单行 ASCII 文本将作为可编辑文本（使用 DXF 字体）绘制
 Check value	检查数值
 Check zone fills before the export	导出前检查覆铜区填充
 Checked by hand on the bench	在实验台上手动检查
@@ -600,6 +614,7 @@ Checking the Python interpreter…	正在检查 Python 解释器…
 Checking the board against the schematic…	正在对照原理图检查电路板…
 Checking the proposed copper against the current board…	正在对照当前电路板检查建议的铜皮…
 Checking the remote	正在检查远程
+Checking…	正在检查…
 Checks	检查
 Checks flags the result as stale after edits. Rerun DRC to update it in place.	编辑后，检查面板会将结果标记为过期。重新运行 DRC 以就地更新。
 Checks now shows the new result. Undo the route to see how Kelvin marks an outdated check.	检查面板现在显示新结果。撤销布线可查看 Kelvin 如何标记过期的检查。
@@ -647,6 +662,7 @@ Choose editor…	选择编辑器…
 Choose folder…	选择文件夹…
 Choose footprint	选择封装
 Choose from the available footprints or type the reference.	从可用封装中选择，或输入位号。
+Choose how to handle each conflict: a marked symbol overwrites the symbol of the library, an unmarked one is skipped. Select All overwrites all, Select None skips all.	选择如何处理每个冲突：已标记的符号会覆盖库中的符号，未标记的符号会被跳过。“全选”会覆盖全部，“全不选”会全部跳过。
 Choose model	选择模型
 Choose model…	选择模型…
 Choose routing layers	选择布线层
@@ -705,6 +721,7 @@ Clipboard and Pads	剪贴板和焊盘
 Clone	克隆
 Clone repository…	克隆仓库…
 Cloning repository	正在克隆仓库
+Cloning…	正在克隆…
 Close	关闭
 Close (Esc)	关闭 (Esc)
 Close Checks	关闭检查面板
@@ -734,6 +751,7 @@ Cmd+Space opens Spotlight.	Cmd+Space 会打开 Spotlight。
 Cmd+W closes the project on macOS.	在 macOS 上，Cmd+W 会关闭项目。
 Coaxial Cable	同轴电缆
 Code preview	代码预览
+Codex is not offered on Windows yet: Kelvin has not yet seen Codex's sandbox hold it to Kelvin's tools and folder there.	Windows 上暂未提供 Codex：Kelvin 尚未确认 Codex 的沙箱在该平台上会将其限制在 Kelvin 的工具和文件夹内。
 Collapse	折叠
 Collapse group	折叠组
 Collapse library	折叠库
@@ -777,7 +795,9 @@ Compare the copper	比较铜皮
 Compared design	比较的设计
 Comparing the two versions	正在比较两个版本
 Comparing with the saved design…	正在与已保存的设计比较…
+Comparing…	正在比较…
 Compatibility mode	兼容模式
+Compensates the size of tracks, pads and vias for exact width PostScript output. A length in nanometres.	补偿走线、焊盘和过孔的尺寸，以获得精确线宽的 PostScript 输出。长度单位为纳米。
 Component	元件
 Component class	元件类
 Component type	元件类型
@@ -791,6 +811,7 @@ Confirm	确认
 Conflicted	冲突
 Connect	连接
 Connect a ground symbol to the circuit, then run again.	将接地符号连接到电路，然后重新运行。
+Connect adds a kelvin entry to the config file listed under the agent. Connect only agents you use outside Kelvin.	连接会在智能体下方列出的配置文件中添加一个 kelvin 条目。请仅连接你在 Kelvin 之外使用的智能体。
 Connect agents outside Kelvin…	连接 Kelvin 外部的智能体…
 Connect an agent outside Kelvin	连接 Kelvin 外部的智能体
 Connect the track to D1, pad 2	将走线连接到 D1 的 2 号焊盘
@@ -798,11 +819,13 @@ Connect to D1	连接到 D1
 Connected	已连接
 Connected items	已连接项
 Connected to the database.	已连接到数据库
+Connecting…	正在连接…
 Connection method	连接方式
 Connection stopped. Look again to check the file.	连接已停止。请再次查找以检查文件。
 Connection string	连接字符串 (URL)
 Connection testing is offline.	连接测试处于离线状态。
 Connects	连接
+Connect…	连接…
 Console	控制台
 Console output	控制台输出
 Constraints resolution	约束解析
@@ -1046,6 +1069,7 @@ Done	完成
 Done.	完成
 Dotted phase and current	虚线显示相位和电流
 Double click or middle click for color change	双击或中键单击以更改颜色
+Double quotes (") around the arguments are recommended in case filenames contain spaces or special characters.	建议在参数两侧加上双引号（"），以防文件名包含空格或特殊字符。
 Dout:	Dout：
 Download update	下载更新
 Downloaded 3D models	已下载的 3D 模型
@@ -1056,6 +1080,7 @@ Downloaded libraries	已下载的库
 Draft again	重新起草
 Drag a box around the routes to keep.	拖动框选要保留的走线。
 Drag a corner	拖动角点
+Drag or Option-scroll to orbit. Pan with two fingers. Pinch to zoom. Double-tap with two fingers to fit.	拖动或按住 Option 滚动以环绕观察。双指平移。双指捏合缩放。双指双击以适合视图。
 Drag pins along with edges of rectangle	拖动引脚时同时拖动矩形边缘
 Drag through the history	拖动以浏览历史记录
 Drag to orbit. Pinch to zoom.	拖动以环绕观察。双指捏合缩放。
@@ -1101,6 +1126,7 @@ ERC Dialog	ERC 对话框
 Each sheet's size	各图纸的尺寸
 Each view keeps its own position. Press to link them.	每个视图保持各自的位置。点击即可链接它们。
 Earlier changes are still in the design.	之前的更改仍在设计中。
+EasyEDA Pro project with several PCB and schematic pairs: the id of the schematic to import. Left empty, the import names the ids.	包含多个 PCB 与原理图对的 EasyEDA Pro 项目：要导入的原理图的 ID。留空时，导入会为这些 ID 命名。
 Edge card connectors	板边倒角处理
 Edit	编辑
 Edit Corners	编辑角点...
@@ -1183,6 +1209,7 @@ Enter a length above 0.	请输入大于 0 的长度。
 Enter a length such as 2.54, 100mil or 1.5in.	输入长度，如 2.54、100mil 或 1.5in。
 Enter a length.	请输入长度
 Enter a library prefix.	输入库前缀
+Enter a name and three Vref values of at least 0.1 V. A 3 terminal regulator also needs whole-number Iadj values of at least 1.	输入名称以及至少为 0.1 V 的三个 Vref 值。三端稳压器还需要至少为 1 的整数 Iadj 值。
 Enter a name for the project folder	输入项目文件夹的名称
 Enter a name to enable Create symbol.	输入名称以启用“创建符号”。
 Enter a name. Until then the generator keeps its previous one.	请输入名称。在此之前生成器会保留之前的名称。
@@ -1309,6 +1336,8 @@ Fill order · Higher priorities fill first. Other zones on the same layer fill a
 Fill the required fields.	请填写必填字段
 Fill type	填充类型
 Filled zones	填充的覆铜区
+Filling zones: +3V3 on In1.Cu	正在填充覆铜区：In1.Cu 上的 +3V3
+Filling zones: GND on F.Cu	正在填充覆铜区：F.Cu 上的 GND
 Fills the zones again before the export	导出前重新填充覆铜区
 Filter by net name or net class	按网络名称或网络类筛选
 Filter by reference…	按位号筛选…
@@ -1332,6 +1361,7 @@ Final time	终止时间
 Final value	终止数值
 Find	查找
 Find Design Rules Checker	查找设计规则检查器
+Find Optimize Tracks in Search. Scope it to named nets or run it across the board. One Undo restores the original routing.	在搜索中查找优化走线。可将其限定到指定网络，或在整个电路板上运行。一次撤销即可恢复原始布线。
 Find Optimize tracks	查找优化走线
 Find R1 in this project	在此项目中查找 R1
 Find R1 on this sheet	在此图纸上查找 R1
@@ -1631,6 +1661,7 @@ Include jobs	包含作业
 Include layers	包含层
 Include locked footprints	包含锁定封装
 Include my board details	包含我的电路板详情
+Include pad outlines on F.Fab and B.Fab	在 F.Fab 和 B.Fab 上包含焊盘轮廓
 Include symbols excluded from the BOM	包含从 BOM 中排除的符号
 Include symbols marked Do not populate	包含标记为不装配的符号
 Include text items	包含文本项目
@@ -1657,7 +1688,9 @@ Install from file…	从文件安装...
 Install ngspice, then enter the path of its library below. Kelvin remembers the path.	安装 ngspice，然后在下方输入其库路径。Kelvin 会记住该路径。
 Installed	已安装
 Installed data sources	已安装的数据源
+Install…	安装…
 Integer	整数
+Integrity of the downloaded package could not be verified, the hash does not match. The file is not kept.	无法验证下载软件包的完整性，哈希值不匹配。该文件不会被保留。
 Intensity (dB)	强度（dB）
 Inter-sheet references	图纸间参考
 Internal ID field	内部 ID 字段
@@ -1719,6 +1752,7 @@ Keepout	禁止区域
 Keeps the models found in the installed libraries and leaves out the parts that Kelvin built.	保留已安装库中找到的模型，并排除 Kelvin 构建的零件。
 Kelvin Manual	Kelvin 手册
 Kelvin added to 1 agent	Kelvin 已添加到 1 个智能体
+Kelvin adds this prefix to installed library nicknames. For example, PCM_ turns MyLib into PCM_MyLib.	Kelvin 会为已安装库的昵称添加此前缀。例如，PCM_ 会把 MyLib 变为 PCM_MyLib。
 Kelvin cannot do this yet.	Kelvin 尚无法执行此操作。
 Kelvin cannot do this yet. Use the board tools instead.	Kelvin 尚无法执行此操作。请改用电路板工具。
 Kelvin cannot read this folder.	Kelvin 无法读取此文件夹。
@@ -1726,9 +1760,12 @@ Kelvin cannot read this property yet.	Kelvin 尚无法读取此属性。
 Kelvin cannot set this field by name yet.	Kelvin 尚不能按名称设置此字段。
 Kelvin cannot set this property yet.	Kelvin 尚不能设置此属性。
 Kelvin cannot use this file here.	Kelvin 无法在此处使用该文件。
+Kelvin checks for updates to the app itself. With automatic install on, it downloads a new version in the background and installs it when you restart.	Kelvin 会检查应用本身的更新。启用自动安装后，它会在后台下载新版本，并在您重新启动时安装。
 Kelvin clones the repository into a new folder and opens the first project that it finds.	Kelvin 会将仓库克隆到新文件夹，并打开它找到的第一个项目。
 Kelvin compares the board with the schematic after each edit.	Kelvin 会在每次编辑后将电路板与原理图进行对比。
 Kelvin could not compare the saved design.	Kelvin 无法比较已保存的设计。
+Kelvin could not open your browser. Choose Copy report and paste it into a new issue at github.com/hridaya423/kelvin/issues/new.	Kelvin 无法打开您的浏览器。请选择复制报告，并将其粘贴到 github.com/hridaya423/kelvin/issues/new 的新建议题中。
+Kelvin could not open your browser. Open github.com/hridaya423/kelvin/issues yourself.	Kelvin 无法打开您的浏览器。请自行打开 github.com/hridaya423/kelvin/issues。
 Kelvin could not preview the proposal	Kelvin 无法预览该提案
 Kelvin could not read this connection.	Kelvin 无法读取此连接。
 Kelvin could not start a thread for the 3D view. Close other programs and try again.	Kelvin 无法为 3D 视图启动线程。请关闭其他程序后重试。
@@ -1740,6 +1777,8 @@ Kelvin demos	Kelvin 演示项目
 Kelvin did not quit	Kelvin 未退出
 Kelvin did not update	Kelvin 未更新
 Kelvin does not have this command yet.	Kelvin 尚没有此命令。
+Kelvin files this through gh as that account, after asking gh once more which account is active. It is public as soon as it posts.	Kelvin 会再次向 gh 询问当前活动账户，随后以该账户通过 gh 提交。发布后即公开。
+Kelvin found no default editor for this file. Choose a program to open it with. Kelvin remembers your choice.	Kelvin 未找到可用于打开此文件的默认编辑器。请选择用于打开它的程序。Kelvin 会记住您的选择。
 Kelvin found no recent board.	Kelvin 未找到最近的电路板。
 Kelvin goes on as soon as its backup of the project as it was is ready.	Kelvin 会在项目原状的备份就绪后立即继续。
 Kelvin has no folder for downloaded 3D models on this machine.	Kelvin 在此计算机上没有用于下载 3D 模型的文件夹。
@@ -1763,6 +1802,8 @@ Kelvin saves as soon as its backup of the project as it was is ready.	Kelvin 会
 Kelvin sends no usage data. This page and the report stay on this computer.	Kelvin 不发送任何使用数据。此页面和报告仅保存在本机。
 Kelvin setup report	Kelvin 设置报告
 Kelvin shows no Git status and runs no remote checks. No repository is changed.	Kelvin 不显示 Git 状态，也不运行远程检查。不会更改任何仓库。
+Kelvin shows no Git status for this project and runs no remote checks. The repository is not changed.	Kelvin 不显示此项目的 Git 状态，也不运行远程检查。仓库不会被更改。
+Kelvin stopped waiting for gh, which is still running, so it will not ask it again. You can open GitHub in your browser.	Kelvin 已停止等待仍在运行的 gh，因此不会再向它询问。您可以在浏览器中打开 GitHub。
 Kelvin uses KiCad's standard libraries.	Kelvin 使用 KiCad 的标准库。
 Kelvin's cache folder is unknown.	Kelvin 的缓存文件夹未知。
 Kelvin's command was not found, so nothing is added to them.	未找到 Kelvin 命令，因此不会向它们添加任何内容。
@@ -1922,6 +1963,7 @@ Loading libraries…	正在加载库…
 Loading symbol libraries	加载符号库
 Loading the details of the provider.	正在加载提供商详情。
 Local coordinates origin	本地坐标原点
+Local example · F.Cu	本地示例 · F.Cu
 Local history	本地历史记录
 Local label	局部标签
 Local origin	本地原点
@@ -1929,6 +1971,7 @@ Local origin X	本地原点 X
 Local origin Y	本地原点 Y
 Local power symbol	局部电源符号
 Locate a finding on the board	在电路板上定位发现项
+Locate…	定位…
 Location	位置
 Lock aspect ratio	锁定宽高比
 Lock the thickness	锁定厚度
@@ -2047,6 +2090,7 @@ More 3D tools	更多 3D 工具
 More options	更多选项
 More spokes	增加连接辐条
 More tools	更多工具
+Mouse wheel: zoom speed and the scroll gestures on this page. Touchpad: two-finger scroll and steady zoom. A pinch zooms by the finger distance and ignores zoom speed.	鼠标滚轮：缩放速度以及此页面上的滚动手势。触摸板：双指滚动和稳定缩放。双指捏合会按手指间距缩放，并忽略缩放速度。
 Move (M) keeps wires attached	移动 (M) 时保持导线连接
 Move Items on Layer to Layer	将条目移到另一图层
 Move X	移动 X
@@ -2301,6 +2345,7 @@ No symbol matches the filter.	没有符合筛选条件的符号。
 No symbol to show	没有可显示的符号
 No symbols	没有符号
 No template comes from this source. Try All.	此来源下没有模板。请尝试“全部”。
+No templates were found. Choose a folder of templates under Other folder, or check the template path in Configure paths.	未找到模板。请在其他文件夹下选择一个模板文件夹，或检查配置路径中的模板路径。
 No templates were found. Choose a templates folder under Other folder.	未找到模板。请在“其他文件夹”下选择模板文件夹。
 No test is set to ignore.	没有设为忽略的测试。
 No text editor is selected. Choose one in Preferences.	未选择文本编辑器。请在偏好设置中选择一个。
@@ -2411,6 +2456,7 @@ Offset shape from hole Y	形状相对孔的 Y 偏移
 Offset, rotation and scale of the selected model	所选模型的偏移、旋转和缩放
 Ohm	欧姆
 Older version	较旧版本
+On Linux, if the desired generator script for a CSV BOM is /home/username/kicad/my_python_script.py, the command line would be:	在 Linux 上，如果所需的 CSV BOM 生成器脚本是 /home/username/kicad/my_python_script.py，则命令行应为：
 On Save, remove this plugin from the current session until plugins reload.	保存后，在当前会话中移除此插件，直到插件重新加载。
 On your own board, open the agent bar and choose Review to inspect changes before they land.	在你自己的电路板上，打开智能体栏并选择审阅，以在更改生效前进行检查。
 On, no sheet	开启（无图纸）
@@ -2510,6 +2556,7 @@ Optimum gap	最佳间隙
 Optimum length	最佳长度
 Optimum width	最佳宽度
 Options, reports, rules and markers	选项、报告、规则和标记
+Options…	选项
 Or look at a demo	或查看演示
 Orange	橙色
 Orientation (labels only)	方向（仅标签）
@@ -2642,6 +2689,9 @@ Path of the file or folder to write	要写入的文件或文件夹路径
 Path of the file to write	要写入的文件路径
 Path of the folder to write	要写入的文件夹路径
 Path of the ngspice library	ngspice 库路径
+Path of the ngspice library, such as /opt/homebrew/lib/libngspice.dylib	ngspice 库的路径，例如 /opt/homebrew/lib/libngspice.dylib
+Path of the ngspice library, such as /usr/lib/x86_64-linux-gnu/libngspice.so.0	ngspice 库的路径，例如 /usr/lib/x86_64-linux-gnu/libngspice.so.0
+Path of the ngspice library, such as C:/Spice64/bin/ngspice.dll	ngspice 库的路径，例如 C:/Spice64/bin/ngspice.dll
 Path of the output folder	输出文件夹路径
 Path of the schematic file	原理图文件路径
 Path to Python interpreter	Python 解释器路径
@@ -2756,6 +2806,7 @@ Preview a route in Review mode	在审阅模式下预览布线
 Preview angle	预览角度
 Preview before keeping	保留前预览
 Preview changes	预览更改
+Preview changes lists the new references. Reannotate PCB makes the changes. Run Update Schematic from PCB after it.	预览更改会列出新的位号。重新标注 PCB 会应用这些更改。之后请运行从 PCB 更新原理图。
 Preview changes lists what Update Footprint would do. Update Footprint makes the changes.	预览更改会列出“更新封装”将执行的操作。更新封装会实际应用这些更改。
 Preview changes lists what Update PCB would do. Update PCB makes the changes.	预览更改会列出“更新 PCB”将执行的操作。更新 PCB 会实际应用这些更改。
 Preview changes lists what Update PCB would do. Update PCB makes the changes. Locked items stay.	预览更改会列出“更新 PCB”将执行的操作。更新 PCB 会实际应用这些更改。锁定项保持不变。
@@ -2766,6 +2817,7 @@ Preview the local routing example	预览本地布线示例
 Preview the route	预览布线
 Preview the track to D1, pad 2	预览到 D1 的 2 号焊盘的走线
 Preview to D1	预览到 D1 的布线
+Previewing…	正在预览…
 Previous Footprint	上一个封装
 Previous Unassigned	上一个未分配
 Previous change	上一处更改
@@ -2776,6 +2828,7 @@ Price cliff: small holes	价格临界点：小孔
 Print through PDF	通过 PDF 打印
 Print to file	打印到文件
 Printed	已打印
+Printed wiring material can benefit from a creepage distance reduction for RMS voltages lower than 1000 V.	对于有效值电压低于 1000 V 的情况，印制线路材料可采用减小的爬电距离。
 Printer	打印机
 Private key	私钥
 Private key file	私钥文件
@@ -2864,6 +2917,8 @@ Reading the plot and drill files	正在读取绘图文件和钻孔文件
 Reading the repository	正在读取仓库
 Reading the repository…	正在读取仓库…
 Reading the schematic	正在读取原理图
+Reading…	正在读取…
+Reads an Altium, CADSTAR, Eagle, EasyEDA, EasyEDA Pro, gEDA, LTspice or PADS Logic schematic into the open project. The format comes from the file.	将 Altium、CADSTAR、Eagle、EasyEDA、EasyEDA Pro、gEDA、LTspice 或 PADS Logic 原理图读入当前打开的项目。格式由文件决定。
 Reannotate even if references are empty or invalid	即使位号为空或无效也重新标注
 Reannotation scope	重新批注范围
 Reasoning effort	推理强度
@@ -2910,6 +2965,7 @@ Refresh	刷新
 Refresh details	刷新详情
 Refresh the findings	刷新发现项
 Refreshing details	正在刷新详情
+Refreshing…	正在刷新…
 Regroups the shapes that overlap a pad into the pad. Pads of a net tie pad group are not merged.	将与焊盘重叠的形状重新归入该焊盘。网络连结点焊盘组中的焊盘不会合并。
 Regular expression	正则表达式
 Regular expression footprint name filter.	封装名称的正则表达式筛选。
@@ -2975,6 +3031,7 @@ Replace image?	替换图像？
 Replace in references	在位号中替换
 Replace with	替换
 Replacement of the chosen model	所选模型的替换项
+Replace…	替换
 Replay the local proposal or route the same net from a finding in Checks.	重放本地提案，或从检查面板中的发现项布线同一网络。
 Report a problem	报告问题
 Report not saved	报告未保存
@@ -3114,6 +3171,7 @@ Running	正在运行
 Running jobs	运行中的作业
 Running the check	正在运行检查
 Running the simulation…	正在运行仿真…
+Running…	正在运行…
 Running… Stop Plugin in the command palette ends it.	正在运行… 在命令面板中运行“停止插件”可结束。
 S-parameters	S 参数
 SCH Save	原理图保存
@@ -3268,6 +3326,7 @@ Select a file to see it in 3D	选择文件以在 3D 中查看
 Select a finding in Checks to locate it on the board.	在检查面板中选择一条检查结果，以在电路板上定位它。
 Select a footprint first.	请先选择封装
 Select a generator first.	请先选择生成器
+Select a generator script in the BOM generator scripts list. Details for the selected generator are shown on the right of the dialog.	在 BOM 生成器脚本列表中选择一个生成器脚本。所选生成器的详细信息显示在对话框右侧。
 Select a group that is linked to a design block.	请选择链接到设计块的组。
 Select a hierarchical sheet first.	请先选择层次图纸。
 Select a library first.	请先选择一个库
@@ -3560,6 +3619,7 @@ Sort symbols by X position	按 X 位置排列符号
 Sort symbols by Y position	按 Y 位置排列符号
 Source: The value must not be empty.	源：值不能为空
 Space	空格
+Spacemouse	SpaceMouse 控制器
 Spaces in field name	字段名称中的空格
 Spacing (s)	间距 (s)
 Specified Values	指定值
@@ -3596,8 +3656,10 @@ Start the routing tool first.	请先启动布线工具。
 Start the wire tool first.	请先启动导线工具。
 Starting	正在开始
 Starting value	起始数值
+Starting…	正在启动…
 State	状态
 Stay	保持不变
+Steady zoom: 1.2× per wheel notch, and the same scroll distance always zooms the same (acceleration is ignored)	稳定缩放：每格滚轮缩放 1.2×，相同滚动距离始终缩放相同幅度（忽略加速）
 Step for rotate commands	旋转命令增量
 Stock	库存
 Stock and prices from the parts cache, fetched today.	库存和价格来自器件缓存，今日获取。
@@ -3808,15 +3870,19 @@ The clone thread stopped.	克隆线程已停止
 The color theme could not be written.	无法写入颜色主题。
 The color theme of the footprint editor is read-only. Create a new theme to enable color editing.	封装编辑器的颜色主题是只读的。创建新主题以启用颜色编辑。
 The command hit an internal error and was undone. Nothing changed. The details are in the log.	该命令遇到内部错误，已被撤销。未发生任何更改。详情见日志。
+The command line format accepts parameters for filenames. Each formatting parameter is replaced with a project-specific path or filename. The supported formatting parameters are:	命令行格式接受用于文件名的参数。每个格式参数都会替换为项目特定的路径或文件名。支持的格式参数包括：
 The command line format for a Python script is of the form:	Python 脚本的命令行格式如下：
+The command line that reads the intermediate netlist: %I is that file, %O the output file without extension, %B its base name and %P the project folder.	读取中间网表的命令行：%I 是该文件，%O 是无扩展名的输出文件，%B 是其基本名称，%P 是项目文件夹。
 The comparison did not run	比较未运行
 The comparison stopped before it finished.	比较在完成前已停止。
 The component has no pin.	该元件没有引脚
 The copper layer that the shape values below show and edit.	下方形状值所显示和编辑的铜层。
 The copper layer that the via diameter shows and edits.	过孔直径所显示和编辑的铜层。
 The copy stopped before it finished. Try again.	复制尚未完成便已停止。请重试。
+The current color theme is read-only. Create a new theme in Layer Display Options to enable color editing.	当前颜色主题为只读。请在图层显示选项中创建新主题以启用颜色编辑。
 The database connection failed. Check the driver and connection settings, then reconnect.	数据库连接失败。请检查驱动和连接设置，然后重新连接。
 The default key if empty	留空时使用默认密钥
+The default settings present several generator script options, although some additional scripts are installed with Kelvin and can be added to the list with the + button.	默认设置中提供了几个生成器脚本选项，此外 Kelvin 还安装了一些额外脚本，可以通过 + 按钮将其添加到列表中。
 The delay in picoseconds, 0 to 2,147.	以皮秒为单位的延迟，0 到 2,147。
 The delay that the pattern tunes to. It needs Override custom rules and the Delay choice.	图案调节到的延迟。需要启用覆盖自定义规则并选择延迟选项。
 The deleted markers are back.	已删除的标记已恢复。
@@ -3912,6 +3978,7 @@ The library holds no symbol.	库中没有符号
 The library holds the change. Save writes it.	库中保留了该更改。保存会将其写入。
 The library is not pinned.	该库未固定
 The library is pinned already.	该库已固定
+The library tables are the files fp-lib-table of the project and of the user settings. Open the library tables in the project manager to edit them.	库表是项目和用户设置中的 fp-lib-table 文件。请在项目管理器中打开库表以进行编辑。
 The library tables of the project and the user list none.	项目和用户的库表均未列出任何库。
 The line under the first row.	首行下方的线条
 The loader did not start.	加载器未启动
@@ -3932,6 +3999,7 @@ The netlists that were imported last.	最近导入的网表
 The next tuning patterns take these settings.	接下来的等长调节图案将采用这些设置。
 The number of units is 1 to 64.	单元数量为 1 到 64。
 The open connection is resolved	该未连接已解决
+The open design has edits that no save wrote. Switching branches rewrites the project files, so save first.	打开的设计有未保存的更改。切换分支会重写项目文件，因此请先保存。
 The open design has edits that no save wrote. The commit takes the files as saved.	打开的文档有尚未保存的编辑。提交将使用已保存的文件。
 The open footprint is a library footprint.	当前打开的封装是库封装。
 The open footprint is in the footprint editor.	当前打开的封装位于封装编辑器中。
@@ -3945,6 +4013,7 @@ The padstack changed	焊盘栈已更改
 The page of the provider loads in this panel when you choose Show page. Nothing is sent before.	选择“显示页面”后，提供商的页面将在此面板中加载。在此之前不会发送任何内容。
 The pair keeps these dimensions for the next routes.	该差分对在后续布线中保留这些尺寸。
 The parity test did not run.	一致性测试未运行。
+The parity test did not run. Open options, check “Test for parity between PCB and schematic” and run DRC again.	一致性测试未运行。请打开选项，勾选“测试 PCB 与原理图的一致性”，然后再次运行 DRC。
 The password stays in the system credential store. Kelvin never writes it to a file.	密码保存在系统凭据存储中。Kelvin 从不将其写入文件。
 The path of the netlist file.	网表文件的路径
 The pin name offset is not a length.	引脚名称偏移量不是长度值。
@@ -4059,6 +4128,7 @@ The text is not a KiCad item, so nothing changed.	该文本不是 KiCad 条目�
 The text is not a length.	该文本不是长度值。
 The text is not a number.	文本不是数字
 The text is not an angle in degrees.	该文本不是以度为单位的角。
+The tool uses an external script to generate a BOM in the desired output format. Choosing a different script changes how the BOM is formatted.	该工具使用外部脚本以所需的输出格式生成 BOM。选择不同的脚本会改变 BOM 的格式。
 The two versions hold the same items. Choose another version above.	两个版本包含相同的条目。请在上方选择另一个版本。
 The unit of a DXF file.	DXF 文件的单位。
 The unit of a multi-unit symbol that this symbol is on the sheet.	此符号在图纸上时，该多单元符号的单元。
@@ -4089,9 +4159,11 @@ This analysis offers no signal.	此分析没有可用信号。
 This board has no footprints yet.	此电路板尚无封装。
 This board has no nets.	此电路板没有网络。
 This board is empty.	此电路板为空
+This board waits for updates from its schematic. Run Update PCB from Schematic, then paste again, so that the paste changes only the pasted circuit.	此电路板正在等待来自其原理图的更新。请先运行从原理图更新 PCB，然后再次粘贴，这样粘贴只会更改粘贴的电路。
 This command takes no arguments.	此命令不接受参数。
 This computer	本机
 This dimension has no arrows to turn.	此尺寸没有可翻转的箭头。
+This draft was written with your board details and the box is now off. It cannot be sent until you edit it, tick the box again or draft it again.	此草稿包含您的电路板详情，而该复选框现已关闭。在您编辑草稿、重新勾选该复选框或重新生成草稿之前，无法发送。
 This editor follows the PCB Editor. Changing the shared theme updates both editors.	此编辑器跟随 PCB 编辑器。更改共享主题会同时更新两个编辑器。
 This editor uses its own theme.	此编辑器使用自己的主题。
 This field is empty.	该字段为空
@@ -4110,6 +4182,7 @@ This jobset has no job.	此作业集没有作业。
 This jobset has no job. Press Add job to choose one.	此作业集没有作业。请按“添加作业”选择一个。
 This operation replaces the contents of the current board, which will be permanently lost.	此操作将替换当前电路板的内容，原内容将永久丢失。
 This operation replaces the contents of the current schematic, which will be permanently lost.	此操作将替换当前原理图的内容，原内容将永久丢失。
+This package version is incompatible with your Kelvin version or platform. Press Install again to install it anyway.	此软件包版本与你的 Kelvin 版本或平台不兼容。再次按“安装”仍可继续安装。
 This page cannot be reset to its defaults.	此页面无法重置为默认值。
 This project	此项目
 This project file contains multiple board and schematic combinations. Choose which one to import.	该项目文件包含多组电路板与原理图组合。请选择要导入的一组。
@@ -4309,6 +4382,7 @@ Update the board first	请先更新电路板
 Updating the 3D view	正在更新 3D 视图
 Updating the preview…	正在更新预览…
 Use	使用
+Use .GTL, .GBL and the like. The official extension is .gbr	可使用 .GTL、.GBL 等扩展名。官方扩展名是 .gbr
 Use .png, .jpg or .jpeg.	请使用 .png、.jpg 或 .jpeg。
 Use AI agents	使用 AI 智能体
 Use AI in Kelvin?	在 Kelvin 中使用 AI？
@@ -4372,6 +4446,8 @@ Value from row 0, column 1	第 0 行第 1 列的值
 Value layer	值图层
 Value matches	值匹配
 Variable name	变量名
+Variables can contain other variables. Inner variables are expanded first. Maximum nesting depth: 10 levels.	变量可以包含其他变量。内层变量会先展开。最大嵌套深度：10 层。
+Variables can contain other variables. Inner variables are expanded first. Maximum nesting depth: 6 levels.	变量可以包含其他变量。内层变量会先展开。最大嵌套深度：6 层。
 Variables that the system defines take precedence over this table.	系统定义的变量优先于此表。
 Variant	变体
 Version control	版本控制
@@ -4414,7 +4490,9 @@ Wait for LCSC, or press Esc to cancel.	等待 LCSC，或按 Esc 取消。
 Wait for the agent to finish its run.	请等待智能体完成运行。
 Wait for the current operation to finish, then open the project again.	请等待当前操作完成，然后再次打开项目。
 Waiting for your review	等待你的审阅
+Waiting…	等待中...
 Warning: this file has no D-Code definition. Therefore the size of some items is undefined	警告：此文件没有 D 码定义。因此部分项的尺寸未定义
+Warning: this file has some missing D-Code definitions. Therefore the size of some items is undefined	警告：此文件缺少部分 D 码定义。因此部分项的尺寸未定义
 Waveform	波形
 We found your KiCad, but cannot read it.	找到了你的 KiCad，但无法读取它。
 We found your KiCad.	找到了你的 KiCad。
@@ -4456,6 +4534,7 @@ Wire end would detach	导线端点将脱离
 Wire for voltage · Pin for current	导线测电压 · 引脚测电流
 Wires and labels only, no parts on this sheet.	仅导线和标签，此图纸上没有元件。
 Wires and wire labels	导线和导线标签
+With existing teardrops only, the first two change existing teardrops and add none. Remove all ignores the filters. The defaults are on the Teardrops page of Board Setup.	在仅现有泪滴模式下，前两项只更改现有泪滴，不添加新泪滴。全部移除会忽略筛选条件。默认值位于电路板设置的泪滴页面。
 With the pointer, the items follow it until you click. At a position, they land at once with the origin of the file at that position.	使用指针时，项会跟随指针直到单击。在指定位置放置时，它们会立即落下，文件原点位于该位置。
 Without a choice the graphics go on the layer that is active in the board editor.	未选择时，图形会放置在电路板编辑器的当前活动图层上。
 Wizard	向导
@@ -4466,6 +4545,7 @@ Workbook files	工作簿文件
 Working	处理中
 Working copy	工作副本
 Working on the project	正在处理项目
+Working…	正在处理…
 Worksheet	图纸
 Would join another net	将接入另一网络
 Wrap	循环
@@ -4476,16 +4556,22 @@ Write one line first	请先写一行
 Write the text below to the output file.	将以下文本写入输出文件。
 Writes a report of all footprints of the board: the position, size and pads of each one.	写入电路板所有封装的报告：每个封装的位置、大小和焊盘。
 Writes a zip archive that holds the XML file	写入包含该 XML 文件的 zip 压缩包
+Writes every sheet of the schematic as one PDF, or as one SVG, DXF or PostScript file for each sheet.	将原理图的每一页写为单个 PDF，或为每一页分别写为 SVG、DXF 或 PostScript 文件。
 Writes every sheet of the schematic as the pages of one PDF file that you print.	将原理图的每张图纸写为一份要打印的 PDF 文件的各页。
 Writes the bill of materials as a delimited text file, one line for each group of symbols.	将物料清单写为分隔文本文件，每组符号一行。
 Writes the board as a GenCAD file for a tester or an assembly program that reads GenCAD.	将电路板写为 GenCAD 文件，供读取 GenCAD 的测试仪或装配程序使用。
+Writes the board as a Specctra DSN file for an external autorouter such as Freerouting: the layers, the outline, the rules, the footprints, the nets and the wires that exist.	将电路板写为供 Freerouting 等外部自动布线器使用的 Specctra DSN 文件：包含现有图层、边框、规则、封装、网络和导线。
 Writes the board as an ODB++ data package for a fab that takes ODB++.	将电路板写入 ODB++ 数据包，供接受 ODB++ 的制板厂使用。
 Writes the board as one IPC-2581 file for a fab that takes a single data package.	将电路板写入单个 IPC-2581 文件，供接受单一数据包的制板厂使用。
+Writes the board outline, the stackup, the devices and the copper of each net as a HyperLynx file, in inches.	将电路板边框、叠层、器件以及每个网络的铜以英寸为单位写为 HyperLynx 文件。
 Writes the changed documents to the project files.	将更改的文档写入项目文件。
 Writes the drill files that your fab needs: the holes of the board, and a map of them to check.	写入制板所需的钻孔文件：电路板上的孔，以及用于检查的孔位映射。
+Writes the footprint of each reference, to give back to the schematic as an annotation of the footprints.	写出每个位号的封装，以便作为封装的标注返回给原理图。
+Writes the footprints of the board as a bill of materials in CSV, with one line for each value and footprint.	将电路板上的封装写为 CSV 格式的物料清单，每个值和封装占一行。
 Writes the layers that you tick as the files that your fab or your printer takes.	将你勾选的图层写为制板厂或打印机可用的文件。
 Writes the layers that you tick as the pages of one PDF file that you print.	将你勾选的图层写为一份要打印的 PDF 文件的各页。
 Writes the netlist of the board in the IPC-D-356 format, for the bare board test of your fab.	以 IPC-D-356 格式写入电路板网表，用于制板厂的光板测试。
+Writes the netlist of the schematic in the format that your board tool, your simulator or your fab reads.	以您的电路板工具、仿真器或制板厂可读取的格式写出原理图的网表。
 Writes the position of each footprint, as the pick and place machine of your assembler takes it.	写入每个封装的位置，格式与装配厂贴片机所读取的一致。
 Wrote 1 file	已写入 1 个文件
 Wrote 3 drill files.	已写入 3 个钻孔文件。
@@ -4508,6 +4594,7 @@ You can undo this edit.	你可以撤销此编辑。
 You changed the design during this run. Undo run stops at your change.	你在本次运行期间更改了设计。撤销运行会在你的更改处停止。
 You have entered invalid value. Press ESC to cancel editing.	您输入了无效值。按 ESC 取消编辑。
 You use KiCad's keys. These are the ones Kelvin had to change.	你使用的是 KiCad 的键位。这些是 Kelvin 必须更改的键位。
+Your browser receives the title and text below in the address. Nothing is posted until you submit the issue on GitHub.	您的浏览器会通过地址接收下方的标题和文本。在 GitHub 上提交议题之前不会发布任何内容。
 Your description	你的描述
 Your design and its undo history were kept.	已保留你的设计及其撤销历史。
 Your design from before the plugin's revert is back.	已恢复插件还原之前的设计。
@@ -4550,7 +4637,15 @@ a running tool reads it to redraw its preview, and Kelvin redraws at each pointe
 a running tool reads it to redraw its prompts, and Kelvin takes the units at each redraw	运行中的工具会读取它以重绘提示，而 Kelvin 在每次重绘时获取单位
 a running tool reads it to reload settings, and Kelvin reads them at each use	运行中的工具会读取它以重新加载设置，而 Kelvin 在每次使用时读取设置
 a script	脚本
+a warning	警告
+agent bar	智能体栏
+an error	错误
+an older KiCad	旧版 KiCad
+another footprint	另一个封装
+another program holds the file	另一个程序占用了该文件
 ask the user what to change, or propose something else	询问用户要更改什么，或提出其他建议
+board name	电路板名称
+cancelled by the client	客户端已取消
 change the board	更改电路板
 change the project settings	更改项目设置
 change the schematic	更改原理图
@@ -4581,9 +4676,11 @@ click the start	单击起点
 click the start of the curve	点击曲线的起点
 click the tip of the arrow	单击箭头尖端
 click the two control points, then the end	依次点击两个控制点，然后点击终点
+click to choose the next symbol	单击以选择下一个符号
 click to place a junction	点击放置连接点
 click to place a point	单击放置点
 click to place a via	单击放置过孔
+click to place another copy of the design block that the group links to	单击以放置该组所链接设计块的另一个副本
 click to place the dimension line	点击放置尺寸线
 click where it starts	点击起点位置
 click where the barcode goes	单击条形码的放置位置
@@ -4593,11 +4690,31 @@ click where the label goes	点击标签放置位置
 click where the symbol anchor goes	点击符号锚点的放置位置
 click where the table goes	单击表格的放置位置
 click where the text goes	单击文本的放置位置
+color theme	配色主题:
+color themes	颜色主题
 double quote	双引号
+ends in a copper zone	终止于覆铜区
+every symbol already has its reference	每个符号已经有位号
+flip again	再次翻转
+footprint libraries	封装库
+footprint library	封装库
+for a via	用于过孔
 format preset	格式预设
 gh did not answer when Kelvin asked which account is signed in, and it is still running	Kelvin 询问当前登录的账户时 gh 未响应，且它仍在运行
+gh did not name the account that is signed in to github.com	gh 未指明登录到 github.com 的账户
+gh did not say that this account is the active one	gh 未说明此账户是当前活动账户
+gh did not say why	gh 未说明原因
+gh did not show a signed-in account for github.com	gh 未显示 github.com 的已登录账户
+gh finished without an issue address for this repository	gh 已结束，但未给出此仓库的议题地址
+gh listed more than one account	gh 列出了多个账户
 gh stopped before it named an account. You can still open GitHub in your browser.	gh 在指定账户前停止。你仍可在浏览器中打开 GitHub。
+gh stopped before it said whether the issue was filed	gh 在说明议题是否已提交前停止
+gh stopped without a result	gh 已停止，但没有结果
+ignored tests	已忽略的测试
+in the Output panel	在输出面板中
+is open here	已在此处打开
 it rebuilds the hatch of the view cache, and Kelvin draws the hatch from the items	它会重建视图缓存的填充图案，而 Kelvin 根据图元绘制填充图案
+its parent	其父项
 just now	刚刚
 keep-out hatch	禁布区斜线
 keeps its own entry	保留自己的条目
@@ -4605,29 +4722,69 @@ kelvin: gh closed its input before the report was written	kelvin：报告写入�
 kelvin: gh finished after Kelvin stopped waiting for it	kelvin：Kelvin 停止等待后 gh 才结束
 kelvin: gh output arrived after Kelvin stopped waiting for it	kelvin：Kelvin 停止等待后才收到 gh 的输出
 kept, below the fab's limit	已保留，低于制造商限值
+last commit	最后的提交
+model not found	未找到模型
+need a look	需要查看
+needs a look	需要查看
 needs none of this.	无需这些
 ngspice could not match a device in the netlist to a model.	ngspice 无法将网表中的器件与模型匹配。
 ngspice found no .model line with this name in the netlist or its libraries.	ngspice 在网表及其库中找不到使用此名称的 .model 行。
 ngspice found no .subckt with this name in the netlist or its libraries.	ngspice 在网表及其库中找不到使用此名称的 .subckt。
 ngspice measures every voltage against node 0, and no part of the netlist is connected to it.	所有电压均以节点 0 为参考进行测量，而网表中没有任何部分连接到该节点。
 ngspice was not found	未找到 ngspice
+no 3D model	无 3D 模型
+no message	无消息
+no net	无网络
 no route found	未找到布线路径
+no symbol had a reference to clear	没有符号具有可清除的位号
+not assigned	未分配
+not found	找不到
 not found in any library	未在任何库中找到
+not placed	未放置
+not tried	未尝试
 one Excellon drill file (.drl)	单个 Excellon 钻孔文件（.drl）
+open the other project in the app	请在应用中打开另一个项目
+other layers	其他层
 other parts of the project	项目的其他部分
+outside the data	超出数据范围
+partly placed	部分放置
+path of your own	自定义路径
+paths of your own	自定义路径
 poly takes a width, filled or outline, and at least three points	poly 需要宽度、填充或轮廓，以及至少三个点
+project name	工程名称
 re-read the design with summary or check and retry	使用 summary 或 check 重新读取设计并重试
 read files on this computer	读取此计算机上的文件
 read the board	读取电路板
 read the schematic	读取原理图
+recycle bin	回收站
+rule area	规则域
+saved files	已保存的文件
+sheet pin	图纸引脚
 single quote	单引号
+skipped by you	由你跳过
 spnav_open failed: spacenavd does not run	spnav_open 失败：spacenavd 未运行
 start other programs	启动其他程序
 start the MCP server without the lower --level or KELVIN_LEVEL	启动 MCP 服务器时去掉较低的 --level 或 KELVIN_LEVEL
+symbol field	符号字段
+symbol pin	符号引脚
+table cell	单元格
 tan δ:	tan δ：
+technical layers	技术层
+the MCP server asked for no level	MCP 服务器未请求级别
+the agent	智能体
+the agent left	智能体已离开
+the agent reported an error	智能体报告了错误
+the app closed	应用已关闭
 the app has no project open	应用未打开项目
+the app holds its own project	应用已打开自己的项目
 the app's Session access	应用的会话访问权限
+the bill of materials	物料清单
+the change on disk	磁盘上的更改
+the disk is full	磁盘已满
+the drill map	钻孔图
+the drill report	钻孔报告
 the file or its folder is read-only, or another program holds the file	文件或其文件夹为只读，或有其他程序正在占用该文件
+the folder does not exist	文件夹不存在
 the handler needs a commit and a generator, and RunAction passes none	处理程序需要提交和生成器，而 RunAction 不会传递任何内容
 the handler needs the receiver of the picked item, and RunAction passes none	处理程序需要所选项的接收者，而 RunAction 不会传递任何内容
 the handler needs the receiver of the picked point, and RunAction passes none	处理程序需要所拾取点的接收者，而 RunAction 不会传递任何内容
@@ -4639,16 +4796,29 @@ the handler reads the move offset, and RunAction passes none	处理程序读取�
 the handler reads the sheet path, and RunAction passes none	处理程序读取图纸路径，而 RunAction 不会传递任何内容
 the item	该条目
 the last command	上一条命令
+the other changes	其他更改
 the other tab's change	另一标签页的更改
 the picked item goes to the open Group Properties dialog, and the action runs without one	所选项会发送到打开的组属性对话框，但操作运行时没有该对话框
+the practice board has no board	练习电路板中没有电路板
+the practice board has no extent	练习电路板没有范围
+the preview stopped	预览已停止
 the project has no .kelvin/agent-level file	项目没有 .kelvin/agent-level 文件
+the project of this session was closed	此会话的项目已关闭
 the project's .kelvin/agent-level	项目的 .kelvin/agent-level
+the proposal could not be inspected on the current design	无法在当前设计上检查该提案
+the reader stopped	读取线程已停止
 the router takes the sizes while it routes, and Kelvin reads them at each segment	布线器在布线时获取尺寸，而 Kelvin 在每段走线上读取尺寸
 the user opened another project, so the proposal was dropped	用户打开了另一个项目，因此提案已被丢弃
+this Mac	这台 Mac
+this computer	这台计算机
+toggle off	切换关闭
 use the network	使用网络
 write files in the project folder	在项目文件夹中写入文件
 x, y or REF:PIN	x, y 或 REF:PIN
 you stopped waiting. gh is still running and may still file the issue	你已停止等待。gh 仍在运行，可能仍会提交该问题。
+εr(environment):	εr（环境）：
+μ(conductor):	μ（导体）：
+μ(insulator):	μ（绝缘体）：
 μr (conductor):	μr（导体）：
 μr (substrate):	μr（基板）：
 — mixed —	— 混合 —

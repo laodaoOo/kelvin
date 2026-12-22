@@ -18,8 +18,9 @@ pub fn languages() -> impl Iterator<Item = (usize, &'static str)> {
 
 pub fn load() -> Translations {
     let mut translations = Translations::english();
-    if !session_only() {
-        let label = app_settings(new_common_settings).system_language;
+    let forced = std::env::var("KELVIN_LANGUAGE").ok().filter(|label| language_by_label(label).is_some());
+    if forced.is_some() || !session_only() {
+        let label = forced.unwrap_or_else(|| app_settings(new_common_settings).system_language);
         let roots: Vec<_> = locale_data_path().into_iter().collect();
         let _ = translations.set_language(&label, &roots, system_locale().as_deref());
     }

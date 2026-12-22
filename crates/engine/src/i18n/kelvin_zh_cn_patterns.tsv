@@ -1,6 +1,8 @@
 {} moved to sheet {}: the board gets a second {}, unplaced and unrouted, and the placed {} loses its link. Re-link footprints by reference in Options… keeps the placed part.	{0} 已移到图纸 {1}：电路板会得到第二个 {2}，未放置且未布线，而已放置的 {3} 将失去关联。在“选项…”中按位号重新关联封装可保留已放置的元件。
 {} is locked: it keeps its footprint and becomes Do not place, which takes it off the BOM and the position files. Unlock it or turn on Override locks in Options…	{0} 已锁定：它将保留封装并变为不贴装，这会将其从 BOM 和坐标文件中移除。请解锁它，或在选项…中开启覆盖锁定。
+{} {} {}, which {}. This tab has unsaved changes to {}. Reload first asks whether to save them{}, then loads the project from disk. Keep this copy keeps this tab as it is.	{0} {1}了 {2}（{3}）。此标签页对 {4} 有未保存的更改。重新加载会先询问是否保存这些更改{5}，然后从磁盘加载项目。保留此副本将保持此标签页原样。
 Open the copy of the library symbol that the schematic holds for {} in the symbol editor, as Edit Symbol does; Save writes it back into the schematic.	在符号编辑器中打开原理图为 {0} 保存的库符号副本，与“编辑符号”相同；保存时会将其写回原理图。
+{} {} {}, which {}. Reload loads the project from disk with that change. Keep this copy keeps the version this tab loaded: its next save of {} writes over {}.	{0} {1}了 {2}（{3}）。重新加载会从磁盘加载带有该更改的项目。保留此副本会保留此标签页所加载的版本：它下次保存 {4} 时将覆盖{5}。
 Kelvin failed while running {}: {}. The design in memory may be damaged. Your files on disk are untouched, and the last recovery copy was kept.	Kelvin 在运行 {0} 时失败：{1}。内存中的设计可能已损坏。磁盘上的文件未受影响，且已保留最近的恢复副本。
 The last commit has already been pushed to {}. Amending rewrites public history. Anyone who pulled this commit will need to reset their copy.	最后一次提交已推送到 {0}。修改提交会重写公共历史记录。任何拉取过此提交的人都需要重置其副本。
 Edit one field of {}: its text, font, size, color, justification, orientation, position and visibility, as Text Item Properties does.	编辑 {0} 的单个字段：其文本、字体、大小、颜色、对齐方式、方向、位置和可见性，与“文本项属性”相同。
@@ -9,6 +11,7 @@ the app has no project open; this session last served {}. Ask the person to open
 An auto-save{} holds changes that were never saved, but restoring it would also replace project files that changed outside it.	自动保存{0}包含从未保存的更改，但恢复它也会替换在它之外发生更改的项目文件。
 When you open a board, Kelvin adds itself to the agents on {} listed below, so they can read your designs and propose edits.	打开电路板时，Kelvin 会将自身添加到下方列出的 {0} 上的智能体中，以便它们读取您的设计并提出编辑建议。
 This project file contains multiple board and schematic combinations. Enter the id of the one to import in Schematic id: {}	此项目文件包含多个电路板与原理图组合。请在“原理图 ID”中输入要导入的组合 ID：{0}
+The user holds an item in a drag. Wait a moment, open {} to read the design, then repeat the edit. Nothing was changed.	用户正在拖动某个条目。请稍候，打开 {0} 以读取设计，然后重试此编辑。未做任何更改。
 GitHub or gh refused the issue: {}. Nothing was filed. Change the text and try again, or open GitHub in your browser.	GitHub 或 gh 拒绝了该议题：{0}。未提交任何内容。请修改文本后重试，或在浏览器中打开 GitHub。
 “{}” is not an allowed output folder. Choose a folder inside the project, outside its history and settings folders.	“{0}”不是允许的输出文件夹。请选择项目内的文件夹，且不要位于其历史记录和设置文件夹中。
 '{}' is already assigned to '{}' in section '{}'. Both bindings are kept, but only one runs per key press. Continue?	“{0}”已在“{2}”部分中分配给“{1}”。两个绑定都会保留，但每次按键只运行其中一个。是否继续？
@@ -24,9 +27,12 @@ Kelvin does not know whether the issue was filed: {}. Look for it in the issue l
 Scaled models detected. Model scaling is not reliable for mechanical export. Non-unity scaled models: {}	检测到已缩放的模型。模型缩放在机械导出中不可靠。非单位缩放的模型：{0}
 This copy is version {}. Kelvin downloads the update in the background and installs it when you restart.	此副本为版本 {0}。Kelvin 会在后台下载更新，并在您重启时安装。
 {} has no custom rules yet. Choose a constraint in the tree, then press the plus button below the tree.	{0} 还没有自定义规则。请在树中选择一项约束，然后按树下方的加号按钮。
+Kelvin could not reach KiCad's model library ({}). Simple placeholder models stay until you try again.	Kelvin 无法访问 KiCad 的模型库（{0}）。在重试之前将保留简单占位模型。
 Agents cannot reach Kelvin: port {} is taken by another program. Close it and open the project again.	智能体无法连接 Kelvin：端口 {0} 已被其他程序占用。请关闭该程序并重新打开项目。
+Kelvin could not confirm a GitHub account through gh ({}). You can still open GitHub in your browser.	Kelvin 无法通过 gh 确认 GitHub 账户（{0}）。你仍可在浏览器中打开 GitHub。
 gh did not answer within {}. It is still running and may still file the issue; Kelvin stopped waiting	gh 未在 {0} 内响应。它仍在运行，可能仍会提交议题；Kelvin 已停止等待
 {} is open by {} on {}. If you open it here too, whichever copy saves last replaces the other's changes.	{0} 正由 {1} 在 {2} 上打开。如果你也在这里打开它，最后保存的副本会覆盖另一份的更改。
+The space mouse could not be started (code {}). Check that the device is connected, then try again.	无法启动 3D 鼠标（代码 {0}）。请检查设备是否已连接，然后重试。
 {} keeps its footprint and becomes Do not place, which takes it off the BOM and the position files.	{0} 将保留封装并变为不贴装，这会将其从 BOM 和坐标文件中移除。
 Kelvin found unsaved changes{} from your last session that are newer than the saved project files.	Kelvin 发现来自上次会话的未保存更改{0}比已保存的项目文件更新。
 The settings could not be imported from {}: {}. Open the project in Kelvin first, then import again.	无法从 {0} 导入设置：{1}。请先在 Kelvin 中打开项目，然后再次导入。
@@ -62,6 +68,7 @@ Rules named “{}” share their condition and layers, so saving writes them as 
 {} hit an internal error and was undone. Nothing changed. The details are in the log.	{0} 遇到内部错误，操作已撤销。未发生任何更改。详情见日志。
 {}{} also open in {}. When one tab saves a shared file, the other asks whether to reload.	{0}{1} 也在 {2} 中打开。当一个标签页保存共享文件时，另一个标签页会询问是否重新加载。
 Adjust the level to convert the greyscale picture to a black and white picture · {}	调整级别以将灰度图片转换为黑白图片 · {0}
+Save '{}' as current KiCad format (*.kicad_sym) and replace legacy entry in table?	将“{0}”保存为当前 KiCad 格式（*.kicad_sym）并替换表中的旧条目？
 The library table could not be loaded: {}. Fix the table file, then load it again.	无法加载库表：{0}。请修复表文件后重新加载。
 gh stopped with an error after it was given the report, so the issue may exist: {}	gh 在收到报告后因错误而停止，因此该议题可能已经存在：{0}
 Library {} did not load: {}. Fix its path in Preferences > Manage Symbol Libraries.	库 {0} 未能加载：{1}。请在“偏好设置 > 管理符号库”中修复其路径。
@@ -121,7 +128,9 @@ The old file is kept as {}.bak. Existing backups are numbered.	旧文件保留�
 File '{}' already exists. Do you want to overwrite this file?	文件“{0}”已存在。要覆盖此文件吗？
 Save '{}' as current KiCad format and replace entry in table?	将“{0}”保存为当前 KiCad 格式并替换表中的条目？
 {} symbols, {} changed · Save writes the schematic and its file	{0} 个符号，{1} 个已更改 · 保存会写入原理图及其文件
+{} already has an entry in {} ({}). Replace it with this Kelvin?	{0} 在 {1} 中已有条目（{2}）。要用此 Kelvin 替换它吗？
 {} footprints, {} tracks, {} vias, {} zones, {} nets, {} copper layers	{0} 个封装，{1} 条走线，{2} 个过孔，{3} 个覆铜区，{4} 个网络，{5} 个铜层
+{}: agent {} names the program {}, which is not on this computer	{0}：智能体 {1} 指定的程序 {2} 不在本计算机上
 Change {} to another library symbol, as Change Symbol does.	将 {0} 更改为另一个库符号，与“更改符号”相同。
 Kelvin saves it in KiCad 10's format, which {} cannot open.	Kelvin 以 KiCad 10 格式保存它，{0} 无法打开。
 Kelvin {} was not installed: {}. This copy stays on version {}.	Kelvin {0} 未安装：{1}。此副本仍为版本 {2}。
@@ -135,6 +144,7 @@ The first {} of {} footprints are listed; narrow the search.	仅列出前 {0} �
 {} is not a usable Python 3. Fix the path or press Cancel.	{0} 不是可用的 Python 3。请修正路径或按“取消”。
 A library with the nickname '{}' is in the table already.	表中已存在昵称为“{0}”的库。
 Blend the board footprint into the library footprint: {}%	将电路板封装混合到库封装中：{0}%
+Multiple libraries cannot share the same nickname ('{}').	多个库不能共用同一个昵称（“{0}”）。
 Stock and prices from the parts cache, up to {} days old.	库存和价格来自元件缓存，数据最多为 {0} 天前。
 The text size of the field '{}' must be a length above 0.	字段“{0}”的文本大小必须是大于 0 的长度。
 {} · click pad {} · double-click finishes · Esc cancels all	{0} · 单击焊盘 {1} · 双击完成 · Esc 取消全部
@@ -161,6 +171,7 @@ No model loads. Studio exports use a synthesized {}.	没有模型加载。工作
 Vias use the copper pair {}/{}; the active layer was {}.	过孔使用铜层对 {0}/{1}；活动图层为 {2}。
 '{}' could not be written: {}. Choose another folder.	无法写入“{0}”：{1}。请选择其他文件夹。
 Choose a different name for {}. {} is already in use.	请为 {0} 选择其他名称。{1} 已被使用。
+gh could not confirm the account before filing ({})	gh 在提交前无法确认账号（{0}）
 {} component files, {} synthesized footprints, {} pads.	{0} 个元件文件，{1} 个合成封装，{2} 个焊盘。
 {} is unavailable in the isolated benchmark project	{0} 在隔离的基准测试项目中不可用
 Unfold from bus · place the {} label · Esc cancels	从总线展开 · 放置 {0} 标签 · Esc 取消
@@ -177,6 +188,7 @@ The synthesized 3D parts could not be written: {}	无法写入合成 3D 零件�
 A check is running. Cancel it to start {} again.	检查正在运行。取消后可再次启动 {0}。
 Could not start the file explorer program '{}': {}	无法启动文件资源管理器程序“{0}”：{1}
 Rules saved. {} changes when you save the board.	规则已保存。保存电路板时 {0} 会更改。
+Symbol unit '{}' is already placed (on sheet '{}')	符号单元“{0}”已放置（位于图纸“{1}”上）
 The schema of the plugin files did not load: {}.	插件文件的架构未能加载：{0}。
 click to place {}; R turns it, X and Y mirror it	单击以放置 {0}；R 旋转，X 和 Y 镜像
 {} more changes. Step through them with J and K.	还有 {0} 处更改。使用 J 和 K 逐步查看。
@@ -188,6 +200,7 @@ Kelvin cannot find {}. It was moved or deleted.{}	Kelvin 找不到 {0}。它已�
 {} lacks an entry point of the navlib interface	{0} 缺少 navlib 接口的入口点
 {}: {}. Check the value and run the plugin again.	{0}：{1}。请检查该值并重新运行插件。
 {}: {}. {}. To drop back to the standard price use {}	{0}：{1}。{2}。要恢复标准价格，请使用 {3}
+Enter expected board thickness (min value {}):	输入预期的电路板厚度（最小值 {0}）：
 KiCad {} settings were found. Bring them over?	已找到 KiCad {0} 的设置。要迁移吗？
 Not saved. {}. Fix the folder or press Cancel.	未保存。{0}。请修正文件夹或按“取消”。
 Pad {} open as graphic shapes · {} regroups them	焊盘 {0} 已作为图形形状打开 · {1} 可重新组合它们
@@ -202,6 +215,7 @@ Insufficient permissions to write file '{}': {}	写入文件“{0}”的权限�
 No file dialog: {}. Type the path of the key.	无法打开文件对话框：{0}。请输入密钥的路径。
 Overlapping {} courtyard by {} — move {} to clear	{0} 的装配边界重叠了 {1} — 移动 {2} 以清除
 The choice could not be saved: {}. Try again.	无法保存选择：{0}。请重试。
+kelvin-engine {}, kelvin-render {}, kelvin-app {}	kelvin-engine {0}，kelvin-render {1}，kelvin-app {2}
 {} connections routed. {} end in a copper zone.	已布线 {0} 个连接。{1} 个连接终止于覆铜区。
 {} exists: you confirm before it is replaced.	{0} 已存在：替换前会要求你确认。
 {} footprint libraries or files did not read.	{0} 个封装库或文件无法读取。
@@ -258,6 +272,7 @@ The library {} is in the {} library table.	库 {0} 位于 {1} 库表中。
 The release page could not be opened: {}	无法打开发布页面：{0}
 There is no workbook {}. Save one first.	不存在工作簿 {0}。请先保存一个。
 the app is opening `{}`; repeat the call	应用正在打开 `{0}`；请重复调用
+{} ({}) came with the project. It asks to:	{0}（{1}）随项目附带。它请求：
 {} is not a readable plot or drill file.	{0} 不是可读取的绘图或钻孔文件。
 Cannot test the DSN “{}” while offline.	离线时无法测试 DSN “{0}”。
 Creates {}_symbols, {}_fp, {}_3d and so on.	将创建 {0}_symbols、{1}_fp、{2}_3d 等。
@@ -302,6 +317,8 @@ Loading footprints… {} of {} libraries	正在加载封装… {0}/{1} 个库
 Revert "{}" to the last saved state?	将“{0}”还原到上次保存的状态？
 Save changes to "{}" before closing?	关闭前是否保存对“{0}”的更改？
 Save changes to '{}' before closing?	关闭前保存对“{0}”的更改？
+Skipped file '{}' (gerber job file).	已跳过文件“{0}”（Gerber 作业文件）。
+Track retuned to {} ({} segments/arcs)	走线已重新调节为 {0}（{1} 段/弧）
 on net {}. Run ERC again to confirm.	位于网络 {0} 上。请再次运行 ERC 确认。
 {} is not a signal of this analysis.	{0} 不是此分析的信号。
 {} · click the new anchor · Esc ends	{0} · 单击新锚点 · Esc 结束
@@ -317,6 +334,7 @@ No design block with {} exists yet.	尚无包含 {0} 的设计块。
 The repositories were not saved: {}	仓库未保存：{0}
 Unable to read the repository '{}'.	无法读取仓库“{0}”。
 argument `calls`: 1 to {} calls of {}	参数 `calls`：应为 1 到 {0} 个 {1} 调用
+no 3D model, showing a generated {}	没有 3D 模型，显示生成的 {0}
 {} Paste it in another project tab.	{0} 请将其粘贴到另一个项目标签页。
 {} board updates from the schematic	{0} 项来自原理图的电路板更新
 {} connections end in a copper zone	{0} 个连接终止于覆铜区
@@ -332,6 +350,7 @@ The setting could not be saved: {}	无法保存该设置：{0}
 click to place the design block {}	单击以放置设计块 {0}
 click to place the next unit of {}	单击以放置 {0} 的下一个单元
 {} Take the tour again afterwards.	{0} 之后可重新开始导览。
+{} from KiCad's library {} ({}) in {} s.	{0} 来自 KiCad 库 {1}（{2}），用时 {3} 秒。
 {} must be 0.01 to 2147.483647 mm.	{0} 必须为 0.01 至 2147.483647 mm。
 {}. Double click to show it alone.	{0}。双击以单独显示。
 Click to {} ratsnest for nets in {}	点击以{0} {1} 中网络的飞线
@@ -342,6 +361,7 @@ Highlight Items of Component '{}'	高亮元件“{0}”的项
 Imported into {} and reloaded it.	已导入到 {0} 并重新加载。
 Kelvin {} has no list of changes.	Kelvin {0} 没有变更列表。
 Netlist exporter exited with {}: {}	网表导出器退出，代码为 {0}：{1}
+Skipped file '{}' (unknown type).	已跳过文件“{0}”（未知类型）。
 The choice could not be saved: {}	无法保存选择：{0}
 The design changed. Run {} again.	设计已更改。请重新运行{0}。
 Tracks {} · local commits to push	跟踪 {0} · 个本地提交待推送
@@ -350,11 +370,13 @@ the generator exited with code {}	生成器以代码 {0} 退出
 {} is no longer in the schematic.	{0} 已不在原理图中。
 Could not open/create path '{}'.	无法打开/创建路径“{0}”。
 Failed to write the copy of {}: {}	无法写入 {0} 的副本：{1}
+Imported {} symbol(s), skipped {}.	已导入 {0} 个符号，跳过 {1} 个。
 No folders and no {} files here.	这里没有文件夹，也没有 {0} 文件。
 Open {} or add it to this board?	打开 {0} 还是将其添加到此电路板？
 PrintWindow {}, GetDIBits lines {}	PrintWindow {0}，GetDIBits 行数 {1}
 Proposal from {}: {}. Show details	来自 {0} 的提案：{1}。显示详情
 Save the changes to {} before {} {}?	在{1} {2}之前，是否保存对 {0} 的更改？
+Symbols · {} without a footprint	符号 · {0} 个无封装
 The page could not be opened: {}	无法打开页面：{0}
 Time limit reached: {} not tried	已达时间限制：{0} 项未尝试
 no Git command has this name: {}	没有名为 {0} 的 Git 命令
@@ -363,6 +385,7 @@ page {} x {} at ratio {}, region {} x {}	页面 {0} x {1}，比例 {2}，区域 
 {}: kept your {}, below the fab's {}	{0}：保留了你的 {1}，低于板厂的 {2}
 Added field {} to every symbol.	已为每个符号添加字段 {0}。
 Discard {} changed assignments?	放弃已更改的 {0} 个分配？
+D{}   V {} {}  H {} {}   {}  attribute '{}'	D{0}   纵 {1} {2}  横 {3} {4}   {5}  属性“{6}”
 Field name '{}' already in use.	字段名称“{0}”已被使用。
 File '{}' could not be created.	无法创建文件“{0}”。
 Inside group {} · Esc leaves it	在组 {0} 内 · 按 Esc 离开
@@ -372,6 +395,7 @@ The 3D model was not found: {}.	未找到 3D 模型：{0}。
 The print command '{}' failed: {}	打印命令“{0}”失败：{1}
 The table shows the variant {}.	表格显示的是变体 {0}。
 This item has no property “{}”.	此条目没有属性 “{0}”。
+Value too small (min value {}).	数值过小（最小值 {0}）。
 and {} more: search a reference	以及另外 {0} 个：搜索位号
 {} Bounding box {} to {} {} by {} to {} {}.	{0} 边界框 {1} 到 {2} {3}，{4} 到 {5} {6}。
 {} files changed in another tab	{0} 个文件已在另一个标签页中更改
@@ -391,6 +415,7 @@ gh could not be waited for: {}	无法等待 gh：{0}
 {}. Large boards take a while.	{0}。大型电路板需要一些时间。
 “{}” is not in your libraries.	“{0}” 不在你的库中。
  · {} capacitors placed first	· 优先放置了 {0} 个电容
+Autoroute: {} routed, {} failed	自动布线：已布通 {0}，失败 {1}
 Blend board into library: {}%	将电路板混合到库中：{0}%
 Field name {} already exists.	字段名 {0} 已存在。
 Gerbers with known layers: {}	具有已知图层的 Gerber：{0}
@@ -403,14 +428,17 @@ The job stopped with code {}.	作业已停止，退出码为 {0}。
 The plot data is saved as {}.	绘图数据已保存为 {0}。
 the MCP server asked level {}	MCP 服务器请求级别 {0}
 {} Large boards take a while.	{0} 大型电路板需要一些时间。
+{} added, {} changed, {} removed.	已添加 {0} 个，已更改 {1} 个，已移除 {2} 个。
 {} did not answer in {} seconds	{0} 未在 {1} 秒内响应
 {} pins are on the clipboard.	剪贴板中有 {0} 个引脚。
 {}'s label moved off the pad.	{0} 的标签已移离焊盘。
 {}: kept your {}, the fab's is {}	{0}：保留了你的 {1}，板厂的为 {2}
  {} already on this machine.	本机已有 {0}。
+Checks, {} errors, {} warnings	检查，{0} 个错误，{1} 个警告
 Could not read the board: {}	无法读取电路板：{0}
 Exclude every ‘{}’ violation	排除所有 ‘{0}’ 违规
 Highlight Aperture Type '{}'	高亮光圈类型“{0}”
+Leave empty for default ({})	留空则使用默认值（{0}）
 No copper changed around {}.	{0} 周围的铜未更改。
 Select the pin and close: {}	选择引脚并关闭：{0}
 Shared properties · {} mixed	共享属性 · {0} 项混合
@@ -437,8 +465,10 @@ gh could not be started: {}	无法启动 gh：{0}
 {} could not be {} because {}. {}	{0} 无法被{1}，因为{2}。{3}
 {} did not start: {}. Check {}.	{0} 未能启动：{1}。请检查 {2}。
 {} found but pin {} not found	已找到{0}，但未找到引脚 {1}
+{} holds no .kicad_pro file	{0} 中没有 .kicad_pro 文件
 {} is not filled or outline	{0} 不是填充或轮廓
 , {} lines without a price	，{0} 行无价格
+Apply pending changes ({})	应用待处理的更改（{0}）
 Design rules checked in {}	设计规则检查完成，耗时 {0}
 Dry run: {} would be made.	试运行：将进行 {0}。
 Format preset {} replaced.	格式预设 {0} 已替换。
@@ -520,6 +550,7 @@ Hierarchical Label '{}'	层次标签“{0}”
 Hierarchical Sheet '{}'{}	层次图纸“{0}”{1}
 Importing {} from LCSC…	正在从 LCSC 导入 {0}…
 Kelvin {} is installed.	Kelvin {0} 已安装。
+Layer '{}' (sublayer {}/{})	图层“{0}”（子层 {1}/{2}）
 Library '{}' not found.	未找到库“{0}”。
 Mixed values in {} pins	{0} 个引脚包含混合值
 No library matches “{}”	没有与 “{0}” 匹配的库。
@@ -533,6 +564,8 @@ Subcircuit {} not found	未找到子电路 {0}
 {} library not enabled.	{0} 库未启用。
 {} marks from the agent	来自智能体的 {0} 个标记
 {} more: type to narrow	还有 {0} 项：键入以缩小范围
+{} synthesized 3D parts	{0} 个合成的 3D 部件
+{} {} checked, 0 missing.	已检查 {0} 个{1}，0 个缺失。
 {} {} · {} mm of track · {} s	{0} {1} · {2} mm 走线 · {3} 秒
 {} · {} · Esc picks again	{0} · {1} · Esc 重新选择
 {}. Undo takes it back.	{0}。撤销即可还原。
@@ -542,7 +575,9 @@ Can't save file '{}': {}	无法保存文件“{0}”：{1}
 Could not write '{}': {}	无法写入“{0}”：{1}
 Delete layer preset {}	删除图层预设 {0}
 Import Symbols from {}	从 {0} 导入符号
+Imported {} symbol(s).	已导入 {0} 个符号。
 Kelvin {} is available	Kelvin {0} 可用
+Keys: {} keys, {} custom	键位：{0} 个按键，{1} 个自定义
 Left the first run: {}	离开首次运行：{0}
 Length {} mm · Gap {} mm	长度 {0} mm · 间距 {1} mm
 No symbol matches “{}”	没有与 “{0}” 匹配的符号
@@ -551,11 +586,13 @@ Route again with {} mm	以 {0} mm 重新布线
 Show {} in the toolbar	在工具栏中显示 {0}
 This design has no {}.	此设计没有{0}。
 Variant renamed to {}.	变体已重命名为 {0}。
+X {}  Y {}  {}  r {}  theta {}	X {0}  Y {1}  {2}  r {3}  θ {4}
 read and change the {}	读取并更改{0}
 read benchmark job: {}	读取基准测试作业：{0}
 {} 3D models not found	{0} 个 3D 模型未找到
 {} connections routed.	已布线 {0} 个连接。
 {} is not on the board	{0} 不在电路板上
+{} missing 3D model(s)	缺少 {0} 个 3D 模型
 {} still has its entry	{0} 中仍有其条目
 {}, {}, {} and {} more files	{0}、{1}、{2} 以及另外 {3} 个文件
  Saved before it: {}.	此前已保存：{0}。
@@ -565,6 +602,7 @@ Change filename: '{}'	更改文件名：“{0}”
 Downloading Kelvin {}	正在下载 Kelvin {0}
 Exclude {} violations	排除 {0} 条违规
 Kelvin cannot open {}	Kelvin 无法打开 {0}
+Layer '{}' sublayer {}/{}	图层“{0}”子层 {1}/{2}
 Leave the tour to {}.	离开导览以{0}。
 Linked demo entry: {}	链接的演示条目：{0}
 Midpoint · {} to each	中点 · 距两端各 {0}
@@ -575,6 +613,7 @@ Saved the workbook {}	已保存工作簿 {0}
 Sessions: {} on {} days	会话：{0} 次，共 {1} 天
 Set opacity of {} · {}%	设置 {0} 的不透明度 · {1}%
 Setup copied from {}.	设置已从 {0} 复制。
+Skipped {} symbol(s).	已跳过 {0} 个符号。
 Submodel {} not found	未找到子模型 {0}
 Undid the run from {}	已撤销来自 {0} 的运行
 Variant copied to {}.	变体已复制到 {0}。
@@ -590,12 +629,16 @@ unknown agent mode {}	未知的智能体模式 {0}
 {}. Use Kelvin colors	{0}。使用 Kelvin 颜色
  {} not fetched; {}: {}.	未获取 {0}；{1}：{2}。
 Brought over from {}	已从 {0} 迁移
+Cmp: {}  Pad: {}  Fct {}	元件：{0}  焊盘：{1}  功能：{2}
 Could not copy {}: {}.	无法复制 {0}：{1}。
+Extracted '{}' to '{}'	已将“{0}”提取到“{1}”
 Grid {}, choose grid	栅格 {0}，选择栅格
+Group '{}', {} members	编组“{0}”，{1} 个成员
 It did not start: {}	未能启动：{0}
 No net matches “{}”.	没有与 “{0}” 匹配的网络。
 Nothing changed: {}.	未做任何更改：{0}。
 Project plugin, {}. {}	项目插件，{0}。{1}
+Recent problems ({})	最近的问题（{0}）
 Remove {} exclusions	移除 {0} 条排除项
 Reset {} to Defaults	将 {0} 重置为默认值
 Search LCSC for “{}”	在 LCSC 中搜索 “{0}”
@@ -604,6 +647,7 @@ Then sends it to {}.	然后将其发送到 {0}。
 Unit {} display name	单元 {0} 的显示名称
 X {}  Y {}  {}  dx {}  dy {}	X {0}  Y {1}  {2}  dx {3}  dy {4}
 gh did not start: {}	gh 未能启动：{0}
+{} (changed on disk)	{0}（磁盘上已更改）
 {} must be a number.	{0} 必须是数字。
 {} of {} not changed. {}	{1} 的 {0} 未更改。{2}
  {} skipped by you.	{0} 项已被你跳过。
@@ -617,6 +661,7 @@ Import {} from LCSC	从 LCSC 导入 {0}
 Loaded {} libraries	已加载 {0} 个库
 Net class {}, {} nets	网络类 {0}，{1} 个网络
 No nets match “{}”.	没有与 “{0}” 匹配的网络。
+Polyline, {} points	多段线，{0} 个点
 Preset {} replaced.	预设 {0} 已替换。
 Project plugin · {}	项目插件 · {0}
 Search results · {}	搜索结果 · {0}
@@ -633,15 +678,19 @@ Variant {} deleted.	变体 {0} 已删除。
 {} of {} lines placed	已放置 {0}/{1} 行
 {} result discarded	{0} 结果已丢弃
 {} was not saved: {}.{}	{0} 未保存：{1}。{2}
+{}, {} parts, {} placed	{0}，{1} 个元件，{2} 个已放置
 {}: {}. Press to copy	{0}：{1}。按下以复制
 {}{} [from schematic]	{0}{1} [来自原理图]
 Cannot read '{}': {}	无法读取“{0}”：{1}
 Delete viewport {}	删除视口 {0}
 File not found: {}	未找到文件：{0}
 From {}, as saved.	基于已保存的 {0}。
+Group: {} ({} items)	组：{0}（{1} 项）
 Jump to {} · {} pads	跳转到 {0} · {1} 个焊盘
 Keep {} of {} routes	保留 {1} 条走线中的 {0} 条
+Kelvin {} ({} build)	Kelvin {0}（{1} 构建）
 Kelvin {} is ready	Kelvin {0} 已准备就绪
+Layer "{}" cleared	图层“{0}”已清除
 Model {} not found	未找到模型 {0}
 Net {}  Net class {}	网络 {0}  网络类 {1}
 No {} results yet.	尚无 {0} 结果。
@@ -660,8 +709,11 @@ Select Layer: "{}"	选择图层：“{0}”
 {}, switch project	{0}，切换项目
 {}, {} × {} {} at scale {}	{0}，{1} × {2} {3}，缩放比例 {4}
 {}: not valid JSON	{0}：不是有效的 JSON
+Active layer ({})	当前图层（{0}）
 Add a pin to “{}”	向 “{0}” 添加引脚
 Cannot write {}: {}	无法写入 {0}：{1}
+Circle, radius {}	圆，半径 {0}
+Downloaded {}/{} kB	已下载 {0}/{1} kB
 Focus the {} view	聚焦{0}视图
 Global Label '{}'	全局标签“{0}”
 Graphic Text '{}'	图形文本“{0}”
@@ -672,12 +724,16 @@ Open Folder in {}	在 {0} 中打开文件夹
 Open one with {}.	使用 {0} 打开。
 Removed field {}.	已移除字段 {0}。
 Rules set from {}	规则已按 {0} 设置
+Show Matches ({})	显示匹配项（{0}）
+Update board ({})	更新电路板（{0}）
 Variant {} added.	变体 {0} 已添加。
 Writes into {}: {}.	写入 {0}：{1}。
 {} items selected	已选择 {0} 项
 {} item{} imported.	{0} 个条目{1}已导入。
+{} lines · {} parts	{0} 行 · {1} 个元件
 {} pins are read.	已读取 {0} 个引脚。
 {} · copper skew {}	{0} · 铜线偏斜 {1}
+{}% confidence · {}	{0}% 置信度 · {1}
 {}, invalid value	{0}，无效值
 {}. Press to copy	{0}。按下以复制
 {}: {}, already set	{0}：{1}，已设置
@@ -687,6 +743,7 @@ Choose model. {}	选择模型。{0}
 Committed to {}.	已提交到 {0}。
 Copy example: {}	复制示例：{0}
 Delete preset {}	删除预设 {0}
+Equidistant · {}	等距 · {0}
 Full size {}×{} in	完整尺寸 {0}×{1} 英寸
 Graphic Layer {}	图形层 {0}
 Graphic layer {}	图形层 {0}
@@ -695,11 +752,14 @@ No project in {}	{0} 中没有项目
 Not applied: {}.	未应用：{0}。
 Preset {} saved.	预设 {0} 已保存。
 Proposal from {}	来自 {0} 的提案
+Swap '{}' and '{}'	交换“{0}”和“{1}”
 Used {} days ago	{0} 天前使用过
 User plugin · {}	用户插件 · {0}
+Via  {} · drill {}	过孔 {0} · 钻孔 {1}
 What's new in {}	{0} 的新功能
 Writes {} into {}.	将 {0} 写入 {1}。
 copy of {} · {} · {}	{0} 的副本 · {1} · {2}
+no room {}{} ({} µm)	空间不足：{0}{1}（{2} µm）
 unknown tool: {}	未知工具：{0}
 {} draws nothing	{0} 未绘制任何内容
 {} earlier steps	更早的 {0} 个步骤
@@ -717,12 +777,14 @@ Choose {} color	选择 {0} 颜色
 Commit {} files	提交 {0} 个文件
 Completed in {}	用时 {0} 完成
 Design block {}	设计块 {0}
+Destination: {}	目标位置：{0}
 Exported to {}.	已导出到 {0}。
 Fetching {} of {}	正在获取 {0}/{1}
 First board: {}	首个电路板：{0}
 First check: {}	首次检查：{0}
 Fix path for {}	修正 {0} 的路径
 Hints shown: {}	已显示提示：{0}
+Kelvin {}, {}, {}-{}-{}	Kelvin {0}，{1}，{2}-{3}-{4}
 KiCad found: {}	找到的 KiCad：{0}
 Listening at {}	正在监听 {0}
 Members of '{}'	“{0}”的成员
@@ -730,6 +792,7 @@ No {} match “{}”.	没有与 “{1}” 匹配的 {0}。
 Not checked: {}	未检查：{0}
 Review pin {}: {}	审阅固定点 {0}：{1}
 Rotate {} items	旋转 {0} 项
+Row {}, column {}	行 {0}，列 {1}
 Save library {}	保存库 {0}
 Search mode: {}	搜索模式：{0}
 Search {} with {}	用 {1} 搜索 {0}
@@ -738,10 +801,12 @@ Signed in as {}	已登录为 {0}
 Switched to {}.	已切换到 {0}。
 Switching to {}	正在切换到 {0}
 Target {} ps · {}	目标 {0} ps · {1}
+Update all ({})	全部更新（{0}）
 Will change {} {}	将更改 {0} 个{1}
 Writes into {}.	写入 {0}。
 Wrote {} into {}.	已将 {0} 写入 {1}。
 derived from {}	派生自 {0}
+{} ('{}' Library)	{0}（“{1}”库）
 {} Column Table	{0} 列表格
 {} did not load	{0} 未能加载
 {} did not open	{0} 未能打开
@@ -753,19 +818,29 @@ derived from {}	派生自 {0}
 {} symbol and {}{}.	{0} 个符号和 {1}{2}。
 {} {} taken back.	已撤回 {0} {1}。
 {}, switch view	{0}，切换视图
+{}, {} violations	{0}，{1} 个违规
 '{}' not found	未找到“{0}”
+Arc, radius {}	圆弧，半径 {0}
+Cmp: {}  Pad: {}	元件：{0}  焊盘：{1}
 DRC shows {} {}.	DRC 显示 {0} 个{1}。
 Delete {} pins	删除 {0} 个引脚
+Duplicate '{}'	创建“{0}”的副本
 Fixed {} scale	固定 {0} 刻度
 Fourier {} at {}	傅里叶 {0}（{1}）
+Image · {} ppi	图像 · {0} ppi
 Matches for {}	{0} 的匹配项
 Not loaded: {}	未加载：{0}
 Open folder {}	打开文件夹 {0}
 Recent file {}	最近的文件 {0}
 Rule area {}  	规则区域 {0}
+Selected  {}  {}	已选择  {0}  {1}
 Sheet file {}.	图纸文件 {0}。
 Wrote {} and {}.	已写入 {0} 和 {1}。
 Wrote {} files	已写入 {0} 个文件
+{} (ANSI) {}×{} in	{0}（ANSI）{1}×{2} 英寸
+{} (not found)	{0}（未找到）
+{} (saved in {})	{0}（已保存于 {1}）
+{} Destination	{0}目标
 {} bus aliases	{0} 个总线别名
 {} is attached	{0} 已接入
 {} longer path	较长路径 {0}
@@ -777,19 +852,24 @@ Wrote {} files	已写入 {0} 个文件
 {}: no samples	{0}：无采样
 Agent bar, {}	智能体栏，{0}
 Bring over {}	迁移 {0}
+Can {}, and {}.	可以{0}，以及{1}。
 Choose the {}	选择{0}
+Contacting {}	正在联系 {0}
 Delete {} row	删除 {0} 行
+Dielectric {}	介质 {0}
 Draft with {}	使用{0}起草
 Edit field {}	编辑字段 {0}
 Edit {} of {}: {}	编辑第 {0} 项（共 {1} 项）：{2}
 Enter the {}.	请输入{0}。
 Exports as {}	导出为 {0}
+FOURIER {} 1K	FOURIER {0} 1K
 Not found: {}	未找到：{0}
 Open sheet {}	打开图纸 {0}
 Page size: {}	页面大小：{0}
 Pushed to {}.	已推送到 {0}。
 Rename {} to {}	将 {0} 重命名为 {1}
 Replace in {}	在 {0} 中替换
+SSH, {}, key {}	SSH，{0}，密钥 {1}
 Search for {}	搜索 {0}
 Text box '{}'	文本框“{0}”
 Try again. {}	重试。{0}
@@ -800,46 +880,205 @@ an item of {}	{0} 中的项
 {} pages in {}.	共 {0} 页，位于 {1}。
 {} pin {} found	已找到 {0} 的引脚 {1}
 {} was found.	已找到 {0}。
+{} wide, {} gap	宽 {0}，间距 {1}
+{} {} · {} mm · {} {}	{0} 个{1} · {2} mm · {3} 个{4}
+{} · {} plotted	{0} · 已绘制 {1} 条曲线
+{}: {}, changed	{0}：{1}，已更改
  and {} more	以及另外 {0} 个
+Actual {}, {} {}	实际 {0}，{1} {2}
+Alternate {}	备用 {0}
+Attribute {}	属性 {0}
+Calculate {}	计算 {0}
 Can {} and {}.	可以{0}和{1}。
+Component {}	元件 {0}
 Errors in {}	{0} 中的错误
 Field {} of {}	{1} 的 {0} 字段
 Fill {} to {}.	填写 {0} 以 {1}。
+Format {}...	设置 {0} 格式...
+Highlight {}	高亮 {0}
+Highlight {}{}	高亮 {0}{1}
+Importing {}	正在导入 {0}
+Imports {}{}. {}	导入 {0}{1}。{2}
+Kept {} {} · {} {}	已保留 {0} {1} · {2} {3}
+Keywords: {}	关键词：{0}
 KiCad key {}	KiCad 按键 {0}
 New pin “{}”	新引脚 “{0}”
+Open {}{}{}, in {}	打开 {0}{1}{2}，位于 {3}
+Overwrite {}	覆盖 {0}
+Password, {}	密码，{0}
 Pull from {}	从 {0} 拉取
+Replaces {}.	替换 {0}。
 Run Jobs: {}	运行作业：{0}
+Running {} s	运行中 {0} 秒
+Select {} · {}	选择 {0} · {1}
+Selected: {}	已选择：{0}
 Step {} of 3	第 {0} 步，共 3 步
 Step {} of 4	第 {0} 步，共 4 步
+Symbol {} {} {} {}	符号 {0} {1} {2} {3}
+Target {} ({})	目标 {0}（{1}）
 Try {} again	重试 {0}
 Whole net {}	整个网络 {0}
 {} at {} ps/mm	{0}（{1} ps/mm）
 {} hours ago	{0} 小时前
 {} not found	未找到 {0}
 {} of {} kinds	{0}/{1} 种
+{} × {} pixels	{0} × {1} 像素
 {}, top side	{0}，顶面
  of unit {}	（单元 {0}）
+, edited {}	，已编辑 {0}
 Color of {}	{0} 的颜色
+Control: {}	控件：{0}
+Created {}.	已创建 {0}。
+Fetching {}	正在获取 {0}
 Group by {}	按 {0} 分组
+History: {}	历史记录：{0}
+Ignore ‘{}’	忽略“{0}”
+Locate {}. {}	定位 {0}。{1}
+Opacity {}%	不透明度 {0}%
+Opening {}…	正在打开 {0}…
 Page {} of {}	第 {0} 页，共 {1} 页
 Push {} to {}	将 {0} 推送到 {1}
+Replace {}?	替换 {0}？
+Routes ({})	布线（{0}）
 Run from {}	来自 {0} 的运行
 Run {} jobs	运行 {0} 个作业
+Running {}.	正在运行 {0}。
+Spacer ({})	间隔（{0}）
 Text box {}	文本框 {0}
 That is {}.	那是 {0}。
+Version: {}	版本：{0}
 Your key {}	你的按键 {0}
 and {} more	以及另外 {0} 个
 read the {}	读取{0}
+{} - Kelvin	{0} - Kelvin
+{} added · {}	已添加 {0} · {1}
 {} in front	{0} 在前
 {} in stock	{0} 有库存
 {} in stock{}	{0} 有库存{1}
+{} in · {} mm	{0} in · {1} mm
 {} nets in {}	{1} 中共有 {0} 个网络
 {} of {} rows	{0}/{1} 行
+{} · Colors	{0} · 颜色
+{} × {} table	{0} × {1} 表格
+{}% opacity	{0}% 不透明度
+{}'s change	{0} 的更改
+{}, changed	{0}，已更改
+{}{}, length {}	{0}{1}，长度 {2}
 Back to {}	返回 {0}
+Branch: {}	分支：{0}
+Checked {}	检查于 {0}
+Checks, {}	检查，{0}
+Cloned {}.	已克隆 {0}。
+Comment {}	注释 {0}
+Connect {}	连接 {0}
+D code D{}	D 码 D{0}
+Failed: {}	失败：{0}
 File as {}	以 {0} 身份提交
+Import {} {}	导入 {0} {1}
+Install {}	安装 {0}
+Label '{}'	标签“{0}”
+Library {}	库 {0}
+Make ‘{}’ {}	将“{0}”设为{1}
+Opening {}	正在打开 {0}
+Preview {}	预览 {0}
+Replace {}	替换 {0}
 Save to {}	保存到 {0}
+Saved '{}'	已保存“{0}”
 Sort by {}	按 {0} 排序
+Unit {} ({})	单元 {0}（{1}）
+Writes {}.	写入 {0}。
+Wrote '{}'	已写入“{0}”
 dx {}  dy {}	dx {0}  dy {1}
 {} is gone	{0} 已不存在
 {} min ago	{0} 分钟前
 {} not run	{0} 未运行
+{} pads · {}	{0} 个焊盘 · {1}
+{}, undone	{0}，已撤销
+{}, {} steps	{0}，{1} 步
+{}: {}, was {}	{0}：{1}，之前为 {2}
+Agent: {}	智能体：{0}
+Browse {}	浏览 {0}
+Choose {}	选择 {0}
+Cursor {}	游标 {0}
+D Code {}	D 码 {0}
+Demo · {}	演示 · {0}
+Enable {}	启用 {0}
+Export {}	导出 {0}
+Focus: {}{}	聚焦：{0}{1}
+Format {}	格式：{0}
+From {}.{} {}	来自 {0}。{1} {2}
+Insert {}	插入 {0}
+Kelvin {}	Kelvin {0}
+KiCad: {}	KiCad：{0}
+Line {}: {}	第 {0} 行：{1}
+Locate {}	定位 {0}
+Open {}, {}	打开 {0}，{1}
+Pin {} · {}	引脚 {0} · {1}
+Plugin {}	插件 {0}
+Remove {}	移除 {0}
+Rotate {}	旋转 {0}
+Route {} {}	布线 {0} 个{1}
+Select {}	选择 {0}
+Size ({})	尺寸（{0}）
+Track  {}	走线 {0}
+Tracks {}	跟踪 {0}
+Wrote {}.	已写入 {0}。
+{} Anyway	仍要{0}
+{} min {} s	{0} 分 {1} 秒
+{} {} at {}, {}	{0} {1}，位于 {2}，{3}
+{} × {} PPI	{0} × {1} PPI
+{}, error	{0}，错误
+{}, {} and {}	{0}、{1} 和 {2}
+{}, {} part	{0}，{1}元件
+, {} of {}	，显示 {0} / 共 {1}
+About {}	关于 {0}
+Add {} (	添加 {0}（
+Also: {}	同时：{0}
+Class {}	等级 {0}
+Close {}	关闭 {0}
+Field {}	字段 {0}
+Fill {}.	填写{0}。
+Found {}	已找到 {0}
+Keep {} {}	保留 {0} {1}
+Layer {}	图层 {0}
+Model {}	模型 {0}
+Place {}	放置 {0}
+Row {}: {}	第 {0} 行：{1}
+Sheet {}	图纸 {0}
+Write {}	写入 {0}
+{} (Esc)	{0}（Esc）
+{} d ago	{0} 天前
+{} h ago	{0} 小时前
+{}, by {}.	{0}，由 {1} 完成。
+{}, pad {}	{0}，焊盘 {1}
+0 of {}	0 / {0}
+Add {} {}	添加 {0} {1}
+Can {}.	可以{0}。
+Cmp: {}	元件：{0}
+Edit {}	编辑 {0}
+Hide {}	隐藏 {0}
+Move {}	移动 {0}
+Net: {}	网络：{0}
+Open {}	打开 {0}
+Page {}	第 {0} 页
+Pins {}	引脚 {0}
+SSH, {}	SSH，{0}
+Save {}	保存 {0}
+Show {}	显示 {0}
+Text {}	文本 {0}
+Tune {}	调节 {0}
+Unit {}	单元 {0}
+Via  {}	过孔 {0}
+Will {}	将{0}
+{} {}×{} mm	{0} {1}×{2} mm
+Add {}	添加 {0}
+Ask {}	询问 {0}
+Get {}	获取 {0}
+Key {}	按键 {0}
+Net {}	网络 {0}
+Pad {}	焊盘 {0}
+Pin {}	引脚 {0}
+Run {}	运行 {0}
+In {}	位于 {0}
+{} MB	{0} MB
+{} kB	{0} kB
